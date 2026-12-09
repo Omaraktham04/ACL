@@ -1,0 +1,46 @@
+question,intent
+How many times did Jenson Button win in 2009?,driver_season_stats
+What's Mark Webber's tally of podiums across his whole career?,driver_season_stats
+Sergio Perez points 2023,driver_season_stats
+Has Lando Norris ever won at Silverstone?,driver_circuit_record
+Give me Sebastian Vettel's numbers at the Circuit of the Americas,driver_circuit_record
+Average finish of Kimi Räikkönen at Spa,driver_circuit_record
+How many Grands Prix did Red Bull win in 2013?,constructor_season_stats
+Ferrari's total points from 2017 to 2019,constructor_season_stats
+How many podium finishes did Brawn take in 2009?,constructor_season_stats
+How often did Sauber cars break down in 2012?,constructor_reliability
+What share of Alpine entries finished in 2022?,constructor_reliability
+List the main causes of Toro Rosso retirements in 2015,constructor_reliability
+Did Pierre Gasly beat Yuki Tsunoda more often?,head_to_head
+Hamilton or Bottas at Mercedes — who came out ahead?,head_to_head
+Team-mate record of Kevin Magnussen versus Nico Hülkenberg,head_to_head
+Who were the top three finishers at the 2020 Turkish Grand Prix?,race_result
+Who won the 2010 Abu Dhabi Grand Prix?,race_result
+Which team won the race at Monaco in 2021?,race_result
+Which city is Albert Park in?,circuit_info
+When did the last Grand Prix at Magny-Cours take place?,circuit_info
+Which driver has won the most at Silverstone?,circuit_info
+How many poles did Charles Leclerc collect in 2019?,qualifying_stats
+Average qualifying position of Lando Norris in 2024,qualifying_stats
+How often did Fernando Alonso qualify on pole in 2005?,qualifying_stats
+Who made up the most ground at the 2016 Brazilian Grand Prix?,grid_gains
+Which driver dropped the most positions in the 2022 Saudi Arabian Grand Prix?,grid_gains
+How many places did Max Verstappen gain at the 2022 Hungarian Grand Prix?,grid_gains
+Which team had the quickest pit stop at the 2019 Austrian Grand Prix?,pit_stops
+How many times did Valtteri Bottas pit at the 2021 Monaco Grand Prix?,pit_stops
+Total number of pit stops at the 2022 Belgian Grand Prix,pit_stops
+Who had the most points at the end of 2011?,season_summary
+Give me a summary of the 1991 season,season_summary
+How many different drivers raced in 1985?,season_summary
+Which drivers swapped teams for 2020?,team_changes
+Who left their team between 2007 and 2008?,team_changes
+Transfers between the 2022 and 2023 seasons,team_changes
+Which teams has Daniel Ricciardo raced for?,driver_teams
+Who did Fernando Alonso race for in 2015?,driver_teams
+Constructors of Jenson Button's career,driver_teams
+Predict whether Max Verstappen makes the podium at the 2024 Brazilian Grand Prix,podium_prediction
+What is the probability that Lando Norris finishes top three at the 2024 Dutch Grand Prix starting on pole?,podium_prediction
+How likely is a podium for Charles Leclerc at the 2024 Monaco Grand Prix?,podium_prediction
+What helmet does Lewis Hamilton wear?,out_of_scope
+Which driver has the most Instagram followers?,out_of_scope
+What's the best restaurant in Monaco?,out_of_scope

@@ -1,0 +1,85 @@
+approach,question,gold,predicted
+rules,Give me Nico Rosberg's career numbers.,driver_season_stats,(ask to rephrase)
+embedding,Who took the chequered flag first at the 2021 Dutch Grand Prix?,race_result,(ask to rephrase)
+embedding,How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,grid_gains,(ask to rephrase)
+embedding,Who moved up the field the most at Baku in 2017?,grid_gains,race_result
+embedding,Season recap for 2018,season_summary,(ask to rephrase)
+embedding,Which drivers drove for a new constructor in 2019?,team_changes,driver_teams
+embedding_unmasked,What was Lewis Hamilton's points total in the 2018 season?,driver_season_stats,(ask to rephrase)
+embedding_unmasked,What is Max Verstappen's best result at Interlagos?,driver_circuit_record,(ask to rephrase)
+embedding_unmasked,Show me Sebastian Vettel's record at Marina Bay.,driver_circuit_record,(ask to rephrase)
+embedding_unmasked,Total podium finishes for McLaren in 2007,constructor_season_stats,(ask to rephrase)
+embedding_unmasked,How did Williams perform in 1996?,constructor_season_stats,constructor_reliability
+embedding_unmasked,Which failures stopped Red Bull cars most often in 2016?,constructor_reliability,(ask to rephrase)
+embedding_unmasked,"Between Sebastian Vettel and Charles Leclerc, who finished in front more at Ferrari?",head_to_head,(ask to rephrase)
+embedding_unmasked,Head to head: Max Verstappen against Daniel Ricciardo,head_to_head,(ask to rephrase)
+embedding_unmasked,"Who had the upper hand, Jenson Button or Rubens Barrichello?",head_to_head,driver_teams
+embedding_unmasked,Compare Lewis Hamilton with George Russell as team-mates,head_to_head,(ask to rephrase)
+embedding_unmasked,How did Esteban Ocon fare against Fernando Alonso at Alpine?,head_to_head,(ask to rephrase)
+embedding_unmasked,Who took the chequered flag first at the 2021 Dutch Grand Prix?,race_result,(ask to rephrase)
+embedding_unmasked,Give me the top three at Suzuka in 2005,race_result,(ask to rephrase)
+embedding_unmasked,In which country is the Hungaroring?,circuit_info,(ask to rephrase)
+embedding_unmasked,How many championship races has Silverstone hosted?,circuit_info,(ask to rephrase)
+embedding_unmasked,Who is the most successful driver at Monza?,circuit_info,(ask to rephrase)
+embedding_unmasked,Tell me about Interlagos,circuit_info,(ask to rephrase)
+embedding_unmasked,How many times did Lewis Hamilton start from pole in 2015?,qualifying_stats,(ask to rephrase)
+embedding_unmasked,How often did Carlos Sainz make it into Q3 in 2022?,qualifying_stats,(ask to rephrase)
+embedding_unmasked,How many poles did Michael Schumacher take in his career?,qualifying_stats,driver_season_stats
+embedding_unmasked,How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,grid_gains,race_result
+embedding_unmasked,Who moved up the field the most at Baku in 2017?,grid_gains,(ask to rephrase)
+embedding_unmasked,Season recap for 2018,season_summary,(ask to rephrase)
+embedding_unmasked,Which constructors did Mark Webber drive for?,driver_teams,(ask to rephrase)
+embedding_unmasked,Who did Kimi Räikkönen race for in 2010?,driver_teams,(ask to rephrase)
+embedding_unmasked,Who designed the 2022 Red Bull car?,out_of_scope,(ask to rephrase)
+embedding_unmasked,What is Max Verstappen's contract worth?,out_of_scope,(ask to rephrase)
+rules [holdout],How many Grands Prix did Red Bull win in 2013?,constructor_season_stats,circuit_info
+rules [holdout],How often did Sauber cars break down in 2012?,constructor_reliability,(ask to rephrase)
+rules [holdout],What share of Alpine entries finished in 2022?,constructor_reliability,(ask to rephrase)
+rules [holdout],Which team won the race at Monaco in 2021?,race_result,driver_teams
+embedding [holdout],How many times did Jenson Button win in 2009?,driver_season_stats,(ask to rephrase)
+embedding [holdout],How many Grands Prix did Red Bull win in 2013?,constructor_season_stats,race_result
+embedding [holdout],Which team won the race at Monaco in 2021?,race_result,circuit_info
+embedding [holdout],Who made up the most ground at the 2016 Brazilian Grand Prix?,grid_gains,(ask to rephrase)
+embedding [holdout],Who left their team between 2007 and 2008?,team_changes,(ask to rephrase)
+embedding [holdout],What helmet does Lewis Hamilton wear?,out_of_scope,(ask to rephrase)
+embedding [holdout],Which driver has the most Instagram followers?,out_of_scope,(ask to rephrase)
+embedding [holdout],What's the best restaurant in Monaco?,out_of_scope,(ask to rephrase)
+embedding_unmasked [holdout],How many times did Jenson Button win in 2009?,driver_season_stats,driver_teams
+embedding_unmasked [holdout],What's Mark Webber's tally of podiums across his whole career?,driver_season_stats,(ask to rephrase)
+embedding_unmasked [holdout],Sergio Perez points 2023,driver_season_stats,(ask to rephrase)
+embedding_unmasked [holdout],Has Lando Norris ever won at Silverstone?,driver_circuit_record,(ask to rephrase)
+embedding_unmasked [holdout],Give me Sebastian Vettel's numbers at the Circuit of the Americas,driver_circuit_record,(ask to rephrase)
+embedding_unmasked [holdout],Average finish of Kimi Räikkönen at Spa,driver_circuit_record,(ask to rephrase)
+embedding_unmasked [holdout],How many Grands Prix did Red Bull win in 2013?,constructor_season_stats,(ask to rephrase)
+embedding_unmasked [holdout],List the main causes of Toro Rosso retirements in 2015,constructor_reliability,(ask to rephrase)
+embedding_unmasked [holdout],Did Pierre Gasly beat Yuki Tsunoda more often?,head_to_head,(ask to rephrase)
+embedding_unmasked [holdout],Team-mate record of Kevin Magnussen versus Nico Hülkenberg,head_to_head,(ask to rephrase)
+embedding_unmasked [holdout],Who were the top three finishers at the 2020 Turkish Grand Prix?,race_result,grid_gains
+embedding_unmasked [holdout],Which team won the race at Monaco in 2021?,race_result,(ask to rephrase)
+embedding_unmasked [holdout],Which city is Albert Park in?,circuit_info,(ask to rephrase)
+embedding_unmasked [holdout],Which driver has won the most at Silverstone?,circuit_info,(ask to rephrase)
+embedding_unmasked [holdout],Average qualifying position of Lando Norris in 2024,qualifying_stats,(ask to rephrase)
+embedding_unmasked [holdout],Who made up the most ground at the 2016 Brazilian Grand Prix?,grid_gains,(ask to rephrase)
+embedding_unmasked [holdout],How many times did Valtteri Bottas pit at the 2021 Monaco Grand Prix?,pit_stops,(ask to rephrase)
+embedding_unmasked [holdout],Give me a summary of the 1991 season,season_summary,(ask to rephrase)
+embedding_unmasked [holdout],Transfers between the 2022 and 2023 seasons,team_changes,(ask to rephrase)
+embedding_unmasked [holdout],Who did Fernando Alonso race for in 2015?,driver_teams,(ask to rephrase)
+embedding_unmasked [holdout],What helmet does Lewis Hamilton wear?,out_of_scope,(ask to rephrase)
+embedding_unmasked [holdout],Which driver has the most Instagram followers?,out_of_scope,(ask to rephrase)
+embedding_unmasked [holdout],What's the best restaurant in Monaco?,out_of_scope,(ask to rephrase)
+hybrid [holdout],How many Grands Prix did Red Bull win in 2013?,constructor_season_stats,circuit_info
+hybrid [holdout],Which team won the race at Monaco in 2021?,race_result,driver_teams
+embedding [qa_testset],Which driver gained the most places at the 2021 Italian Grand Prix?,grid_gains,(ask to rephrase)
+embedding [qa_testset],How many places did Lewis Hamilton gain at the 2021 São Paulo Grand Prix?,grid_gains,(ask to rephrase)
+embedding [qa_testset],How many wins did Schumacher have?,driver_season_stats,(ask to rephrase)
+embedding [qa_testset],How many wins did Verstappen have?,driver_season_stats,(ask to rephrase)
+embedding [qa_testset],Who will win the 2025 championship?,out_of_scope,constructor_season_stats
+embedding [qa_testset],Which tyre compound did Verstappen use at the 2021 Abu Dhabi Grand Prix?,out_of_scope,race_result
+embedding [qa_testset],What is the capital of Italy?,out_of_scope,grid_gains
+embedding [qa_testset],How did Kimi Räikkönen do in 2010?,driver_season_stats,driver_teams
+embedding_unmasked [qa_testset],How many podiums did Valtteri Bottas get in 2019?,driver_season_stats,(ask to rephrase)
+embedding_unmasked [qa_testset],How many points did Fernando Alonso score in 2006?,driver_season_stats,(ask to rephrase)
+embedding_unmasked [qa_testset],How many places did Lewis Hamilton gain at the 2021 São Paulo Grand Prix?,grid_gains,(ask to rephrase)
+embedding_unmasked [qa_testset],How many wins did Verstappen have?,driver_season_stats,driver_circuit_record
+embedding_unmasked [qa_testset],How many pole positions did Juan Fangio get in 1955?,qualifying_stats,(ask to rephrase)
+embedding_unmasked [qa_testset],How did Kimi Räikkönen do in 2010?,driver_season_stats,(ask to rephrase)

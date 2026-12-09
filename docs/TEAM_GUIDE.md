@@ -1,0 +1,42 @@
+# Team guide: who owns what, and how to explain it
+
+The parts follow the task-allocation table in the Milestone 3 description. Each member is assessed mainly on their own part. Each member must also be able to trace one question through the whole pipeline. Practise with the walk-through below.
+
+## End-to-end trace of one question (everyone)
+
+**"How many wins did Hamilton have at Silverstone before 2020?"**
+
+1. **Entities** (`graphrag/entities.py`, `lexicon.py`). The longest alias match finds *hamilton* and *silverstone*. *hamilton* matches both Lewis and Duncan Hamilton. Lewis has more than 90% of the starts of the drivers with that name, so he is chosen, and the trace notes it. *before 2020* becomes the season range up to 2019.
+2. **Intent** (`classify_rules.py`, deployed in hybrid mode). The words *wins … at*, with one driver and one circuit, give `driver_circuit_record`. If no rule had fired, the MiniLM embedding classifier would decide, and it asks the user to rephrase when its score is low or too close to the second intent.
+3. **Session** (`session.py`, `entities.resolve`). Driver, circuit and season fill the template slots and are stored in the entity cache. A follow-up such as *"What about Monaco?"* replaces only the circuit and keeps the cached intent.
+4. **Template** (`templates.py`, `kg.py`). `driver_circuit_record` runs on `Driver<-Result->Race->Circuit, Result->Status` with the parameters `$driver_id`, `$circuit_id` and `$end_year = 2019`. It returns named columns: `race_starts = 13`, `wins = 6`, `podiums = 9`, and so on. Zero rows would give *"The knowledge graph has no data for that question."* with no LLM call.
+5. **LLM** (`llm/prompts.py`, `llm/providers.py`). The prompt has three parts. The persona is PitWall, a careful statistics assistant. The context holds the question, intent, entities, rows and scope line. The task is to copy numbers exactly, add nothing, and state the scope. Two models answer side by side. A failed call shows *API connection error* plus a direct reading of the rows (`readers.py`).
+6. **Interface** (`app.py`). The retrieval trace comes first: intent, entities and their source, Cypher, parameters, rows, and for graph results a drawing plus node, edge and statement tables. Then come the two answers. The turn is appended to `logs/turns.jsonl`.
+
+## Member 1: intent classification and entity extraction (1.a, extraction in 1.b)
+Owns `classify_rules.py`, `classify_embed.py`, `embedder.py`, `intents.py`, `entities.py`, `lexicon.py`, `evaluation/data/intent_labelled.csv` and `intent_holdout.csv`, and `evaluation/run_intent_eval.py`.
+* **Rule-based classifier.** It combines vocabulary patterns, including paraphrases such as "chequered flag" for wins and "unreliable" for reliability, with entity signals. Two drivers point to head-to-head; a Grand Prix plus a year points to race-level intents. A message is out of scope only when it has an unanswerable-topic word (weather, salary, tyres…) and no strong intent signal, or when it has no F1 content at all.
+* **Embedding classifier.** It uses all-MiniLM-L6-v2 (384 dimensions, mean pooling). Names and years are masked (DRIVER, TEAM, YEAR…) before embedding, which raised hold-out accuracy from 0.49 to 0.82. The minimum score is 0.60 and the margin over the second intent is 0.02, both chosen by leave-one-out on the examples. Below either one, it asks the user to rephrase. It never decides out of scope by similarity alone.
+* **Deployed: hybrid** (rules first, embedding when no rule fires). It is best on the hold-out set, which was written before tuning: 0.956 against 0.911 for rules and 0.822 for embeddings. Rules are precise but miss new wordings; embeddings generalise but confuse neighbouring intents.
+* **Entity extraction.** It uses longest-alias matching over full names, surnames, three-letter codes, nicknames, team aliases ("redbull", "mercedes amg") and circuit names or cities. It handles accents and possessives ("Leclerc's"). Common words count only when capitalised, so "driver" is not Paddy Driver. A surname shared by several drivers produces a clarification question, unless a season narrows it down or one driver has 90% or more of the starts.
+
+## Member 2: graph retrieval and prediction (2, 4, QA test set, error analysis)
+Owns `templates.py`, `kg.py`, `reference.py`, `prediction/`, `scripts/check_templates.py`, `scripts/build_graph.py`, `evaluation/data/qa_testset.json`, `evaluation/run_explanations.py`, and the error-analysis section.
+* **Templates.** There are 20 templates for 13 question types. 10 of the types are new compared with the five Milestone 2 queries. Every type crosses at least 2 hops except circuit location (1 hop). Driver at circuit, head-to-head and team changes take more than one entity. All user values are `$parameters`, optional filters are written as `$p IS NULL OR …`, columns are named, and every template ends with `LIMIT` or an aggregation.
+* **Verification.** All 165 template cases match an independent pandas calculation (`check_templates.py`). An empty result produces the fixed no-data sentence without an LLM call.
+* **Prediction.** The 28 features are computed with the Milestone 1 code from the Milestone 1 CSVs, with the same leakage rules, and match the Milestone 1 modelling table exactly. The saved pipeline is loaded, never refitted, and the Milestone 1 threshold of 0.416 sets the class. SHAP `TreeExplainer` runs live; contributions of the missing-value indicators are folded into their feature, and the base value is 0.139. LIME uses the Milestone 1 settings: 4,000 samples, seed 42.
+* **Explanation prompt.** It holds the feature values, the strongest positive and negative contributions in percentage points, the Milestone 1 global SHAP findings, and graph facts restricted to races strictly before the race date (`$before_date`). Causal wording is not allowed.
+
+## Member 3: LLM layer (3)
+Owns `llm/providers.py`, `llm/prompts.py`, `llm/fewshot.json`, `scripts/build_fewshot.py`, `evaluation/metrics.py`, `run_qa_eval.py`, `summarize.py`, `make_qualitative_sheet.py`, and `models.yaml`.
+* **Prompt.** Persona, then context (question, intent, entities, rows with a scope line), then task (rules). v1 always shows three fixed worked examples; v2 shows only the example for the question's intent (`fewshot_v2.json`).
+* **Comparison.** Qwen3-0.6B, SmolLM2-135M and TinyLlama-1.1B (2-bit) on the same prompts and rows, zero- and few-shot, plus the no-LLM direct reading as a reference. Groq models are ready in `models.yaml` once a key is set.
+* **Metrics.** Correctness (gold values from the correct template appear), faithfulness (no number or name outside the context), refusal on insufficient context, latency and tokens, plus explanation fidelity for the prediction path.
+* **Before/after.** The weakest metric of the first run was faithfulness under few-shot prompting: the fixed examples leaked into unrelated answers. Prompt v2 shows only the example for the question's own intent and passes the full question for follow-ups. Result for Qwen3 few-shot: correctness 0.837 → 0.952, faithfulness 0.935 → 0.968 (REPORT.md, section 5.6). Also know the negative result: refusal rules did not work for a 0.6 B model.
+
+## Member 4: session state and integration (5)
+Owns `session.py`, `pipeline.py`, `app.py`, `viz.py`, `readers.py`, and the turn log.
+* **Entity cache.** A follow-up replaces only the slots it names. "And in 2020?" replaces the season; "What about Norris?" replaces the driver; "he" reuses the cached driver. An out-of-scope turn does not clear the cache. The cache is shown in the sidebar.
+* **Clarification turns.** The pending clarification is stored. The next message is matched to an option ("Michael", "the second one", "2"), and the original question is then answered.
+* **Trace and log.** The trace appears before the answers. Graph results get a plotly drawing, node and edge tables and relationship statements. Every turn and every prediction is a JSON line in `logs/turns.jsonl`.
+* **Prediction form.** Fields are pre-filled from chat: driver, race, grid and qualifying, plus the other pre-race facts read by `parse_prerace` (championship position, wins so far, home race, pit-lane start, gap to pole…). Defaults have gray labels. Each feature has its input type, range, unit and help text. A missing or out-of-range value produces an error message and no probability.

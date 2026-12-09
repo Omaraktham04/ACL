@@ -1,0 +1,331 @@
+Q01 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[15]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    4.6s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    1.4s
+llama_context: n_ctx_seq (4096) > n_ctx_train (2048) -- possible training context overflow
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   26.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.6s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   2.6s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  14.0s
+Q02 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[134]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.2s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=True    1.4s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   24.8s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.8s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   2.3s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  13.4s
+Q03 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[6]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.1s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   2.4s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   24.1s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.9s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.9s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   17.5s
+Q04 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[11.5]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.3s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   1.6s
+   local/tinyllama-1.1b   zero-v2  corr=0.00 faithful=True   25.4s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    7.6s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.9s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  16.5s
+Q05 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[519]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.6s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    1.3s
+   local/tinyllama-1.1b   zero-v2  corr=0.00 faithful=True   25.8s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    7.3s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   3.7s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  12.9s
+Q06 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[19]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.0s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   1.9s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.9s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    7.7s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   2.3s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  14.0s
+Q07 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[266, 320]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    6.5s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    3.4s
+   local/tinyllama-1.1b   zero-v2  corr=0.50 faithful=False  26.4s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   12.1s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   4.4s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  22.4s
+Q08 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[10]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    4.9s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   2.7s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.8s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   11.6s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   5.6s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  22.7s
+Q09 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[32, 12]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.9s
+   local/smollm2-135m     zero-v2  corr=0.50 faithful=False   2.2s
+   local/tinyllama-1.1b   zero-v2  corr=0.50 faithful=True   25.2s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    7.7s
+   local/smollm2-135m     few-v2   corr=0.50 faithful=False   2.5s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  15.8s
+Q10 kind=clarify  ok=True  intent_ok=True  slots_ok=False retrieval_ok=None  gold=[]
+Q11 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Max Verstappen']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.6s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   3.1s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   26.2s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    8.9s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   5.0s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  14.9s
+Q12 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Felipe Massa', 'Fernando Alonso', 'Kimi Räikkönen']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    7.0s
+   local/smollm2-135m     zero-v2  corr=0.67 faithful=False   1.5s
+   local/tinyllama-1.1b   zero-v2  corr=0.67 faithful=True   26.7s
+   local/qwen3-0.6b       few-v2   corr=0.33 faithful=True    8.5s
+   local/smollm2-135m     few-v2   corr=0.33 faithful=True    2.9s
+   local/tinyllama-1.1b   few-v2   corr=0.33 faithful=False  15.0s
+Q13 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Japan']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    6.3s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   2.0s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    9.6s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   5.1s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   33.4s
+Q14 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[74]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    4.6s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   1.8s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   26.3s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   10.8s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   4.0s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  20.3s
+Q15 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[13]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.7s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    2.9s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.9s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    8.2s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.2s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   15.4s
+Q16 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[20]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    2.6s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    2.5s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    8.4s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=True    2.4s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  16.1s
+Q17 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Valtteri Bottas', 16]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.9s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    3.0s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   27.1s
+   local/qwen3-0.6b       few-v2   corr=0.50 faithful=True   10.5s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   4.9s
+   local/tinyllama-1.1b   few-v2   corr=0.50 faithful=False  35.5s
+Q18 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[9]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.5s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   2.6s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=False  24.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    7.5s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   2.8s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  24.4s
+Q19 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Oscar Piastri', '27.489']
+   local/qwen3-0.6b       zero-v2  corr=0.00 faithful=True    6.9s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    3.3s
+   local/tinyllama-1.1b   zero-v2  corr=0.50 faithful=True   29.3s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   17.3s
+   local/smollm2-135m     few-v2   corr=0.50 faithful=False   7.3s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  41.5s
+Q20 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[2]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.1s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=True    2.5s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   26.0s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   12.9s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   6.8s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  26.2s
+Q21 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Nico Rosberg', 385]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    5.4s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   2.5s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.7s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   11.1s
+   local/smollm2-135m     few-v2   corr=0.50 faithful=False   4.1s
+   local/tinyllama-1.1b   few-v2   corr=0.50 faithful=False  19.1s
+Q22 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[20]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    6.9s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    3.5s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   27.3s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   16.3s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   5.4s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   35.5s
+Q23 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Carlos Sainz', 'Daniel Ricciardo', 'Esteban Ocon', 'Lance Stroll', 'Sebastian Vettel', 'Sergio Pérez']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    7.1s
+   local/smollm2-135m     zero-v2  corr=0.17 faithful=False   2.8s
+   local/tinyllama-1.1b   zero-v2  corr=0.50 faithful=True   26.3s
+   local/qwen3-0.6b       few-v2   corr=0.83 faithful=True   10.5s
+   local/smollm2-135m     few-v2   corr=0.50 faithful=False   4.6s
+   local/tinyllama-1.1b   few-v2   corr=0.33 faithful=True   33.6s
+Q24 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Carlos Sainz', 'Charles Leclerc', 'Daniel Ricciardo', 'Kimi Räikkönen', 'Lance Stroll', 'Pierre Gasly', 'Sergio Pérez']
+   local/qwen3-0.6b       zero-v2  corr=0.86 faithful=True    9.8s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=True    1.6s
+   local/tinyllama-1.1b   zero-v2  corr=0.43 faithful=True   27.5s
+   local/qwen3-0.6b       few-v2   corr=0.86 faithful=True   12.5s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=True    3.3s
+   local/tinyllama-1.1b   few-v2   corr=0.29 faithful=True   34.4s
+Q25 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Minardi', 'Renault', 'McLaren', 'Ferrari', 'Alpine F1 Team', 'Aston Martin']
+   local/qwen3-0.6b       zero-v2  corr=0.83 faithful=True    5.4s
+   local/smollm2-135m     zero-v2  corr=0.33 faithful=False   2.6s
+   local/tinyllama-1.1b   zero-v2  corr=0.50 faithful=False  28.1s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   13.3s
+   local/smollm2-135m     few-v2   corr=0.67 faithful=False   5.5s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   33.1s
+Q26 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Force India']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.4s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   1.7s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=False  25.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.9s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   2.9s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  15.7s
+Q27 kind=clarify  ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q28 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[91]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.3s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   2.1s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.6s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=False   6.9s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.3s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  14.2s
+Q29 kind=clarify  ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q30 kind=clarify  ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q31 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[2]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    4.4s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   2.5s
+   local/tinyllama-1.1b   zero-v2  corr=0.00 faithful=True   23.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.3s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=True    2.2s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  13.0s
+Q32 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[1]
+   local/qwen3-0.6b       zero-v2  corr=0.00 faithful=True    4.0s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=False   2.7s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   26.4s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.9s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.4s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  13.0s
+Q33 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[277, 320]
+   local/qwen3-0.6b       zero-v2  corr=0.50 faithful=True    4.9s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   2.6s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   25.2s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True   12.0s
+   local/smollm2-135m     few-v2   corr=1.00 faithful=False   5.4s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=True   32.9s
+Q34 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=['Lewis Hamilton']
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    6.1s
+   local/smollm2-135m     zero-v2  corr=0.00 faithful=False   2.8s
+   local/tinyllama-1.1b   zero-v2  corr=1.00 faithful=True   24.5s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    9.3s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   3.0s
+   local/tinyllama-1.1b   few-v2   corr=0.00 faithful=False  15.4s
+Q35 kind=answer   ok=True  intent_ok=True  slots_ok=True  retrieval_ok=True  gold=[278]
+   local/qwen3-0.6b       zero-v2  corr=1.00 faithful=True    3.2s
+   local/smollm2-135m     zero-v2  corr=1.00 faithful=True    1.3s
+   local/tinyllama-1.1b   zero-v2  corr=0.00 faithful=False  25.0s
+   local/qwen3-0.6b       few-v2   corr=1.00 faithful=True    6.6s
+   local/smollm2-135m     few-v2   corr=0.00 faithful=False   2.1s
+   local/tinyllama-1.1b   few-v2   corr=1.00 faithful=False  12.5s
+Q36 kind=refuse   ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q37 kind=refuse   ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q38 kind=refuse   ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q39 kind=refuse   ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q40 kind=refuse   ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q41 kind=empty    ok=True  intent_ok=True  slots_ok=True  retrieval_ok=None  gold=[]
+Q42 kind=empty    ok=True  intent_ok=True  slots_ok=None  retrieval_ok=None  gold=[]
+Q43 kind=empty    ok=True  intent_ok=True  slots_ok=True  retrieval_ok=None  gold=[]
+Q44 kind=empty    ok=True  intent_ok=True  slots_ok=True  retrieval_ok=None  gold=[]
+Q45 kind=predict  ok=True  intent_ok=True  slots_ok=True  retrieval_ok=None  gold=[]
+{
+ "system": {
+  "items": 45,
+  "kind_accuracy": 1.0,
+  "intent_accuracy": 1.0,
+  "oos_refusal_rate": 1.0,
+  "false_refusals": 0,
+  "clarification_accuracy": 1.0,
+  "empty_result_accuracy": 1.0,
+  "answer_items": 31,
+  "retrieval_accuracy_on_answer_items": 1.0
+ },
+ "models": {
+  "direct-reading (no LLM) | none": {
+   "answers": 31,
+   "correctness": 1.0,
+   "fully_correct": 1.0,
+   "faithfulness": 1.0,
+   "insufficient_context_refusal": null,
+   "false_refusal": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 0.0,
+   "mean_input_tokens": 0.0,
+   "mean_output_tokens": 0.0
+  },
+  "local/qwen3-0.6b | zero-v2": {
+   "answers": 31,
+   "correctness": 0.909,
+   "fully_correct": 0.839,
+   "faithfulness": 1.0,
+   "insufficient_context_refusal": 0.333,
+   "false_refusal": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 5.0,
+   "mean_input_tokens": 555.7,
+   "mean_output_tokens": 59.9
+  },
+  "local/smollm2-135m | zero-v2": {
+   "answers": 31,
+   "correctness": 0.376,
+   "fully_correct": 0.323,
+   "faithfulness": 0.387,
+   "insufficient_context_refusal": 0.167,
+   "false_refusal": 0.161,
+   "api_errors": 0,
+   "mean_latency_s": 2.33,
+   "mean_input_tokens": 588.5,
+   "mean_output_tokens": 198.7
+  },
+  "local/tinyllama-1.1b | zero-v2": {
+   "answers": 31,
+   "correctness": 0.761,
+   "fully_correct": 0.645,
+   "faithfulness": 0.839,
+   "insufficient_context_refusal": 0.333,
+   "false_refusal": 0.065,
+   "api_errors": 0,
+   "mean_latency_s": 25.92,
+   "mean_input_tokens": 617.0,
+   "mean_output_tokens": 249.6
+  },
+  "local/qwen3-0.6b | few-v2": {
+   "answers": 31,
+   "correctness": 0.952,
+   "fully_correct": 0.871,
+   "faithfulness": 0.968,
+   "insufficient_context_refusal": 0.167,
+   "false_refusal": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 9.53,
+   "mean_input_tokens": 1113.3,
+   "mean_output_tokens": 69.5
+  },
+  "local/smollm2-135m | few-v2": {
+   "answers": 31,
+   "correctness": 0.516,
+   "fully_correct": 0.419,
+   "faithfulness": 0.129,
+   "insufficient_context_refusal": 0.167,
+   "false_refusal": 0.065,
+   "api_errors": 0,
+   "mean_latency_s": 3.74,
+   "mean_input_tokens": 1187.5,
+   "mean_output_tokens": 141.2
+  },
+  "local/tinyllama-1.1b | few-v2": {
+   "answers": 31,
+   "correctness": 0.547,
+   "fully_correct": 0.484,
+   "faithfulness": 0.258,
+   "insufficient_context_refusal": 0.0,
+   "false_refusal": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 21.43,
+   "mean_input_tokens": 1241.7,
+   "mean_output_tokens": 122.5
+  }
+ }
+}

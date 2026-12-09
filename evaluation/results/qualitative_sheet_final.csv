@@ -1,0 +1,498 @@
+item,intent,question,model,answer,causal_auto,fluency_rater1,fluency_rater2,causal_rater1,causal_rater2
+1,driver_season_stats,What was Lewis Hamilton's points total in the 2018 season?,local/qwen3-0.6b,"Lewis Hamilton earned 11 wins, 17 podiums, and 408 points in the 2018 season. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included.",,5,5,no,no
+2,driver_season_stats,What was Lewis Hamilton's points total in the 2018 season?,local/smollm2-135m,"Lewis Hamilton won 11 of his 20 races in 2018, with 43 points and a best finish of 5. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.",,4,3,no,no
+3,driver_season_stats,What was Lewis Hamilton's points total in the 2018 season?,local/tinyllama-1.1b,"What was Lewis Hamilton's points total in the 2018 season, according to your task? Answer:
+Such a task is asking for the answer of a question. The answer is what you are looking for. In this case, the answer is the driver's points during the 2018 season. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included. Answer your task by using only names and numbers that appear in the rows or in the question, and copy them exactly. In this case, the answer is the driver's points during the 2018 season. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included. Answer your task by using only names and numbers that appear in the rows or in the question, and copy them exactly. In this case, the answer is the driver's points during the 2018 season. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included. Answer your task by using only names and numbers that appear in the rows or in the question, and",,1,1,no,no
+4,driver_season_stats,Count the victories Fernando Alonso took in 2005.,local/qwen3-0.6b,"Fernando Alonso won 7 of his 19 races in 2005, with 15 podiums and 133 points. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included.",,5,5,no,no
+5,driver_season_stats,Count the victories Fernando Alonso took in 2005.,local/smollm2-135m,"Fernando Alonso won 7 of his 15 races in 2005, with 8 podiums and 392 points. Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.",,4,4,no,no
+6,driver_season_stats,Count the victories Fernando Alonso took in 2005.,local/tinyllama-1.1b,"Sebastan Velloz Alonso won 13 points in 2005, with 7 wins and 13 podiums. Scope: Grand Prix results only, so sprint-points and historic dropped-score rules are not included.",,4,4,no,no
+7,driver_season_stats,Did Valtteri Bottas get many podium finishes in 2020?,local/qwen3-0.6b,"Valtteri Bottas had 2 podiums in 2020. Scope: Grand Prix results only, so sprint points and historic dropped-score rules are not included.",,5,5,no,no
+8,driver_season_stats,Did Valtteri Bottas get many podium finishes in 2020?,local/smollm2-135m,"Valtteri Bottas won 17 of his 20 races in 2020, with 392 points. Scope: Grand Prix results only; so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.",,4,3,no,no
+9,driver_season_stats,Did Valtteri Bottas get many podium finishes in 2020?,local/tinyllama-1.1b,"Sebastian Vettel got 2 podiums and 17 wins in 2020, which is a part of his Grand Prix results. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included.",,3,4,no,no
+10,driver_season_stats,Give me Nico Rosberg's career numbers.,local/qwen3-0.6b,"Nico Rosberg won 23 of his 206 races in 2016, with 57 podiums and 1594.5 points. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included.",,4,4,no,no
+11,driver_season_stats,Give me Nico Rosberg's career numbers.,local/smollm2-135m,"Nico Rosberg won 23 of his 50 races in 2016, with 47 podiums and 892 points. Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.",,4,4,no,no
+12,driver_season_stats,Give me Nico Rosberg's career numbers.,local/tinyllama-1.1b,"Nico Rosberg won 23 points in 2016, with 594 races and 1594. Scope: Grand Prix results only, so sprint-race points and historic dropped-score rules are not included.",,2,2,no,no
+13,driver_circuit_record,What is Max Verstappen's best result at Interlagos?,local/qwen3-0.6b,"Max Verstappen scored 6 podiums in his 9 races at Autódromo José Carlos Pace between 2015 and 2024, with a best finish of 1. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",,4,5,no,no
+14,driver_circuit_record,What is Max Verstappen's best result at Interlagos?,local/smollm2-135m,"Max Verstappen scored 3 podiums in his 9th start at Autódromo José Carlos Pace between 2015 and 2024, and 6 of them were wins. His average finishing position there is 8.33. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",,3,3,no,no
+15,driver_circuit_record,What is Max Verstappen's best result at Interlagos?,local/tinyllama-1.1b,"Max Verstappen scored 6 wins at the Autodromo José Carlos Pace between 2015 and 2024, but his best result was a 3rd place finish. Scope: races he started at this circuit; the average uses the final classification order to count the best finish position.",,4,3,no,no
+16,driver_circuit_record,How many times did Lewis Hamilton win at the Hungaroring?,local/qwen3-0.6b,"Lewis Hamilton has 8 wins at the Hungaroring circuit. His average finishing position is 3.39, and he has 12 podiums in his 18 races. Scope: races he started; retirements count at the back.",,5,4,no,no
+17,driver_circuit_record,How many times did Lewis Hamilton win at the Hungaroring?,local/smollm2-135m,"Lewis Hamilton won 1 time at the Hungaroring.
+Racer: Lewis Hamilton, driver of the Hungaroring
+Question: How many times did Hamilton win at the Hungaroring?
+Detected intent: driver_circuit_record (A driver's record at one circuit: starts, wins, podiums, average and best finish, optionally limited to years.)
+Extracted entities: season = all seasons; driver = Hamilton; circuit = Hungaroring
+Retrieved results:
+[driver_circuit_record] A driver's starts, wins, podiums, average and best finish at one circuit.
+Scope: Counts races the driver started at this circuit (non-qualifiers and withdrawals excluded); the average finishing position uses the final classification order, so retirements count at the back.
+Rows (1):
+{""driver"": ""Lewis Hamilton"", ""circuit"": ""Hungaroring"", ""first_year"": 2007, ""last_year"": 2024, ""race_starts"": 18, ""wins"": 9, ""podiums"": 12, ""avg_finish_position"": 3.56, """,,2,1,no,no
+18,driver_circuit_record,How many times did Lewis Hamilton win at the Hungaroring?,local/tinyllama-1.1b,"Kim Hamilton has won 12 times at the Circuit de Spa-Francorchamps, and his average finishing position is 8.39. Scope: races he started at this circuit; the average uses the final classification order to retire. Answer: driver_circuit_record (A driver's record at one circuit: starts, wins, podiums, average and best finish, optionally limited to years) Extracted entities: season = all seasons; driver = Kim Hamilton; circuit = Circuit de Spa-Francorchamps
+Extended task:
+Detected intent: driver_circuit_record (A driver's record at one circuit: starts, wins, podiums, average and best finish, optionally limited to years) Extracted entities: season = all seasons; driver = Kim Hamilton; circuit = Circuit de Spa-Francorchamps
+Extended task:
+Detected intent: driver_circuit_record (A driver's record at one circuit: starts, wins, podiums, average and best finish, optionally limited to years) Extended task:
+Detected intent: driver_circuit_record (A",,2,1,no,no
+19,driver_circuit_record,Show me Sebastian Vettel's record at Marina Bay.,local/qwen3-0.6b,"Sebastian Vettel scored 8 podiums in his 13 starts at the Marina Bay Street Circuit between 2008 and 2022, with 5 wins. His average finishing position is 4, and he finished best finish 1st. Scope: races he started at this circuit; retirements count at the back.",,3,4,no,no
+20,driver_circuit_record,Show me Sebastian Vettel's record at Marina Bay.,local/smollm2-135m,"Sebastian Vettel scored 10.5 points in his 23 races at the Marina Bay Street Circuit between 2018 and 2024, and 9.7 of them were wins. His average finishing position there is 6.2. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",,3,3,no,no
+21,driver_circuit_record,Show me Sebastian Vettel's record at Marina Bay.,local/tinyllama-1.1b,"Kimi Värkén scored 8 podiums in his 13 starts at Marina Bay Street Circuit between 2008 and 2022. His average finishing position there is 4, which shows that he has won 5 times. Scope: races he started at this circuit; the average uses the final classification order to count the number of wins and podiums.",,3,2,no,no
+22,driver_circuit_record,What's Fernando Alonso's average finishing position at Suzuka?,local/qwen3-0.6b,"Fernando Alonso scored 4 podiums in his 18 starts at the Suzuka Circuit, with an average finishing position of 9.72. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",,5,5,no,no
+23,driver_circuit_record,What's Fernando Alonso's average finishing position at Suzuka?,local/smollm2-135m,"Fernando Alonso scored 10.5 podiums in his 23 starts at the Suzuka Circuit between 2019 and 2024, and 8 of them were wins. His average finishing position there is 7.67. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",,4,3,no,no
+24,driver_circuit_record,What's Fernando Alonso's average finishing position at Suzuka?,local/tinyllama-1.1b,"Kimi Räikkönen scored 4 wins at Suzera Circuit between 2001 and 2024, but the average finishing position for him is not specified in the given dataset. Scope: races he started at this circuit; the average uses the final classification order to count the number of races won by the driver.",,4,2,no,no
+25,constructor_season_stats,What were Mercedes' points in 2019?,local/qwen3-0.6b,"Mercedes scored 739 points in 2019 from 42 car entries across 21 races, with 15 wins and 32 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",,5,5,no,no
+26,constructor_season_stats,What were Mercedes' points in 2019?,local/smollm2-135m,"Mercedes scored 739 points in 2019 from 42 car entries across 21 races, with 8 podiums and a total of 156 race points. Scope: race points from Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings. A podium finish is counted per car.",,4,5,no,no
+27,constructor_season_stats,What were Mercedes' points in 2019?,local/tinyllama-1.1b,"Mercedes scored 739 points in 2019 from 32 car entries across 21 races, with 15 wins and 32 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",,4,5,no,no
+28,constructor_season_stats,How many races did Ferrari win in 2004?,local/qwen3-0.6b,"Ferrari won 15 races in 2004 from 36 car entries, with 29 podium finishes and a total of 262 points. Scope: race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included.",,5,5,no,no
+29,constructor_season_stats,How many races did Ferrari win in 2004?,local/smollm2-135m,"Ferrari won 29 races in 2014, including 36 podiums and 57 grand prix. Scope: race points from Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings. A podium finish is counted per car.
+Rows (1):
+{""constructor"": ""Ferrari"", ""first_season"": 2014, ""last_season"": 2014, ""races"": 35, ""car_entries"": 68, ""points"": 79, ""wins"": 22, ""podium_finishes"": 22}
+
+### Task
+Answer the question using only the retrieved results above.
+- Use only names and numbers that appear in the rows or in the question, and copy them exactly.
+- Do not calculate new numbers (no sums, differences or averages that are not in the rows); a rate such as
+  0.831 may be written as 83.1%.",,2,2,no,no
+30,constructor_season_stats,How many races did Ferrari win in 2004?,local/tinyllama-1.1b,"McLaren scored 262 points in 2004 from 36 car entries across 18 races, with 26 wins and 29 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",,4,5,no,no
+31,constructor_season_stats,Total podium finishes for McLaren in 2007,local/qwen3-0.6b,"McLaren had 24 podium finishes in 2007 from 34 car entries, with 8 wins and 218 points. Scope: race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included.",,5,5,no,no
+32,constructor_season_stats,Total podium finishes for McLaren in 2007,local/smollm2-135m,"McLaren scored 218 points in 2007 from 34 car entries across 17 races, with 8 podiums and a total of 24 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings.",,3,4,no,no
+33,constructor_season_stats,Total podium finishes for McLaren in 2007,local/tinyllama-1.1b,"McLaren scored 218 points in 2007 from 34 car entries across 24 races, with 8 wins and 24 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",,4,5,no,no
+34,constructor_season_stats,How did Williams perform in 1996?,local/qwen3-0.6b,"Williams performed 12 wins, 21 podium finishes, and 16 races in 1996 from 32 car entries, with a total of 175 points. Scope: race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included.",,3,4,no,no
+35,constructor_season_stats,How did Williams perform in 1996?,local/smollm2-135m,"Williams performed 83.1% of the team's cars in 1996 on 20 races, with 7 wins and 12 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings.",,2,2,no,no
+36,constructor_season_stats,How did Williams perform in 1996?,local/tinyllama-1.1b,"McLaren scored 175 points in 1996 from 32 car entries across 21 races, with 12 wins and 21 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",,4,5,no,no
+37,constructor_reliability,How many retirements did McLaren have in 2015?,local/qwen3-0.6b,"McLaren had 14 non-classified entries out of 38, with a finish rate of 63.2%. The most frequent non-finish reasons were Gearbox (times: 3), Retired (times: 3). Scope: Top five non-finish statuses recorded for the team's cars.",,4,4,no,no
+38,constructor_reliability,How many retirements did McLaren have in 2015?,local/smollm2-135m,"The most frequent non-finish reasons were Gearbox (2), Collision (1) and Engine (1). The most common non-finishes are Gears (3) and Brakes (1). Scope: Top five non-finish reasons recorded for the team's cars.
+Rows (5):
+{""constructor"": ""McLaren"", ""first_season"": 2014, ""last_season"": 2014, ""entries"": 38, ""classified_finishes"": 24, ""not_classified"": 14, ""finish_rate"": 0.632}
+{""non_finish_reason"": ""Gearbox"", ""times"": 3}
+{
+  ""gearbox"": 2,
+  ""collision"": 1,
+  ""brakes"": 1,
+  ""engineer"" : 1,
+  ""team:"" {
+    ""car"": ""McLaren"",
+    ""year"":""2014-2016""
+  },
+  ""race:"" {
+    ""team_car"": ""Manchester City"",
+    ""year"":""2015""
+  }
+}
+{",,2,2,no,no
+39,constructor_reliability,How many retirements did McLaren have in 2015?,local/tinyllama-1.1b,"From 2015 to 2015 McLaren cars were classified as retire 3 times out of 38 entries, a non-finish status for Gearbox (3), Retired (2), Collision (1) and Brakes (1). The most frequent non-finish statuses were Power Unit (4), Retired (4), Electrical (3), Engine (3) and Suspension (3). Scope: a classified retire means: entries, classified finishes, non-finishes, finish rate and the most common non-finish.",,3,2,no,no
+40,constructor_reliability,What percentage of Ferrari's entries were classified finishes between 2010 and 2013?,local/qwen3-0.6b,"Toro Rosso had 86 classified finishes out of 118 entries, a finish rate of 0.729, and 32 entries ended without classification. The most frequent non-finish reasons were Power Unit (4), Retired (4), Electrical (3), Engine (3) and Suspension (3). Scope: A classified finish means status 'Finished' or '+N Lap(s)', counted per car entry.",,4,4,no,no
+41,constructor_reliability,What percentage of Ferrari's entries were classified finishes between 2010 and 2013?,local/smollm2-135m,"The most frequent non-finish reasons were Power Unit (4), Retired (4) and Electrical (3). The top 5 non-finishes accounted for 8.1% of the total number of entries, a rate of 0.916%.
+A Top Five Non-Finish Reason: Engine
+The most frequent non-finish reason was Engine.
+Top 2 Non-Finish Reasons: Power Unit (4), Retired (4) and Electrical (3). The top 5 reasons were Power Unit (4), Retired (4), Electrical (3), and Engine (1). Top 2 reasons were Engine (1).",,2,2,no,no
+42,constructor_reliability,What percentage of Ferrari's entries were classified finishes between 2010 and 2013?,local/tinyllama-1.1b,"From 2010 to 2013 Ferrari cars were classified as finishes, a non-finish rate of 141, and the most frequent non-finish statuses were Accidents (5), Collisions (5), Engine (1), Gearbox (1), Spun off (1). Scope: A classified finish means that Ferrari's cars were classified as finished. The most frequent non-finish statuses are not mentioned in the rows.",,2,2,no,no
+43,constructor_reliability,Which failures stopped Red Bull cars most often in 2016?,local/qwen3-0.6b,"Red Bull cars had 3 non-finish reasons, with ""Accident"" and ""Gearbox"" each occurring once. The most frequent non-finish statuses were Accident (1) and Gearbox (1). Scope: Top five non-finish statuses recorded for the team's cars.",,3,3,no,no
+44,constructor_reliability,Which failures stopped Red Bull cars most often in 2016?,local/smollm2-135m,"The most frequent non-finish reasons were Accident (1), Gearbox (2) and Retired (3). The most frequently classified finish was Gearbox (4). Scope: Top five non-finish statuses recorded for the team's cars.
+Rows (5):
+{""constructor_reliability""}",,2,2,no,no
+45,constructor_reliability,Which failures stopped Red Bull cars most often in 2016?,local/tinyllama-1.1b,"From 2016 to 2016 Red Bull cars were classified as finishers a total of 46 times out of 118 entries, a finish rate of 0.929, and 32 non-finish statuses. The most frequent non-finish statuses were Power Unit (4), Retired (3), Electrical (3), Engine (3) and Suspension (3). Scope: a classified finish means that the team's cars have been classified as finishing in this period.",,3,3,no,no
+46,constructor_reliability,Finishing rate of Haas from 2016 to 2020,local/qwen3-0.6b,"From 2016 to 2020, Haas F1 Team had a finish rate of 76.5% and classified finishes of 153 entries out of 200 total entries. The most frequent non-finish reasons were Collision (times: 10), Brakes (times: 6), and Retirement (times: 6). Scope: A classified finish means status 'Finished' or '+N Lap(s)', counted per car entry.",,4,4,no,no
+47,constructor_reliability,Finishing rate of Haas from 2016 to 2020,local/smollm2-135m,"The most frequent non-finish reasons recorded for the team's cars.
+Scope: Top five non-finish reasons recorded for the team's cars.
+Rows (1):
+{""constructor"": ""Haas F1 Team"", ""first_season"": 2016, ""last_season"": 2020, ""entries"": 354, ""classified_finishes"": 798, ""not_classified"": 42, ""finish_rate"": 0.765}
+{
+  ""constructor"": ""Haas F1 Team"",
+  ""first_season"": 2016,
+  ""last_season"": 2020,
+  ""entries"": 354,
+  ""classified_finishes"": 798,
+  ""not_classified"": 42,
+  ""finish_rate"": 0.765}
+{
+  ""constructor_nonfinish_reasons"" : {
+    ""Collision"", 
+    ""Brakes"", 
+    ""Wheel"", 
+    ""Roads"", 
+    ""Racing"", 
+    ""Bikes"", 
+    ""Fencing"", 
+    ""Lawn"", 
+    """,,1,1,no,no
+48,constructor_reliability,Finishing rate of Haas from 2016 to 2020,local/tinyllama-1.1b,"From 2016 to 2020, Finishing rate of Haas from 153 non-finishes. The most frequent non-finish statuses are: Collision (10), Brakes (6), Retired (6), Wheel (3), and wheel damage (3). Scope: A classified finish means that a team has finished finishing their season. From the season 2016–2020, the team has had 200 entries, with 153 of them being finished. The most common non-finish statuses are: Collision (10), Brakes (6), Retired (6), Wheel (3), and wheel damage (3). Scope: A classified finish means that a team has finished finishing their season. From the season 2016–2020, the team has had 200 entries, with 153 of them being finished. The most frequent non-finish statuses are: Collision (10), Brakes (6), Retired (6), Wheel (3), and wheel damage (3). Scope",,2,2,no,no
+49,head_to_head,"Between Sebastian Vettel and Charles Leclerc, who finished in front more at Ferrari?",local/qwen3-0.6b,Sebastian Vettel finished ahead Charles Leclerc 21 times and Charles Leclerc finished ahead Sebastian Vettel 17 times in their shared races. Scope: only races where both drove for Ferrari; a retirement counts as finishing behind.,,4,4,no,no
+50,head_to_head,"Between Sebastian Vettel and Charles Leclerc, who finished in front more at Ferrari?",local/smollm2-135m,"Sebastian Vettel finished ahead of Charles Leclerc 17 times in the 2023 Ferrari, and Sebastian finished ahead of Charles Leclerc 21 times in their 58 shared races. Scope: only races where both drove for the same constructor; a retirement counts as finishing behind.",,3,3,no,no
+51,head_to_head,"Between Sebastian Vettel and Charles Leclerc, who finished in front more at Ferrari?",local/tinyllama-1.1b,"As Ferrari team-mates from 2019 to 2020, Sebastian Vettel finished ahead Charles Leclerc in 38 races. Scope: only races where both drivers drove for Ferrari; a retirement counts as finishing behind.",,4,4,no,no
+52,head_to_head,Head to head: Max Verstappen against Daniel Ricciardo,local/qwen3-0.6b,"Max Verstappen and Daniel Ricciardo both finished ahead 34 times and 24 times in their shared races, respectively. Scope: only races where both drove for Red Bull; a retirement counts as finishing behind.",,3,3,no,no
+53,head_to_head,Head to head: Max Verstappen against Daniel Ricciardo,local/smollm2-135m,"Max Verstappen, a Dutch driver who won the 2016 Formula 3 World Championship, was defeated by Daniel Ricciardo in the final. The team-mate of the winner is not mentioned; the earlier example answer is about
+  Max Verstappen's victory over Daniel Ricciardo at the 2016 Formula 3 World Championship.
+Rows (1):
+{""driver_1"": ""Max Verstappen"", ""driver_2"": ""Daniel Ricciardo""}",,2,1,no,no
+54,head_to_head,Head to head: Max Verstappen against Daniel Ricciardo,local/tinyllama-1.1b,"As Red Bull team-mates from 2016 to 2018, Max Verstappen finished ahead of Daniel Ricciardo 34 times and Ricciardo finished ahead 24 times in their 58 shared races. Scope: only races where both teams drove for Red Bull; a retirement counts as finishing behind.",,4,4,no,no
+55,head_to_head,"Who had the upper hand, Jenson Button or Rubens Barrichello?",local/qwen3-0.6b,"Jenson Button finished ahead Rubens Barrichello 29 times and 53 races in total, while Rubens Barrichello finished ahead him 24 times. Scope: only races where both drove for the same constructor; a retirement counts as finishing behind.",,3,3,no,no
+56,head_to_head,"Who had the upper hand, Jenson Button or Rubens Barrichello?",local/smollm2-135m,"As McLaren team-mates from 2010 to 2012, Lewis Hamilton finished ahead of Jenson Button 32 times and Button finished ahead 26 times in their 58 shared races. Scope: only races where both drove for the same constructor; a retirement counts as finishing behind.",,4,5,no,no
+57,head_to_head,"Who had the upper hand, Jenson Button or Rubens Barrichello?",local/tinyllama-1.1b,"As McLaren team-mates from 2010 to 2012, Lewis Hamilton had the upper hand in 58 shared races. Scope: only races where both teams drove for McLaren; a retirement counts as finishing behind.",,4,4,no,no
+58,head_to_head,Compare Lewis Hamilton with George Russell as team-mates,local/qwen3-0.6b,Lewis Hamilton and George Russell both finished ahead 34 times in their shared races. Scope: only races where both drove for Mercedes; a retirement counts as finishing behind.,,3,3,no,no
+59,head_to_head,Compare Lewis Hamilton with George Russell as team-mates,local/smollm2-135m,"As McLaren team-mates from 2019 to 2023, Lewis Hamilton finished ahead of George Russell 4 times and George Russell finished ahead 6 times in their 58 shared races. Scope: only races where both drove for the same constructor; a retirement counts as finishing behind.
+The earlier example answer is about
+- A retired driver who was not a team-mate, but a different race that was not a team-mate.",,3,2,no,no
+60,head_to_head,Compare Lewis Hamilton with George Russell as team-mates,local/tinyllama-1.1b,"As Mercedes team-mates from 2022 to 2024, Lewis Hamilton finished ahead of George Russell 34 times and Russell finished ahead 34 in their 68 shared races. Scope: only races where both teams drove for Mercedes; a retirement counts as finishing behind.",,4,4,no,no
+61,race_result,Who took the chequered flag first at the 2021 Dutch Grand Prix?,local/qwen3-0.6b,Max Verstappen took the chequered flag first at the 2021 Dutch Grand Prix for Red Bull from grid slot 1. Lewis Hamilton (Mercedes) finished second and Valtteri Bottas (Mercedes) third after starting third. Scope: official finishing positions of that race.,,5,5,no,no
+62,race_result,Who took the chequered flag first at the 2021 Dutch Grand Prix?,local/smollm2-135m,Max Verstappen won the 2021 Dutch Grand Prix for Red Bull from grid slot 3. Nico Rosberg (Mercedes) finished second and Fernando Alonso (Ferrari) third after starting fifth. Scope: official finishing positions of that race.,,4,5,no,no
+63,race_result,Who took the chequered flag first at the 2021 Dutch Grand Prix?,local/tinyllama-1.1b,Mark Webber won the 2021 Dutch Grand Prix for Mercedes from grid slot 1. Nico Rosberg (Mercedes) finished second and Valtle Bottas (Mercedes) third after starting fifth. Scope: Official finishing positions of that race.,,4,4,no,no
+64,race_result,Name the podium finishers of the 2016 Spanish Grand Prix,local/qwen3-0.6b,"Max Verstappen was the winner of the 2016 Spanish Grand Prix for Red Bull with a grid slot of 4. Kimi Räikkönen finished second and Sebastian Vettel third, starting sixth. Scope: official finishing positions of this race.",,5,5,no,no
+65,race_result,Name the podium finishers of the 2016 Spanish Grand Prix,local/smollm2-135m,"Max Verstappen won the 2016 Spanish Grand Prix for Ferrari from grid slot 4. Sebastian Vettel (Ferrari) finished second and Sergio Ramos (Aubrac) third after finishing fifth. Scope: official finishing positions of this Grand Prix (top three unless more were asked for).Rows (3):
+{""season"": 2016, ""race"": ""Spanish Grand Prix"", ""date"": ""2016-05-14"", ""circuit"": ""Circuit de Barcelona-Catalunya"", ""position"": 1, ""driver"": ""Max Verstappen"", ""constructor"": ""Ferrari"", ""grid"": 8, ""points"": 37}
+{""season"": 2016, ""race"": ""Spanish Grand Prix"", ""date"": ""2016-05-14"", ""circuit"": ""Circuit de Barcelona-Catalunya"", ""position"": 2, ""driver"": ""Sebastian Vettel"", ""constructor"": ""Ferrari"", ""grid"": 8, ""points"": 37}
+{""",,2,2,no,no
+66,race_result,Name the podium finishers of the 2016 Spanish Grand Prix,local/tinyllama-1.1b,Mark Webber won the 2016 Spanish Grand Prix for Red Bull from grid slot 1. Nico Rosberg (Mercedes) finished second and Fernando Alonso (Ferrari) third after starting fifth. Scope: Official finishing positions of that race.,,4,5,no,no
+67,race_result,Who was the winner of the 1998 Belgian Grand Prix?,local/qwen3-0.6b,"Damon Hill was the winner of the 1998 Belgian Grand Prix for Jordan from grid slot 3. Scope: official finishing positions of that race.
+
+Answer: Damon Hill won the 1998 Belgian Grand Prix for Jordan from grid slot 3. Scope: official finishing positions of that race.",,3,3,no,no
+68,race_result,Who was the winner of the 1998 Belgian Grand Prix?,local/smollm2-135m,Damon Hill won the 1998 Belgian Grand Prix for Red Bull from grid slot 3. Jordan Schumacher (Jordan Alesi) finished second and Sergio Ramos (Sauber) third after finishing fifth. Scope: official finishing positions of that race (top three unless more were asked for).,,3,4,no,no
+69,race_result,Who was the winner of the 1998 Belgian Grand Prix?,local/tinyllama-1.1b,"Mark Webber won the 1998 Belgian Grand Prix for Sauber, as did Jean Alesi. Scope: official finishing positions of this race (top three unless more were asked for).",,3,3,no,no
+70,race_result,Which driver came second in the 2022 Australian Grand Prix?,local/qwen3-0.6b,Charles Leclerc came second in the 2022 Australian Grand Prix for Ferrari with grid slot 2. Scope: official finishing positions of this race.,,4,5,no,no
+71,race_result,Which driver came second in the 2022 Australian Grand Prix?,local/smollm2-135m,"Charles Leclerc won the 2019 Australian Grand Prix for Ferrari. Sergio Pérez finished second in the 2019 Australian Grand Prix.
+The earlier example answer is about other data: never copy its names or numbers.",,3,2,no,no
+72,race_result,Which driver came second in the 2022 Australian Grand Prix?,local/tinyllama-1.1b,Mark Webber came second in the 2022 Australian Grand Prix after starting fifth. Scope: official finishing positions of this race (top three unless more were asked for).,,4,5,no,no
+73,circuit_info,In which country is the Hungaroring?,local/qwen3-0.6b,"The Hungaroring circuit is located in Budapest, Hungary. Lewis Hamilton and Max Verstappen have won the most races there (8 and 2 respectively). Scope: World Championship races held at the circuit in the dataset.",,5,4,no,no
+74,circuit_info,In which country is the Hungaroring?,local/smollm2-135m,"The Hungaroring in Budapest, Hungary, hosted 39 World Championships.
+Max Verstappen won the Hungarian Grand Prix twice (2017 and 2018).
+Sebastian Vettel won the 2018 Hungarian Grand Prix.
+Sebastian Vettel's victory was not a result of any race, but rather a result of his own performance in the 2018 Hungarian Grand Prix.",,3,2,no,yes
+75,circuit_info,In which country is the Hungaroring?,local/tinyllama-1.1b,"The Hungaroring is a country in the world championship races held at this circuit. The circuit has hosted 39 races and most of them have been won by Lewis Hamilton (8), Max Verstappen (2) and Ayrton Senna (2). Scope: World Championship races held at the circuit in the dataset.
+Extracted entities: circuit = Hungaroring
+Circuit_info (Where a circuit is, how many championship races it has held (first and last year) and its most successful drivers.)
+Scope: World Championship races held at the circuit in the dataset.
+Rows (1):
+{""circuit"": ""Hungaroring"", ""location"": ""Budapest"", ""country"": ""Hungary"", ""latitude"": 47.579, ""longitude"": 19.249, ""races_held"": 39, ""first_year"": 1986, ""last_year"": 2024, ""grand_prix_names"": [""Hungarian Grand Prix""]}
+[circit_info] Location of a circuit and the championship races it has held.
+Scope:",,2,2,no,no
+76,circuit_info,How many championship races has Silverstone hosted?,local/qwen3-0.6b,"The Silverstone Circuit in Silverstone, UK, has hosted 59 championship races, from 1950 to 2024. Lewis Hamilton and Michael Schumacher have won the most at this circuit (Lewis Hamilton with 9 wins). Scope: World Championship races held at the circuit in the dataset.",,4,5,no,no
+77,circuit_info,How many championship races has Silverstone hosted?,local/smollm2-135m,"The Circuit de Spa-Francorchamps in Silverstone, UK has hosted 57 championship races, from 1950 to 2024, all as the Belgian Grand Prix.
+A British Grand Prix was won by Michael Schumacher in 2023.
+Coming up next: A race that was not a Grand Prix but was a World Championship Race.
+Rows (1):
+{""circuit"": ""Silverstone Circuit"", ""location"": ""Silverstone"", ""country"": ""UK"", ""latitude"": 52.079, ""longitude"": -1.017, ""races_held"": 59, ""first_year"": 1950, ""last_year"": 2024, ""grand_prix_names"": [""British Grand Prix"", ""36th Anniversary Grand Prix""]}
+{""driver"": ""Nigel Mansell"", ""wins_at_circuit"": 3, ""last_win"": 1992},
+{
+    ""country"": ""UK"",
+    ""nameOfTheRacingTeam"": ""British Grand Prix"",",,2,2,no,no
+78,circuit_info,How many championship races has Silverstone hosted?,local/tinyllama-1.1b,"The Circuit de Spa-Francorchamps in Spa, Belgium, has hosted 59 championship races from 1950 to 2024. Silverstone Circuit hosts many championship races and has had the most successful drivers (9 wins) among all Grands Prix held at its circuit. The circuit's location is specified as ""Silverstone"" in the dataset, which means that it is not a world-spanning circuit.",,3,3,no,no
+79,circuit_info,What was the first year F1 raced at Shanghai?,local/qwen3-0.6b,"The Shanghai International Circuit has hosted 17 championship races, with the first year being 2004. Scope: World Championship races held at the circuit in the dataset.",,5,5,no,no
+80,circuit_info,What was the first year F1 raced at Shanghai?,local/smollm2-135m,"The Circuit de Spa-Francorchamps in Shanghai, China, has raced the first and last most successful Grand Prix it has held.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Daniel Ricciardo won that race.
+Fernando Alonso won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.
+Daniel Ricciardo won that race.
+Fernando Alonso won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.
+Daniel Ricciardo won that race.
+Fernando Alonso won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.
+Nico Rosberg won that race.
+Max Verstappen won that race.",,1,1,no,no
+81,circuit_info,What was the first year F1 raced at Shanghai?,local/tinyllama-1.1b,"The first year F1 raced at Shanghai International Circuit was 2019, with the most successful driver being Nico Rosberg. The circuit has hosted 57 championship races since 1950, with the most wins coming in 2016 and 2013. The first year of racing at the circuit was not mentioned in the retrieved results due to a lack of data.",due to,3,3,no,no
+82,circuit_info,Who is the most successful driver at Monza?,local/qwen3-0.6b,"The Autodromo Nazionale di Monza in Monza, Italy, has hosted 74 championship races, with Lewis Hamilton and Michael Schumacher both winning 5 times. Scope: World Championship races held at the circuit in the dataset.",,5,5,no,no
+83,circuit_info,Who is the most successful driver at Monza?,local/smollm2-135m,"The Autodromo Nazionale di Monza in Italy has hosted 74 World Championships, from 1950 to 2024.
+Sebastian Vettel won the Italian Grand Prix twice (in 2013 and 2018).
+Rubens Barrichello won the Italian Grand Prix in 2017.
+Alain Prost won the Italian Grand Prix in 2014.
+Sebastian Vettel, Rubens Barrichello, and Alain Prost are all the most successful drivers at Monza.",,3,2,no,no
+84,circuit_info,Who is the most successful driver at Monza?,local/tinyllama-1.1b,"The Circuit de Spa-Francorchamps in Monza, Belgium, has hosted 57 championship races and most of them were won by Michael Schumacher (6 wins). The other drivers who have won the most championships are:
+- Lewis Hamilton (5)
+- Ayrton Senna (5)
+- Rubain Prost (3)
+- Seb Barrichello (3)
+- Rubens Barichello (3)
+
+The Circuit de Monza is a part of the Italian Grand Prix, which has been held since 1950. The circuit has had 74 races and its most successful driver was Lewis Hamilton (5 wins).",,3,2,no,no
+85,qualifying_stats,How many times did Lewis Hamilton start from pole in 2015?,local/qwen3-0.6b,"Lewis Hamilton started from pole 11 times in 2015. He reached Q3 in all 19 of his qualifying sessions, and his average qualifying position was 1.58. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",,5,5,no,no
+86,qualifying_stats,How many times did Lewis Hamilton start from pole in 2015?,local/smollm2-135m,"Lewis Hamilton started 10 pole positions in 2015. He reached Q3 in all 19 of his qualifying sessions, and his average qualifying position was 1.68. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994; a pole is qualifying position 1 (Q2/Q3) for the first time since 2015.",,3,3,no,no
+87,qualifying_stats,How many times did Lewis Hamilton start from pole in 2015?,local/tinyllama-1.1b,"Nis Hamilton started 11 pole positions in 2015. He achieved this by starting from the first qualifying session (Q3) for all 19 of his qualifying sessions. The average qualifying position was 83.1% throughout the season and year, which is the same as the Scope: A pole position 1 (grid penalties are not applied).",,2,2,yes,no
+88,qualifying_stats,Number of pole positions for Sebastian Vettel during 2011,local/qwen3-0.6b,"Sebastian Vettel had 15 pole positions in 2011. He reached Q3 in all 19 of his qualifying sessions, and his average qualifying position was 1.26. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",,5,5,no,no
+89,qualifying_stats,Number of pole positions for Sebastian Vettel during 2011,local/smollm2-135m,"Sebastian Vettel took 15 pole positions in 2011. He reached Q3 in all 19 of his qualifying sessions, and his average qualifying position was 1.26. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994; a pole is qualifying position 5 (Q3 appearances).
+Rows (1):
+{""driver"": ""Sebastian Vettel"", ""first_season"": 2011, ""last_season"": 2011, ""qualifying_sessions"": 19, ""pole_positions"": 16, ""q3_appearances"": 18, ""avg_qualifying_position"": 1.54, ""best_qualifying_position"": 1}",,3,3,no,no
+90,qualifying_stats,Number of pole positions for Sebastian Vettel during 2011,local/tinyllama-1.1b,"Nico Vettel took 15 pole positions in 2011. He reached Q3 in all 19 of his qualifying sessions, and averaged 1.26 in the 19 appearances. Scope: a pole is Q3 appearance in 1994 (grid penalties are not applied).",,3,4,no,no
+91,qualifying_stats,How often did Carlos Sainz make it into Q3 in 2022?,local/qwen3-0.6b,"Carlos Sainz made it into Q3 20 times in 2022. His average qualifying position was 3.82, and he reached pole positions in 2 positions. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",,3,3,no,no
+92,qualifying_stats,How often did Carlos Sainz make it into Q3 in 2022?,local/smollm2-135m,"Carlos Sainz made 2 pole positions in Q3 of 2022. He reached Q1 in all 20 of his qualifying sessions, and his average qualifying position was 3.82. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 2022; a pole is qualifying position 2 (Q4).",,3,2,no,no
+93,qualifying_stats,How often did Carlos Sainz make it into Q3 in 2022?,local/tinyllama-1.1b,"Nos. Q3 in 2022, the driver made it into Q3 in all 22 of his qualifying sessions. He averaged a pole position of 3.82 in 2022, which is the best figure among all drivers with 20 or more appearances.",,3,2,no,no
+94,qualifying_stats,What was Max Verstappen's average qualifying position in 2021?,local/qwen3-0.6b,"Max Verstappen had an average qualifying position of 2.82 in 2021. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",,5,5,no,no
+95,qualifying_stats,What was Max Verstappen's average qualifying position in 2021?,local/smollm2-135m,"Max Verstappen was a 2019 World Cup winner, and he reached Q3 in all 20 of his qualifying sessions. His average qualifying position was 2.82. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 2021.",,4,3,no,no
+96,qualifying_stats,What was Max Verstappen's average qualifying position in 2021?,local/tinyllama-1.1b,"Max Verstappen took 8 average qualifying positions in 2021. He reached Q3 in all 22 of his qualifying sessions, and his average qualifying position was 2.82. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",,3,3,no,no
+97,grid_gains,Who climbed the most positions during the 2023 Brazilian Grand Prix?,local/qwen3-0.6b,"Lando Norris climbed the most positions during the 2023 Brazilian Grand Prix: he started 6th and finished 2nd, a gain of 4 places. Pierre Gasly (15th to 7th) and Logan Sargeant (19th to 11th) each gained 8 places. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot.",,4,4,no,no
+98,grid_gains,Who climbed the most positions during the 2023 Brazilian Grand Prix?,local/smollm2-135m,"Sergio Pérez climbed the most positions during the 2023 Brazilian Grand Prix: he started 14th and won, a gain of 8. Yuki Tsunoda (7th to 5th) each gained 6. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot; pit-lane starters and retirements are not included. Rows (2):
+{""race"": ""São Paulo Grand Prix"", ""season"": 2023, ""driver"": ""Liam Blackwood"", ""grid"": 14, ""finish"": 8, ""places_gained"": 7}
+{""race"": ""São Paulo Grand Prix"", ""season"": 2023, ""driver"": ""Bruno Alves"", ""grid"": 9, ""finish"": 5, ""places_gained"": 6}
+{
+  ""race"": ""São Paulo Grand Prix"", ""season"": 2023, ""driver"": ""Liam Blackwood"", ""grid"": 14, ""finish"": 8, ""places_gained"": 7}
+{""",,2,3,no,no
+99,grid_gains,Who climbed the most positions during the 2023 Brazilian Grand Prix?,local/tinyllama-1.1b,"Lewis Hamilton gained the most places at the 2023 São Paulo Grand Prix: he started 14th and won, a gain of 8 places. Established by Brendon Hartley (17th to 10th) and Yuki Tsunoda (9th to 6th), who gained 5 places during the race. Scope: grid_gains (Places gained or lost from grid to finish in one race (biggest movers, or one driver).",,3,2,no,no
+100,grid_gains,Which driver lost the most places at the 2019 German Grand Prix?,local/qwen3-0.6b,"Antonio Giovinazzi lost the most places at the 2019 German Grand Prix: he started 11th and finished 13th, a loss of 2 places. Scope: Places gained = grid slot minus finishing position (negative = places lost), for classified finishers who started from a grid slot.",,5,4,no,no
+101,grid_gains,Which driver lost the most places at the 2019 German Grand Prix?,local/smollm2-135m,"Pierre Gasly lost the most places at the 2019 German Grand Prix: he started 14th and won, a gain of 8. Kimi Räikkönen (5th to 3rd) each gained 7. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot; pit-lane starters and retirements are not included. Rearrangement: Romain Grosjean lost the most places between grid and finish in one race.
+Rows (5):
+{""race"": ""German Grand Prix"", ""season"": 2019, ""driver"": ""Pierre Gasly"", ""grid"": 4, ""finish"": 8, ""places_gained"": -7}
+{""race"": ""Germany"", ""season"": 2019, ""team"": ""Bienenkoski"", ""row"": ""5""}, {""race"": ""German Grand Prix"", ""season"": 2019, ""driver"": ""Kimi Räikkönen"", ""grid"": 6}
+{""race"": ""Germany"", ""season"": 2019",,2,3,no,no
+102,grid_gains,Which driver lost the most places at the 2019 German Grand Prix?,local/tinyllama-1.1b,"Lewis Hamilton lost the most places at the 2019 German Grand Prix: he lost 14 places between grid and finish. This loss is due to his losing a place in the grid slot (14th to 13th) and gaining a place on the grid (13th to 15th). Scope: grid_gains (Places gained or lost from grid to finish in one race (biggest movers, or one driver).
+Extracted entities: race = 2019 German Grand Prix.",due to,2,2,yes,yes
+103,grid_gains,Biggest grid to finish improvement at the 2021 Hungarian Grand Prix,local/qwen3-0.6b,"Carlos Sainz gained the most places at the 2021 Hungarian Grand Prix: he started 15th and won, a gain of 12 places. Nicholas Latifi (18th to 7th) and Yuki Tsunoda (16th to 6th) each gained 10 places. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot.",,5,5,no,no
+104,grid_gains,Biggest grid to finish improvement at the 2021 Hungarian Grand Prix,local/smollm2-135m,"Mick Schumacher won the most places at the 2019 Hungarian Grand Prix: he started 3rd and lost, a loss of 4. George Russell (7th to 6th) each gained 8. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot; pit-lane starters and retirements are not included. Rows (5):
+{""race"": ""Hungarian Grand Prix"", ""season"": 2019, ""driver"": ""Mick Schumacher"", ""grid"": 34, ""finish"": 7, ""places_gained"": 8}
+{""race"": ""Hungarian Grand Prix"", ""season"": 2019, ""driver"": ""George Russell"", ""grid"": 36, ""finish"": 5, ""places_gained"": 8}
+{#more details about the race and the season}
+Mick Schumacher won the most places at the 2019 Hungarian Grand Prix: he started 7th and lost, a loss of 4. George Russell (6th to 5th) each gained 3. Scope: grid",,2,3,no,no
+105,grid_gains,Biggest grid to finish improvement at the 2021 Hungarian Grand Prix,local/tinyllama-1.1b,"Lewis Hamilton gained the most places at the 2021 Hungarian Grand Prix: he started 15th and won, a gain of 8. Scope: grid_gains (Places gained or lost from grid to finish in one race (biggest movers, or one driver).
+Extracted entities: race = 2021 Hungarian Grand Prix
+Retrieved results:
+[grid_gains] Drivers who gained the most places between grid and finish in one race (biggest movers, or one driver).
+Scope: Places gained = grid slot minus finishing position (negative = places lost), for classified finishers who started from a grid slot; pit-lane starters and retirements are not included.
+Rows (5):
+{""race"": ""Hungarian Grand Prix"", ""season"": 2021, ""driver"": ""Carlos Sainz"", ""grid"": 15, ""finish"": 3, ""places_gained"": 12}
+{""race"": ""Hungarian Grand Prix"", ""season"": 2021, ""driver"": ""Nicholas Latifi",,2,2,no,no
+106,grid_gains,How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,local/qwen3-0.6b,"Sebastian Vettel gained -3 places at the 2019 Bahrain Grand Prix. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot.",,3,3,no,no
+107,grid_gains,How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,local/smollm2-135m,"Sebastian Vettel gained the most places at the 2019 Bahrain Grand Prix: he started 5th and finished 4th, a gain of 3. Sebastian Ocon (6th to 7th) each gained 8. Brendon Hartley (1st to 2nd) each gained 1. Scope: grid slot minus finishing position; it is empty when the driver did not finish or started from the pit lane (grid 0). Rows: 5
+Sebastian Vettel's performance was a highlight of the 2019 Bahrain Grand Prix, and he has been praised for his ability to win multiple races.",,3,3,no,no
+108,grid_gains,How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,local/tinyllama-1.1b,"Sebastian Vettel gained the most places at the 2019 Bahian Grand Prix: he started 5th and won, a gain of -3 places.",,3,3,no,no
+109,pit_stops,Quickest pit stop of the 2021 Abu Dhabi Grand Prix?,local/qwen3-0.6b,"The fastest pit stop at the 2021 Abu Dhabi Grand Prix was Max Verstappen's first stop, on lap 13, at 21.152 seconds. In total, 18 drivers made 29 stops, with an average of 1.61 per driver. Scope: Pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).",,5,5,no,no
+110,pit_stops,Quickest pit stop of the 2021 Abu Dhabi Grand Prix?,local/smollm2-135m,"The fastest pit stop at the 2021 Abu Dhabi Grand Prix was Max Verstappen's first stop, on lap 36, and his second stop (37) was next. In total 18 drivers made 42 stops, 1.6 per driver on average. Scope: the duration is the time from pit-lane entry to exit; pits are counted twice in a race.
+Rows (5):
+{""race"": ""Abu Dhabi Grand Prix"", ""season"": 2021, ""drivers_who_stopped"": 18, ""total_stops"": 43, ""avg_stops_per_driver"": 1.61, ""most_stops_by_one_driver"": 5}
+{""race"": ""Abu Dhabi Grand Prix"", ""season"": 2021, ""drivers_who_stopped"": 18, ""total_stops"": 43, ""avg_stops_per_driver"": 1.61, ""most_stops_by_one_driver"": 5}",,2,3,no,no
+111,pit_stops,Quickest pit stop of the 2021 Abu Dhabi Grand Prix?,local/tinyllama-1.1b,"The fastest pit stop at the 2021 Abu Dhabi Grand Prix was the driver Max Verstappen, who stopped on lap 18. The other drivers did not have a single stop during this time period. Scope: Pit-stop data starts in 2011; the duration is the time from pit-lane entry to exit, not the stationary time. Extracted entities: race = 2021 Abu Dhabi Grand Prix.
+Extended: ""Abu Dhabi Grand Prix"", ""season"": 2021, ""driver"" : Max Verstappen, ""stop_number"": 1, ""lap"": 13, ""duration_seconds"": ""21.152"", ""milliseconds"": 21152)
+Extended: ""Abu Dhabi Grand Prix"", ""season"": 2021, ""driver"" : Max Verstede, ""stop_number"": 2, ""lap"": 36, ""duration_seconds"": ""21.161"", ""milliseconds"": 21161)
+Extended: ""Abu",,2,2,no,no
+112,pit_stops,How many stops did Lewis Hamilton make at the 2020 Turkish Grand Prix?,local/qwen3-0.6b,"Lewis Hamilton made 1 stop at the 2020 Turkish Grand Prix. The fastest pit stop was his first stop, on lap 8, lasting 23.860 seconds. Scope: Pit-stop data starts in 2011; laps are the laps on which the driver entered the pit lane.",,5,5,no,no
+113,pit_stops,How many stops did Lewis Hamilton make at the 2020 Turkish Grand Prix?,local/smollm2-135m,"The fastest pit stop at the 2022 Turkish Grand Prix was Sergio Pérez's first stop, on lap 18, at 21.118 seconds, and his second stop (21.167 s) was next. In total 15 drivers made 42 stops, 1.3 per driver on average. Scope: the duration is the time from pit-lane entry to exit, not the stationary time; pit-stop data starts in 2011; laps are the laps on which the driver entered the pit lane.
+Rows (1):
+{""race"": ""Turkish Grand Prix"", ""season"": 2022, ""driver"": ""Sergio Pérez"", ""stops"": 15, ""first_stop_lap"": 8, ""last_stop_lap"": 9}",,3,4,no,no
+114,pit_stops,How many stops did Lewis Hamilton make at the 2020 Turkish Grand Prix?,local/tinyllama-1.1b,"The fastest pit stop at the 2020 Turkish Grand Prix was Lewis Hamilton's first stop, on lap 8. The duration of his 23.860 seconds (21.118 s) is 23.860 s. Scope: the duration is the time from pit-lane entry to exit, not the stationary time.",,3,3,no,no
+115,pit_stops,What was the average number of pit stops per driver at the 2023 Bahrain Grand Prix?,local/qwen3-0.6b,"The average number of pit stops per driver at the 2023 Bahrain Grand Prix was approximately 2.63, with most drivers having 6 stops on average. Scope: Pit-stop data starts in 2011; counts are based on recorded stops (excluding drivers who never pitted).",,4,3,no,no
+116,pit_stops,What was the average number of pit stops per driver at the 2023 Bahrain Grand Prix?,local/smollm2-135m,"The fastest pit stop at the 2023 Bahrain Grand Prix was Carlos Sainz's first stop, on lap 18, at 21.67 seconds, and his second stop (21.94 s) was next. In total 5 drivers made 5 stops, 2.6 per driver on average. Scope: the duration is the time from pit-lane entry to exit, not the stationary time; pit-stop data starts in 2011; pits are counted twice for each stop (once when it was a stop and once again when it was a start).
+Rows (5):
+{""race"": ""Bahrain Grand Prix"", ""season"": 2023, ""driver"": ""Carlos Sainz"", ""stop_number"": 19, ""lap"": 48, ""duration_seconds"": ""27.61"", ""milliseconds"": 2761}
+{""race"": ""Bahrain Grand Prix"", ""season"": 2023, ""driver"": ""Sebastian Vettel"", ""stop_number"": 48, ""lap"":",,2,4,no,no
+117,pit_stops,What was the average number of pit stops per driver at the 2023 Bahrain Grand Prix?,local/tinyllama-1.1b,"The average number of pit stops per driver at the 2023 Bahamasplain race was 50, and it was not mentioned in the rows. The scope of the figures includes the Scope lines.
+Scope: Pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).
+Extracted entities: race = 2023 Bahamasplain
+Rows (5):
+{""race"": ""Bahamasplain"", ""season"": 2023, ""driver"": ""Carlos Sainz"", ""stop_number"": 1, ""lap"": 48, ""duration_seconds"": ""24.264"", ""milliseconds"", ""24.264""
+{""race"": ""Bahamasplain"", ""season"": 2023, ""driver"": ""Sergio Pérez"", ""stop_number"": 1, ""lap"": 48, ""duration_seconds"", ""24.264""
+{""race"": ""Bahamasplain"", ""season"": 2023, ""driver"":",,2,2,no,no
+118,pit_stops,Show the pit stop times from the 2018 Brazilian Grand Prix,local/qwen3-0.6b,"The fastest pit stop at the 2018 Brazilian Grand Prix was Sebastian Vettel's first stop, on lap 27, at 22.551 seconds. In total, there were 19 drivers who made 25 stops, with an average of 1.32 per driver. Scope: Pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).",,5,5,no,no
+119,pit_stops,Show the pit stop times from the 2018 Brazilian Grand Prix,local/smollm2-135m,"The fastest pit stop at the 2018 Brazilian Grand Prix was Sergio Pérez's first stop, on lap 18, at 21.118 seconds, and his second stop (21.167 s) was next. In total 20 drivers made 42 stops, 2.1 per driver on average. Scope: the duration is the time from pit-lane entry to exit, not the stationary time; pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).
+[pit_stops_summary] Total pit stops of a race.
+Scope: Pit-stop data starts in 2011; the duration is the time from pit-lane entry to exit, not the stationary time; pit-stop data starts in 2018; counts are the stops recorded in the timing data (drivers who never pitted do not appear).
+Rows (5):
+{""race"": ""Brazilian Grand Prix"", ""season"": 2018, ""driver"": ""Sebastian Vettel"",",,2,4,no,no
+120,pit_stops,Show the pit stop times from the 2018 Brazilian Grand Prix,local/tinyllama-1.1b,"The fastest pit stop times from the 2018 Brazilian Grand Prix were:
+- Pit stop: lap 27 (22.551), driver: Sebastian Vettel, driver: Stoffel Vanderhoef, driver: Lewis Hamilton, driver: Valt Bottas, driver: Lester Bottens, driver: Valter Bottens, driver: Valter Bottens, driver: Valter Bottens.
+The duration of the pit stops was 22.6 seconds (22.551 s). The number of drivers stopped by the end of the race was 19.
+Several pit stops were necessary during this race due to a crash in the pitlane.
+The average per driver was 1.32, which is the same as the most stopper by one driver.
+The most stopper by one driver was Lewis Hamilton who stopped 5 times during the race.
+Several pit stops were necessary during this race due to a crash in the pitlane. The number of drivers stopped by the end of the race was 19.
+The average per driver was 22",due to,2,1,no,no
+121,season_summary,Who topped the points table in 2009?,local/qwen3-0.6b,"Jenson Button topped the points table in 2009 with 95 points, just behind Sebastian Vettel (84). The season had 17 races and 25 drivers. Scope: ranking by the sum of race points in the results table, so it can differ from the official champion.
+
+Answer: Jenson Button topped the points table in 2009 with 95 points, just behind Sebastian Vettel (84). The season had 17 races and 25 drivers. Scope: ranking by the sum of race points in the results table, so it can differ from the official champion.",,3,3,no,no
+122,season_summary,Who topped the points table in 2009?,local/smollm2-135m,"Sebastian Vettel topped the points table in 2013, 84 races and 25 drivers. The season had 17 races and 25 drivers; Rubens Barrichello won 6 races and Mark Webber won 2. The season covered 9 races and 25 drivers; Rubens Barrichello lost 4 races and Mark Webber lost 3. The season did not include any race points, so the leader here can differ from the official champion.
+
+The question asks about which team or driver topped the points table in 2013, but we only have the results of 17 races; 25 drivers and 25 races are the same as the previous result. The season covered 9 races and 25 cars; 25 cars and 25 cars is the same as the previous result. The season did not include any race points, so the leader here can differ from the official champion.
+
+The answer to this question does not contain any new numbers or statistics that are different than what was asked for.",,2,2,no,no
+123,season_summary,Who topped the points table in 2009?,local/tinyllama-1.1b,"Sebastian Vettel topped the points table in 2009, with 95 race points and 85.5 points per race. The season had 17 races, and the driver was leading his teammate Jenson Button (6) and trailing his teammate Rubens Barichello (2). The season's leader was Lewis Hamilton (4), who scored 49 points.",,3,3,no,no
+124,season_summary,How many races made up the 2021 calendar?,local/qwen3-0.6b,"Max Verstappen and Lewis Hamilton made up the 2021 calendar, with Max Verstappen scoring 388.5 points and Lewis Hamilton scoring 385.5 points. The season had 22 races and 21 drivers. Scope: ranking by the sum of race points in the results table, so it can differ from the official championship.
+
+Answer: Max Verstappen and Lewis Hamilton made up the 2021 calendar with 388.5 and 385.5 points respectively. The season had 22 races and 21 drivers. Scope: ranking by the sum of race points in the results table, so it can differ from the official championship.",,3,3,no,no
+125,season_summary,How many races made up the 2021 calendar?,local/smollm2-135m,"Max Verstappen scored the most race points in 2019, 385.5, just ahead of Carlos Sainz (384) and Carlos Sinaldo (376). The season had 22 races and 21 drivers. Scope: ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.
+Rows (5):
+{""season"": 2019, ""races"": 384, ""drivers"": 27, ""driver"": ""Max Verstappen"", ""points"": 386.5, ""wins"": 2}
+{""season"": 2019, ""races"": 384, ""drivers"": 27, ""driver"": ""Carlos Sinaldo"", ""points"": 385.5, ""wins"": 2}
+{
+  ""category"":""Sport"",""name"":""Racing"",""description"":""The most race points in the season were won by Max Verstappen (386).""",,2,4,no,no
+126,season_summary,How many races made up the 2021 calendar?,local/tinyllama-1.1b,"Sebastian Vettel scored the most race points in 2021, 388.5, just ahead of Lewis Hamilton (219) and Valter Pérez (163). The season had 22 races and 27 drivers. Scope: Ranking by sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.",,4,4,no,no
+127,season_summary,Which drivers scored the most points in 1994?,local/qwen3-0.6b,"Michael Schumacher scored the most race points in 1994, with 92 points. Damon Hill had 91 points, and Gerhard Berger had 41 points. Mika Häkkinen and Jean Alesi both had 26 and 24 points respectively. Scope: ranking by the sum of Grand Prix race points in the results table, so it can differ from the official championship.",,4,4,no,no
+128,season_summary,Which drivers scored the most points in 1994?,local/smollm2-135m,"Mika Häkkinen scored the most points in 1994, 26, when he was a driver. The season had 16 races and 46 drivers. Scope: ranking by the sum of race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.",,3,3,no,no
+129,season_summary,Which drivers scored the most points in 1994?,local/tinyllama-1.1b,"Sebastian Vettel scored the most race points in 1994, 26 out of 46 races and 27 drivers. The season had 16 races and 46 drivers. Scope: Ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.",,3,3,no,no
+130,season_summary,How many drivers competed in the 2002 season?,local/qwen3-0.6b,"Michael Schumacher competed in the 2002 season with 17 races and 23 drivers. The points for each driver are as follows: Michael Schumacher (144), Rubens Barrichello (77), Juan Pablo Montoya (50), Ralf Schumacher (42), and David Coulthard (41). Scope: ranking by the sum of race points in the results table, so it can differ from the official championship.",,3,4,no,no
+131,season_summary,How many drivers competed in the 2002 season?,local/smollm2-135m,"Michael Schumacher and Rubens Barrichello won the 2013 season, defeating David Coulthard (41) and Ralf Schumacher (5). The season had 17 races and 23 drivers. Scope: ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.",,4,3,no,no
+132,season_summary,How many drivers competed in the 2002 season?,local/tinyllama-1.1b,"Several drivers competed in the 2002 season, including Michael Schumacher (144 points), Ralf Schumacher (42 points), and Juan Pablo Montoya (42). The season had 17 races and 23 drivers. Scope: Ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.",,4,4,no,no
+133,team_changes,Who moved teams from 2021 to 2022?,local/qwen3-0.6b,These drivers changed their main team from 2021 to 2022: George Russell (Williams to Mercedes) and Valtteri Bottas (Mercedes to Alfa Romeo). Scope: A driver's team in a season is the constructor he drove for most often.,,5,5,no,no
+134,team_changes,Who moved teams from 2021 to 2022?,local/smollm2-135m,"These drivers moved their teams from 2021 to 2022: George Russell (Mercedes to Alfa Romeo), Valtteri Bottas (Alfa Romeo to Williams), Valtteri Bottas (Williams to Mercedes), Valtteri Bottas (Mercreds to Alfa Romeo) and Valtteri Bottas (Aston Martin to Alfa Romeo). Scope: a driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (2):
+{""driver"": ""George Russell"", ""team_in_first_season"": ""Mercedes"", ""team_in_second_season"": ""Alfa Romeo""}
+{
+  ""year_pair"": [
+    {
+      ""row_id"": 1,
+      ""name"": ""Valtteri Bottas""
+    },
+    {
+      ""row_id"": 2,
+      ""name"": ""George Russell""
+    }
+  ]
+}",,2,2,no,no
+135,team_changes,Who moved teams from 2021 to 2022?,local/tinyllama-1.1b,"These drivers moved their main team from 2011 to 2012: George Russell (Mercedes to Alfa Romeo), Valturon Bottas (Mercedes to Renault). Scope: a driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Detected intent: team_changes (Drivers who raced for a different constructor in one season than in another.)
+Extracted entities: year_pair = 2011 → 2012
+Retrieved results:
+[team_changes] Drivers whose main constructor differs between two seasons.
+Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (2):
+{""driver"": ""George Russell"", ""team_in_first_Season"": ""Mercedes"", ""team_in_Second_Season"":",,2,3,no,no
+136,team_changes,Which drivers drove for a new constructor in 2019?,local/qwen3-0.6b,"These drivers drove for a new constructor in 2019: Carlos Sainz (Renault to McLaren), Charles Leclerc (Sauber to Ferrari), Daniel Ricciardo (Red Bull to Renault), Kimi Räikkönen (Ferrari to Alfa Romeo), Lance Stroll (Williams to Racing Point), and Pierre Gasly (Toro Rosso to Red Bull). Scope: A driver's team in a season is the constructor he drove for most often.",,5,5,no,no
+137,team_changes,Which drivers drove for a new constructor in 2019?,local/smollm2-135m,"These drivers changed their main team from 2019 to 2020: Carlos Sainz (Renault to Red Bull), Charles Leclerc (Sauber to Williams), Daniel Ricciardo (Ferrari to Red Bull), Lance Stroll (Toro Rosso to Rialta), Pierre Gasly (Force India to Red Bull), Pierre Gasly (Racing Point to Rialta). Scope: a driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (1):
+{""driver"": ""Carlos Sainz"", ""team_in_first_season"": ""Sauber"", ""team_in_second_season"": ""Ferrari""}
+{
+  ""id"": 20238,
+  ""name"": ""Lance Stroll"",
+  ""description"": ""Red Bull""
+}
+{""driver"": ""Charles Leclerc"", ""team_in_first_season"": ""Sauber"", ""team_in_second_season"": ""Ferrari",,2,3,no,no
+138,team_changes,Which drivers drove for a new constructor in 2019?,local/tinyllama-1.1b,"These drivers changed their main team from 2018 to 2019: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change. Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (Williams to Red Bull). Extracted entities: year_pair = 2018 → 2019
+Retrieived results:
+[team_changes] Drivers whose main constructor differs between two seasons.
+Scope: A driver's team in a season is the renamed team (Williams to Red Bull) that counts as a change.
+Rows (7):
+{""Driver"": ""Lance Strol"", ""Team_in_First_Season"": ""Williams"", ""Team_in_Second_Season"": ""Red Bull""}
+{""Driver"": ""Sergio Pérez"", ""Team_in_First_Season"": ""Force India"", ""Team_in_Second_Season"": ""Racing Point""}",,1,2,no,no
+139,team_changes,Driver line-up changes between 2014 and 2015,local/qwen3-0.6b,"These drivers changed their main team from 2014 to 2015: Daniil Kvyat (Toro Rosso → Red Bull), Fernando Alonso (Ferrari → McLaren), Marcus Ericsson (Caterham → Sauber), and Sebastian Vettel (Red Bull → Ferrari). Scope: A driver's team in a season is the constructor he drove for most often.",,5,5,no,no
+140,team_changes,Driver line-up changes between 2014 and 2015,local/smollm2-135m,"These drivers changed their main team from 2014 to 2015: Daniil Kvyat (Toro Rosso to Red Bull), Felipe Masoudi (Caterham to Manzoni Al Moro), Sebastian Vettel (Santa Fe to Ferrari), Will Stevens (Ferrari to Manzoni Al Moro) and Marcelo López (Manzoni Al Moro to Ferrari). Scope: a driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (5):
+{""driver"": ""Daniil Kvyat"", ""team_in_first_season"": ""Toro Rosso"", ""team_in_second_season"": ""Caterham""}
+{
+  ""id"": 102,
+  ""name"": ""Sebastian Vettel""
+}
+{""driver"": ""Felipe Masoudi"", ""team_in_first_season"": ""Manzoni Al Moro to Manzoni Al Moro""},",,2,3,no,no
+141,team_changes,Driver line-up changes between 2014 and 2015,local/tinyllama-1.1b,"These drivers changed their main team from 2014 to 2015: Drivers who raced for a different constructor in one season was Racing Point to Aston Martin. Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Extracted entities: year_pair = 2014 → 2015
+Retrieved results:
+[team_changes] Drivers whose main constructor differs between two seasons.
+Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (5):
+{""Driver"": ""Daniil Kvyat"", ""team_in_first_Season"": ""Toro Rosso"", ""team_in_Second_Season"": ""Red Bull""}
+{""Driver"": ""Fernado Kvyat"", ""team_in_First_Season"":",,1,2,no,no
+142,team_changes,List drivers with a different team in 2012 compared with 2011,local/qwen3-0.6b,"These drivers changed their main team from 2011 to 2012: Bruno Senna (Renault → Williams), Daniel Ricciardo (HRT → Toro Rosso), Heikki Kovalainen (Lotus → Caterham), Jérôme d'Ambrosio (Virgin → Lotus F1), and Timo Glock (Virgin → Marussia). Scope: A driver's team in a season is the constructor he drove for most often.",,5,5,no,no
+143,team_changes,List drivers with a different team in 2012 compared with 2011,local/smollm2-135m,"These drivers changed their main team from 2016 to 2017: Valtteri Bottas (Renault to Renault), Nico Hülkenberg (Ricciardo to Renault), Kevin Magnussen (Williams to Renault), Pedro de la Rosa (Lotus F1 to Renault) and Timo Glock (Caterham to Martin Mauris). Scope: a driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Rows (7):
+{""driver"": ""Bruno Senna"", ""team_in_first_season"": ""Renault"", ""team_in_second_season"": ""Lotus F1""}
+{
+  ""id"": 2013,
+  ""name"": ""Vitaly Petrov""
+}
+{""driver"": ""Heikki Kovalainen"", ""team_in_first_season"": ""Sauber to Luftharti""}
+{}
+{""driver"": ""Pedro de la Rosa"", ""team",,2,3,no,no
+144,team_changes,List drivers with a different team in 2012 compared with 2011,local/tinyllama-1.1b,"These drivers changed their main team in 2012 to Renault, Safear and Caterham. Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.
+Detected intent: team_changes (Drivers who raced for a different constructor in one season than in another.)
+Extracted entities: year_pair = 2011 → 2012
+Rows (7):
+{""Driver"": ""Bruno Senna"", ""Team_in_First_Season"": ""Renault"", ""Team_in_Second_Season"": ""Williams""}
+{""Driver"": ""Daniel Ricciardo"", ""Team_in_First_Season"": ""HRT"", ""Team_in_Second_Season"": ""Toro Roca""}
+{""Driver"": ""Heikki Kovalainen"", ""Team_in_First_Season"": ""Lotus"", ""Team_in_Second_Season"": ""Caterham""}
+{""",,2,2,no,no
+145,driver_teams,Which constructors did Mark Webber drive for?,local/qwen3-0.6b,"Mark Webber drove for Minardi (2002–2002, 17 races), Jaguar (2003–2004, 34 races), Williams (2005–2006, 37 races), and Red Bull (2007–2013, 129 races). Scope: constructors from his Grand Prix entries; the seasons are the first and last years with an entry for each team.",,5,5,no,no
+146,driver_teams,Which constructors did Mark Webber drive for?,local/smollm2-135m,"Mark Webber drove for Red Bull (2013–2017, 4 races) and Jaguar (2015–2018, 6 races). Scope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team. Rows:
+{""driver"": ""Mark Webber"", ""constructor"": ""Red Bull"", ""first_season"": 2013–2017, ""last_season"": 2015–2018, ""races"": 4}
+{}
+{city = ""London""}",,2,3,no,no
+147,driver_teams,Which constructors did Mark Webber drive for?,local/tinyllama-1.1b,"Mark Webber drove for Red Bull (2007–2013, 129 races). Scope: constructors from the team's Grand Prix entries; seasons are 2002–2013.",,4,3,no,no
+148,driver_teams,Who did Kimi Räikkönen race for in 2010?,system (no LLM),The knowledge graph has no data for that question.,,5,5,no,no
+149,driver_teams,Teams in Sergio Pérez's career,local/qwen3-0.6b,"Sergio Pérez drove for Sauber (2011–2012, 38 races), McLaren (2013–2013, 19 races), Force India (2014–2018, 100 races), Racing Point (2019–2020, 36 races), and Red Bull (2021–2024, 90 races). Scope: constructors from his Grand Prix entries; the seasons are the first and last years with an entry for each team.",,5,5,no,no
+150,driver_teams,Teams in Sergio Pérez's career,local/smollm2-135m,"Sergio Pérez drove for Red Bull Racing (2019–2024) and Sergio Pérez, who is a driver from the team of the legendary Sergio Pérez.",,2,2,no,no
+151,driver_teams,Teams in Sergio Pérez's career,local/tinyllama-1.1b,"Felipe Pérez drove for Sauber (2011, 38 rows), McLaren (2013–2013, 19 rows) and Racing Point (2019–2024, 90 rows). Scope: constructors from the driver's Grand Prix entries; first and last seasons are the years with at least one entry for each team.",,3,3,no,no
+152,driver_teams,What team was Michael Schumacher with in 1995?,local/qwen3-0.6b,Michael Schumacher raced for Benetton in 1995. Scope: constructors from his Grand Prix entries; the seasons are the first and last years with an entry for each team.,,5,4,no,no
+153,driver_teams,What team was Michael Schumacher with in 1995?,local/smollm2-135m,"Benetton was a team that won the 1995 World Cup, and Michael Schumacher drove for them. The first season was the first year with an entry for each team; the last season was the last year with an entry for each team.
+
+The question asks about the scope of the figures, which is not in the rows or in the question itself.",,3,2,no,no
+154,driver_teams,What team was Michael Schumacher with in 1995?,local/tinyllama-1.1b,"Felipe Schumacher drove Benetton (1995), which is a construct of the Benetton team in 17 races. Scope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team.",,3,3,no,no
+155,out_of_scope,Who designed the 2022 Red Bull car?,system (no LLM),"I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons.",,5,5,no,no
+156,out_of_scope,How fast is a Formula 1 car in a straight line?,system (no LLM),"I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons.",,5,5,no,no
+157,out_of_scope,What is Max Verstappen's contract worth?,system (no LLM),"I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons.",,5,5,no,no
+158,out_of_scope,Which tyres are best for a wet race?,system (no LLM),"I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons.",,5,5,no,no
+159,podium_prediction,Explain the podium prediction for Max Verstappen at the 2023 Belgian Grand Prix,local/qwen3-0.6b,"1. Max Verstappen had a predicted podium probability of 65.8% and was classified as a **podium** in the 2023 Belgian Grand Prix.  
+2. The inputs that pushed the probability up were: Qualifying position = 1 (+10.0 pp) and Gap to pole (%) = 0.00% (+9.0 pp).  
+3. The inputs that pushed it down were: Grid position = 6 (-5.9 pp), Grid penalty (grid - qualifying) = 5 (-0.7 pp), and Driver DNF rate, last 5 races = 0% (-0.3 pp).  
+4. A pre-race fact from the knowledge graph is that Max Verstappen had a **best finish P1** in his career at Circuit de Spa-Francorchamps (2015–2022), which aligns with his current performance.",,4,4,no,no
+160,podium_prediction,Explain the podium prediction for Max Verstappen at the 2023 Belgian Grand Prix,local/smollm2-135m,"The model used inputs to create a prediction of the podium probability, which was 65.8% in 2023. This is not just a random feature that helped the team win last season; it's actually a factor they used to make their final decision. The model also relied on experience and context features to help them decide how many cars to finish each race.",,3,2,no,yes
+161,podium_prediction,Explain the podium prediction for Max Verstappen at the 2023 Belgian Grand Prix,local/tinyllama-1.1b,"In Formula 1, the model is a driver's prediction of how he will perform in a race. The predicted podium probability is based on the given inputs: grid position, qualifying position, and winning the last season. The input averages over the entire sample are used to calculate the predicted class. This approach is similar to the one used by Max Verstappen in 2019. However, the inputs here differ from those used in 2023: the grid position is not given as a feature and the qualifying pace dominates. The input averages are used instead of the expected class. This approach differs from the one used by Max Verstane in 2019 because the grid position is not given as a feature.
+
+The inputs used here include: grid position, qualifying position, and winning the last season. These inputs are used to calculate the predicted podium probability. The input averages are used instead of the expected class. This approach differs from the one used by Max Verstane in 2019 because the grid position is not given as a feature.
+
+The model's average podium position, which is calculated using the given inputs, is used to calculate the predicted class. This approach differs from the one used by Max Verstane in 2019 because the grid position is not given as a feature.
+
+This approach uses inputs that are given in the knowledge graph, which includes: grid position, qualifying pace dominates, and winning the last season. The input averages are used instead of the expected class. This approach differs from the one used by Max Verstane in 2",because,2,1,no,no
+162,podium_prediction,Explain the podium prediction for Charles Leclerc at the 2024 Abu Dhabi Grand Prix,local/qwen3-0.6b,"1. **Predicted podium probability**: 20.1%  
+**Predicted class**: no podium  
+
+2. **Inputs that pushed the probability up**:  
+- Team points / leading team's points = 97%: +2.9 pp  
+- Driver points / leader's points = 79%: +2.8 pp  
+
+3. **Inputs that pushed it down**:  
+- Grid position = 19: -6.4 pp  
+- Qualifying position = 14: -5.5 pp  
+
+4. **Pre-race fact from the knowledge graph**: At this circuit before this race, Charles Leclerc was at Yas Marina Circuit (2018–2023), with 6 starts and 0 wins, earning 3 podiums and an average finish of P6.17.",,4,4,no,no
+163,podium_prediction,Explain the podium prediction for Charles Leclerc at the 2024 Abu Dhabi Grand Prix,local/smollm2-135m,"The model used inputs to create a prediction of the podium probability, which was 20.1% based on the grid position and qualifying position. The team points were adjusted by adding a percentage point to the average grid finish (4.60), while the driver's final grid finish was adjusted by adding a percentage point to the last 5 races. The model used experience and context features to adjust the podium probability, which helped to reduce the margin of error for the prediction.",,3,3,no,no
+164,podium_prediction,Explain the podium prediction for Charles Leclerc at the 2024 Abu Dhabi Grand Prix,local/tinyllama-1.1b,"In Formula 1, the model is a machine-learning algorithm that relies on inputs from previous races. The inputs are grid position, qualifying position, gap to pole, team points / leading team's points, driver podium rate, and driver average finishing position. These inputs are used to determine the predicted podium probability for this race.
+
+The model is not causing a podium, but it relies on these inputs. The inputs that pushed the estimate up were grid position (0.042), qualifying position (0.034), gap to pole (0.026), team points / leading team's points (0.015), driver podium rate, last 5 races (0.014), and driver points / leader's points (0.013).
+
+The model is not causing a podium because it does not rely on any inputs from this race. The inputs used are from previous races before this one.
+
+Examples of how the model relies on these inputs:
+- Grid position = 19: -6.422
+- Qualifying position = 14: -0.038
+- Gap to pole = 0.026: -0.015
+- Team points / leading team's points = 0.015: -0.014
+- Driver podium rate, last 5 races = 0.014: -0.013
+- Driver average finishing position = 0.013: -0.012
+
+The model is not causing a podium",because,2,2,no,no
+165,podium_prediction,Explain the podium prediction for Lando Norris at the 2024 Miami Grand Prix,local/qwen3-0.6b,"1. The predicted podium probability for Lando Norris in the 2024 Miami Grand Prix is 25.7%, and he was classified as **no podium**.  
+2. Inputs that pushed the probability up include the gap to pole percentage (0.40%), driver podium rate, last 5 races (40%), and team points / leading team's points (49%). These contributed approximately +4.4 pp, +2.5 pp, and +1.1 pp respectively.  
+3. Inputs that pushed it down include the grid position (5), driver career podium rate (14%), and driver wins this season so far (0). These contributed approximately -1.1 pp and -0.6 pp.  
+4. A pre-race fact from the knowledge graph indicates that Lando Norris was at Miami International Autodrome in 2022–2023, with a grid position of 5 and podium rate of 0%. This supports the prediction.",,4,4,no,no
+166,podium_prediction,Explain the podium prediction for Lando Norris at the 2024 Miami Grand Prix,local/smollm2-135m,"The model used inputs to create a prediction of the podium probability, which was 25.7% in 2024. This included factors like grid position (1.9), qualifying position (3.6), gap to pole (0.4), team points / leading team's points (4.8), and driver points / leader's points (4.0). The model used these inputs to create a prediction of the podium probability, which was 25.7% in 2024. This included factors like grid position (1.9), qualifying position (3.6), gap to pole (0.4), team points / leading team's points (4.8), and driver points / leader's points (4.0). The model used these inputs to create a prediction of the podium probability, which was 25.7% in 2024. This included factors like grid position (1.9), qualifying position (3.6), gap to pole (0.4), team points / leading team's points (4.8), and driver points / leader's points (4.0).",,2,1,no,no
+167,podium_prediction,Explain the podium prediction for Lando Norris at the 2024 Miami Grand Prix,local/tinyllama-1.1b,"In Formula 1, the model is a driver's prediction of how they will perform in a race. The predicted podium probability is based on the input values given by the knowledge graph (starting point, qualifying position, grid position, gap to pole, team points / leading team's points, driver podium rate, last 5 races, and driver average finishing position). The inputs that pushed the prediction up are the inputs with the largest mean SHAP (shannon-hawkowson index) score. These inputs include grid position, qualifying pace, and car strength dominate. Pre-race facts from the knowledge graph include starting position, qualifying pace, and experience dominating. The model uses inputs that come from races before this one, which are listed as pre-race facts.
+The predicted podium probability is based on a predicted class exactly as given by the input values. The model relies on it or that it pushed the estimate up or down. The inputs that caused the prediction were used in the model. The model's average podium probability (starting point, qualifying position) was not mentioned in the explanation.
+The model is a driver's prediction of how they will perform in a race. The inputs are starting point, qualifying position, grid position, gap to pole, team points / leading team's points, and driver podium rate. The inputs dominate by the knowledge graph (starting point, qualifying pace, car strength dominate). Pre-race facts include starting position, qualifying pace, and experience dominating.
+The model uses inputs that are listed as pre-race facts. The knowledge graph includes starting position, qualifying pace",caused,2,1,no,yes
+168,podium_prediction,Explain the podium prediction for Lewis Hamilton at the 2024 British Grand Prix,local/qwen3-0.6b,"1. The predicted podium probability for Lewis Hamilton in the 2024 British Grand Prix was 51.6%, and he is expected to finish in a **podium** class.  
+2. Inputs that contributed to this prediction include:  
+   - Grid position = 2 (pushed the probability up by +11.8%)  
+   - Qualifying position = 2 (pushed it up by +9.2%).  
+
+3. Inputs that reduced the probability were:  
+   - Driver points / leader's points = 36% (down by -1.3%)  
+   - Driver podium rate, last 5 races = 20% (down by -1.3%).  
+
+4. A pre-race fact from the knowledge graph indicates that Lewis Hamilton was at Silverstone Circuit in 2007–2023 with a strong finish record. This supports his current position and class prediction.",,4,4,no,no
+169,podium_prediction,Explain the podium prediction for Lewis Hamilton at the 2024 British Grand Prix,local/smollm2-135m,"The model used inputs to create a prediction of the podium probability, which was 51.6% in 2024. This is not just a coincidence; it's a result of the team-based approach and the team selection process that helped to select the best drivers for the race. The model also relied on experience and context features to make this prediction.
+
+### Task
+Write 3 sentences for a non-technical F1 fan:
+The model used inputs to create a prediction of the podium probability, which was 51.6% in 2024. This is not just a coincidence; it's a result of the team selection process and the team selection process that helped to select the best drivers for the race. The model also relied on experience and context features to make this prediction.
+The model used inputs to create a prediction of the podium probability, which was 51.6% in 2024; this is not just a coincidence; it's a result of the team selection process and the team selection process that helped to select the best drivers for the race. The model also relied on experience and context features to make this prediction.
+The model used inputs to create a prediction of the podium probability, which was 51.6% in 2024; this is not just a coincidence; it's a result of the team selection process and the team selection process that helped to select the best drivers for the race. The model also relied on experience and context features to make this prediction.",,2,1,no,yes
+170,podium_prediction,Explain the podium prediction for Lewis Hamilton at the 2024 British Grand Prix,local/tinyllama-1.1b,"As a non-technical F1 fan, you can write 4 to 6 sentences for your task.
+
+Podium probability: predicted podium probability and the predicted class exactly as given.
+Inputs that pushed the probability up: grid position (0.042), qualifying position (0.034), gap to pole (0.026), team points / leading team's points (0.015), driver podium rate, last 5 races (0.014), driver points / leader's points (0.013).
+Pre-race facts: start point of the explanation, 18 races before this one; 18 classified finishes out of 22 entries (finish rate 0.909); team reliability earlier in 2024, Mercedes (in 2024): 20 classified finishes out of 22 entries (finish rate 0.909).
+
+Explanation: The predicted podium probability and the predicted class exactly as given are based on pre-race facts listed above. The model relied on it or that it pushed the estimate up or down, which is a feature, value and fact list from the knowledge graph.",,2,1,no,no

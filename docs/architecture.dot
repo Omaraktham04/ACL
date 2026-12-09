@@ -1,0 +1,40 @@
+digraph G {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.5;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fillcolor="#f4f6f8", color="#5b6770"];
+  edge [fontname="Helvetica", fontsize=9, color="#5b6770"];
+
+  user [label="User\n(Streamlit chat)", shape=oval, fillcolor="#e8f1fb"];
+
+  subgraph cluster_pre { label="1  Input preprocessing"; style="rounded,dashed"; color="#9aa5ad"; fontname="Helvetica"; fontsize=11;
+    ent [label="Entity extraction\n(lexicon from the M2 CSVs:\ndrivers, teams, circuits, GP+year,\nseasons / ranges, grid & quali)"];
+    clf [label="Intent classifier (hybrid)\nrules first -> MiniLM embedding\nfallback (min score + margin);\nOOS never by similarity alone"];
+    cache [label="Session state\nentity cache + cached intent\nfollow-ups / pronouns\nclarification questions", fillcolor="#fff7e6"];
+  }
+  subgraph cluster_ret { label="2  Graph retrieval"; style="rounded,dashed"; color="#9aa5ad"; fontname="Helvetica"; fontsize=11;
+    tpl [label="Cypher template library\n20 parameterised templates\n(13 question types)"];
+    neo [label="Neo4j - Milestone 2 KG\n51,113 nodes / 163,510 rels\n(schema unchanged)", shape=cylinder, fillcolor="#e9f7ef"];
+  }
+  subgraph cluster_llm { label="3  LLM layer"; style="rounded,dashed"; color="#9aa5ad"; fontname="Helvetica"; fontsize=11;
+    prompt [label="Prompt = persona + context\n(question, intent, entities,\nrows + scope) + task;\nzero- or few-shot"];
+    llms [label="Two models side by side\nGroq / OpenRouter / HF /\nOllama / local GGUF"];
+    direct [label="Direct reading of the rows\n(shown with 'API connection error'\nwhen a call fails)", fillcolor="#fdecea"];
+  }
+  subgraph cluster_pred { label="Prediction path"; style="rounded,dashed"; color="#9aa5ad"; fontname="Helvetica"; fontsize=11;
+    feat [label="Pre-race features\n(M1 code + M1 CSVs,\nsame leakage rules)\n+ validated manual inputs"];
+    m1 [label="Saved M1 model\n(random forest, threshold 0.416)\nlive SHAP / LIME"];
+    facts [label="Pre-race KG facts\n(races strictly before\nthe scored race)"];
+    expl [label="LLM explanation\nnext to the SHAP plot"];
+  }
+  log [label="Turn log (JSONL)\nmessage, intent, entities, template,\nCypher, rows, prompt, answer,\nmodel, latency, tokens", shape=note, fillcolor="#f0f0f0"];
+  ui [label="4  Interface\nanswers + retrieval trace\n(subgraph drawing, node & edge\ntables, relationship statements)", fillcolor="#e8f1fb"];
+
+  user -> ent; ent -> clf; clf -> cache [dir=both];
+  cache -> tpl [label="intent + slots"];
+  cache -> user [label="clarify / refuse", style=dashed];
+  tpl -> neo [label="$parameters"]; neo -> tpl [label="named columns"];
+  tpl -> prompt; prompt -> llms; tpl -> direct;
+  llms -> ui; direct -> ui; ui -> user;
+  clf -> feat [label="podium_prediction\n(pre-filled form)", style=dashed];
+  feat -> m1 -> expl; neo -> facts -> expl; expl -> ui;
+  ui -> log [style=dotted];
+}

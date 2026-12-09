@@ -1,0 +1,67 @@
+# Language models the assistant can use.  The chat lets the user pick two of the
+# enabled models and shows both answers side by side.
+#
+# provider:
+#   local       - a GGUF file run on your own CPU with llama-cpp-python (no key).
+#                 `python scripts/download_models.py` fetches the three files.
+#   groq        - needs GROQ_API_KEY      (free tier: https://console.groq.com)
+#   openrouter  - needs OPENROUTER_API_KEY (":free" models cost nothing)
+#   huggingface - needs HF_TOKEN           (Inference Providers router)
+#   ollama      - a model served by a local Ollama (http://localhost:11434)
+#
+# Keys are read from environment variables or from a git-ignored .env file.
+# The written evaluation (evaluation/run_qa_eval.py) compared the three local
+# models; any model listed here can be evaluated with --models.
+
+models:
+  # --- locally hosted open-weight models (used in the written evaluation) ---
+  - id: local/qwen3-0.6b
+    provider: local
+    model: models/Qwen3-0.6B-Q4_K_M.gguf
+    family: Qwen3 (Alibaba)
+    size: 0.6B, Q4_K_M
+    extra: {no_think: true}
+  - id: local/smollm2-135m
+    provider: local
+    model: models/SmolLM2-135M-Instruct.Q4_1.gguf
+    family: SmolLM2 (Hugging Face)
+    size: 135M, Q4_1
+  - id: local/tinyllama-1.1b
+    provider: local
+    model: models/TinyLlama-1.1B-Chat-IQ2_XXS.gguf
+    family: TinyLlama (Llama-2 architecture)
+    size: 1.1B, IQ2_XXS
+
+  # --- hosted open-weight models (free tier with a GROQ_API_KEY) ---
+  - id: groq/gpt-oss-20b
+    provider: groq
+    model: openai/gpt-oss-20b
+    family: gpt-oss (OpenAI)
+    size: 21B MoE
+    extra: {reasoning_effort: low}
+  - id: groq/gpt-oss-120b
+    provider: groq
+    model: openai/gpt-oss-120b
+    family: gpt-oss (OpenAI)
+    size: 117B MoE
+    extra: {reasoning_effort: low}
+  - id: groq/qwen3-32b
+    provider: groq
+    model: qwen/qwen3-32b
+    family: Qwen3 (Alibaba)
+    size: 32B
+    extra: {reasoning_effort: none}
+
+  # --- optional providers (disabled until you add a key / run Ollama) ---
+  - id: openrouter/llama-3.3-70b-free
+    provider: openrouter
+    model: meta-llama/llama-3.3-70b-instruct:free
+    family: Llama 3.3 (Meta)
+    size: 70B
+    enabled: false
+  - id: ollama/llama3.2-3b
+    provider: ollama
+    model: llama3.2:3b
+    family: Llama 3.2 (Meta)
+    size: 3B
+    enabled: false

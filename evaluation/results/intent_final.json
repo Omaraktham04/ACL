@@ -1,0 +1,389 @@
+{
+ "n": 75,
+ "approaches": {
+  "rules": {
+   "accuracy": 0.9867,
+   "macro_f1": 0.9926,
+   "macro_precision": 1.0,
+   "macro_recall": 0.9867,
+   "unsure_rate": 0.0133,
+   "per_intent": {
+    "driver_season_stats": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.889
+    },
+    "driver_circuit_record": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_season_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_reliability": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "head_to_head": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "race_result": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "circuit_info": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "qualifying_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "grid_gains": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "pit_stops": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "season_summary": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "team_changes": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "driver_teams": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "podium_prediction": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "out_of_scope": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "mean_ms": 0.03
+  },
+  "embedding": {
+   "accuracy": 0.9333,
+   "macro_f1": 0.9491,
+   "macro_precision": 0.9756,
+   "macro_recall": 0.9333,
+   "unsure_rate": 0.04,
+   "per_intent": {
+    "driver_season_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "driver_circuit_record": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_season_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_reliability": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "head_to_head": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "race_result": {
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8
+    },
+    "circuit_info": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "qualifying_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "grid_gains": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.75
+    },
+    "pit_stops": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "season_summary": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.889
+    },
+    "team_changes": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.889
+    },
+    "driver_teams": {
+     "precision": 0.833,
+     "recall": 1.0,
+     "f1": 0.909
+    },
+    "podium_prediction": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "out_of_scope": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "mean_ms": 3.17
+  },
+  "embedding_unmasked": {
+   "accuracy": 0.64,
+   "macro_f1": 0.7151,
+   "macro_precision": 0.8733,
+   "macro_recall": 0.64,
+   "unsure_rate": 0.3067,
+   "per_intent": {
+    "driver_season_stats": {
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8
+    },
+    "driver_circuit_record": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.75
+    },
+    "constructor_season_stats": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.75
+    },
+    "constructor_reliability": {
+     "precision": 0.8,
+     "recall": 0.8,
+     "f1": 0.8
+    },
+    "head_to_head": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "race_result": {
+     "precision": 0.75,
+     "recall": 0.6,
+     "f1": 0.667
+    },
+    "circuit_info": {
+     "precision": 1.0,
+     "recall": 0.2,
+     "f1": 0.333
+    },
+    "qualifying_stats": {
+     "precision": 1.0,
+     "recall": 0.4,
+     "f1": 0.571
+    },
+    "grid_gains": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.75
+    },
+    "pit_stops": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "season_summary": {
+     "precision": 1.0,
+     "recall": 0.8,
+     "f1": 0.889
+    },
+    "team_changes": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "driver_teams": {
+     "precision": 0.75,
+     "recall": 0.6,
+     "f1": 0.667
+    },
+    "podium_prediction": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "out_of_scope": {
+     "precision": 1.0,
+     "recall": 0.6,
+     "f1": 0.75
+    }
+   },
+   "mean_ms": 3.28
+  },
+  "hybrid": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "macro_precision": 1.0,
+   "macro_recall": 1.0,
+   "unsure_rate": 0.0,
+   "per_intent": {
+    "driver_season_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "driver_circuit_record": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_season_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "constructor_reliability": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "head_to_head": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "race_result": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "circuit_info": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "qualifying_stats": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "grid_gains": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "pit_stops": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "season_summary": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "team_changes": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "driver_teams": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "podium_prediction": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "out_of_scope": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    }
+   },
+   "mean_ms": 0.07
+  }
+ },
+ "holdout": {
+  "rules": {
+   "accuracy": 0.9111,
+   "macro_f1": 0.921,
+   "unsure_rate": 0.0444
+  },
+  "embedding": {
+   "accuracy": 0.8222,
+   "macro_f1": 0.8483,
+   "unsure_rate": 0.1333
+  },
+  "embedding_unmasked": {
+   "accuracy": 0.4889,
+   "macro_f1": 0.5756,
+   "unsure_rate": 0.4667
+  },
+  "hybrid": {
+   "accuracy": 0.9556,
+   "macro_f1": 0.9543,
+   "unsure_rate": 0.0
+  }
+ },
+ "qa_testset": {
+  "rules": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "unsure_rate": 0.0
+  },
+  "embedding": {
+   "accuracy": 0.7949,
+   "macro_f1": 0.8421,
+   "unsure_rate": 0.1026
+  },
+  "embedding_unmasked": {
+   "accuracy": 0.8462,
+   "macro_f1": 0.9067,
+   "unsure_rate": 0.1282
+  },
+  "hybrid": {
+   "accuracy": 1.0,
+   "macro_f1": 1.0,
+   "unsure_rate": 0.0
+  }
+ }
+}

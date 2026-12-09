@@ -1,0 +1,5 @@
+model,fluency,causal_rate,rows
+local/qwen3-0.6b,4.3,0.0,55
+local/smollm2-135m,2.69,0.05,55
+local/tinyllama-1.1b,2.86,0.05,55
+system (no LLM),5.0,0.0,5

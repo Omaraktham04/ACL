@@ -1,0 +1,76 @@
+question,intent
+What was Lewis Hamilton's points total in the 2018 season?,driver_season_stats
+Count the victories Fernando Alonso took in 2005.,driver_season_stats
+Did Valtteri Bottas get many podium finishes in 2020?,driver_season_stats
+Give me Nico Rosberg's career numbers.,driver_season_stats
+How many Grands Prix did Kimi Räikkönen win during 2007?,driver_season_stats
+What is Max Verstappen's best result at Interlagos?,driver_circuit_record
+How many times did Lewis Hamilton win at the Hungaroring?,driver_circuit_record
+Show me Sebastian Vettel's record at Marina Bay.,driver_circuit_record
+What's Fernando Alonso's average finishing position at Suzuka?,driver_circuit_record
+How many podiums has Charles Leclerc scored at Monaco?,driver_circuit_record
+What were Mercedes' points in 2019?,constructor_season_stats
+How many races did Ferrari win in 2004?,constructor_season_stats
+Total podium finishes for McLaren in 2007,constructor_season_stats
+How did Williams perform in 1996?,constructor_season_stats
+How many points did Aston Martin collect in 2023?,constructor_season_stats
+How many retirements did McLaren have in 2015?,constructor_reliability
+What percentage of Ferrari's entries were classified finishes between 2010 and 2013?,constructor_reliability
+Which failures stopped Red Bull cars most often in 2016?,constructor_reliability
+Finishing rate of Haas from 2016 to 2020,constructor_reliability
+Was Renault unreliable in 2017?,constructor_reliability
+"Between Sebastian Vettel and Charles Leclerc, who finished in front more at Ferrari?",head_to_head
+Head to head: Max Verstappen against Daniel Ricciardo,head_to_head
+"Who had the upper hand, Jenson Button or Rubens Barrichello?",head_to_head
+Compare Lewis Hamilton with George Russell as team-mates,head_to_head
+How did Esteban Ocon fare against Fernando Alonso at Alpine?,head_to_head
+Who took the chequered flag first at the 2021 Dutch Grand Prix?,race_result
+Name the podium finishers of the 2016 Spanish Grand Prix,race_result
+Who was the winner of the 1998 Belgian Grand Prix?,race_result
+Which driver came second in the 2022 Australian Grand Prix?,race_result
+Give me the top three at Suzuka in 2005,race_result
+In which country is the Hungaroring?,circuit_info
+How many championship races has Silverstone hosted?,circuit_info
+What was the first year F1 raced at Shanghai?,circuit_info
+Who is the most successful driver at Monza?,circuit_info
+Tell me about Interlagos,circuit_info
+How many times did Lewis Hamilton start from pole in 2015?,qualifying_stats
+Number of pole positions for Sebastian Vettel during 2011,qualifying_stats
+How often did Carlos Sainz make it into Q3 in 2022?,qualifying_stats
+What was Max Verstappen's average qualifying position in 2021?,qualifying_stats
+How many poles did Michael Schumacher take in his career?,qualifying_stats
+Who climbed the most positions during the 2023 Brazilian Grand Prix?,grid_gains
+Which driver lost the most places at the 2019 German Grand Prix?,grid_gains
+Biggest grid to finish improvement at the 2021 Hungarian Grand Prix,grid_gains
+How many places did Sebastian Vettel gain at the 2019 Bahrain Grand Prix?,grid_gains
+Who moved up the field the most at Baku in 2017?,grid_gains
+Quickest pit stop of the 2021 Abu Dhabi Grand Prix?,pit_stops
+How many stops did Lewis Hamilton make at the 2020 Turkish Grand Prix?,pit_stops
+What was the average number of pit stops per driver at the 2023 Bahrain Grand Prix?,pit_stops
+Show the pit stop times from the 2018 Brazilian Grand Prix,pit_stops
+Who had the fastest stop at Monza in 2022?,pit_stops
+Who topped the points table in 2009?,season_summary
+How many races made up the 2021 calendar?,season_summary
+Which drivers scored the most points in 1994?,season_summary
+How many drivers competed in the 2002 season?,season_summary
+Season recap for 2018,season_summary
+Who moved teams from 2021 to 2022?,team_changes
+Which drivers drove for a new constructor in 2019?,team_changes
+Driver line-up changes between 2014 and 2015,team_changes
+List drivers with a different team in 2012 compared with 2011,team_changes
+Which drivers transferred to another team for 2023?,team_changes
+Which constructors did Mark Webber drive for?,driver_teams
+Who did Kimi Räikkönen race for in 2010?,driver_teams
+Teams in Sergio Pérez's career,driver_teams
+What team was Michael Schumacher with in 1995?,driver_teams
+List every team Nico Hülkenberg has driven for,driver_teams
+Give me the podium odds for Lewis Hamilton at the 2023 Hungarian Grand Prix starting from pole,podium_prediction
+Would Carlos Sainz finish in the top three at Singapore 2023?,podium_prediction
+Estimate Charles Leclerc's podium chance at the 2024 Monaco Grand Prix,podium_prediction
+Run a prediction for George Russell at the 2024 Austrian Grand Prix,podium_prediction
+Is Oscar Piastri likely to get a podium at the 2024 Azerbaijan Grand Prix if he qualifies second?,podium_prediction
+Who designed the 2022 Red Bull car?,out_of_scope
+How fast is a Formula 1 car in a straight line?,out_of_scope
+What is Max Verstappen's contract worth?,out_of_scope
+Which tyres are best for a wet race?,out_of_scope
+Can you recommend a good movie about racing?,out_of_scope

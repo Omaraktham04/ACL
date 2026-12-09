@@ -1,0 +1,106 @@
+{
+ "system": {
+  "items": 45,
+  "kind_accuracy": 1.0,
+  "intent_accuracy": 1.0,
+  "oos_refusal_rate": 1.0,
+  "false_refusals": 0,
+  "clarification_accuracy": 1.0,
+  "empty_result_accuracy": 1.0,
+  "answer_items": 31,
+  "retrieval_accuracy_on_answer_items": 1.0
+ },
+ "models": {
+  "local/qwen3-0.6b | zero-v1": {
+   "answers": 31,
+   "correctness": 0.916,
+   "fully_correct": 0.871,
+   "faithfulness": 1.0,
+   "insufficient_context_refusal": 0.333,
+   "false_refusal": 0.0,
+   "prompt_echo": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 4.89,
+   "mean_input_tokens": 482.3,
+   "mean_output_tokens": 59.0
+  },
+  "local/smollm2-135m | zero-v1": {
+   "answers": 31,
+   "correctness": 0.376,
+   "fully_correct": 0.29,
+   "faithfulness": 0.419,
+   "insufficient_context_refusal": 0.0,
+   "false_refusal": 0.129,
+   "prompt_echo": 0.097,
+   "api_errors": 0,
+   "mean_latency_s": 2.74,
+   "mean_input_tokens": 518.8,
+   "mean_output_tokens": 168.2
+  },
+  "local/tinyllama-1.1b | zero-v1": {
+   "answers": 31,
+   "correctness": 0.702,
+   "fully_correct": 0.613,
+   "faithfulness": 0.839,
+   "insufficient_context_refusal": 0.167,
+   "false_refusal": 0.032,
+   "prompt_echo": 0.871,
+   "api_errors": 0,
+   "mean_latency_s": 27.59,
+   "mean_input_tokens": 544.3,
+   "mean_output_tokens": 246.4
+  },
+  "local/qwen3-0.6b | few-v1": {
+   "answers": 31,
+   "correctness": 0.837,
+   "fully_correct": 0.806,
+   "faithfulness": 0.935,
+   "insufficient_context_refusal": 0.0,
+   "false_refusal": 0.0,
+   "prompt_echo": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 18.89,
+   "mean_input_tokens": 1925.3,
+   "mean_output_tokens": 59.9
+  },
+  "local/smollm2-135m | few-v1": {
+   "answers": 31,
+   "correctness": 0.445,
+   "fully_correct": 0.355,
+   "faithfulness": 0.032,
+   "insufficient_context_refusal": 0.0,
+   "false_refusal": 0.0,
+   "prompt_echo": 0.29,
+   "api_errors": 0,
+   "mean_latency_s": 7.92,
+   "mean_input_tokens": 2097.8,
+   "mean_output_tokens": 142.1
+  },
+  "local/tinyllama-1.1b | few-v1": {
+   "answers": 31,
+   "correctness": 0.194,
+   "fully_correct": 0.194,
+   "faithfulness": 0.613,
+   "insufficient_context_refusal": 0.0,
+   "false_refusal": 0.0,
+   "prompt_echo": 0.0,
+   "api_errors": 3,
+   "mean_latency_s": 32.39,
+   "mean_input_tokens": 1969.5,
+   "mean_output_tokens": 79.7
+  },
+  "direct-reading (no LLM) | none": {
+   "answers": 31,
+   "correctness": 1.0,
+   "fully_correct": 1.0,
+   "faithfulness": 1.0,
+   "insufficient_context_refusal": null,
+   "false_refusal": 0.0,
+   "prompt_echo": 0.0,
+   "api_errors": 0,
+   "mean_latency_s": 0.0,
+   "mean_input_tokens": 0.0,
+   "mean_output_tokens": 0.0
+  }
+ }
+}

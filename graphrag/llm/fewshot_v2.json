@@ -1,0 +1,153 @@
+[
+ {
+  "question": "How many wins did Sebastian Vettel get in 2011?",
+  "intent": "driver_season_stats",
+  "entities": {
+   "season": "2011",
+   "driver": "Sebastian Vettel"
+  },
+  "context": "[driver_season_stats] Points, wins, podiums, races and best finish of one driver (season, range or career).\nScope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.\nRows (1):\n{\"driver\": \"Sebastian Vettel\", \"first_season\": 2011, \"last_season\": 2011, \"races\": 19, \"points\": 392, \"wins\": 11, \"podiums\": 17, \"best_finish\": 1}",
+  "answer": "Sebastian Vettel won 11 of his 19 races in 2011, with 17 podiums and 392 points. Scope: Grand Prix results only, so sprint points and historic dropped-score rules are not included.",
+  "refusal": false
+ },
+ {
+  "question": "How many podiums has Kimi Räikkönen scored at Spa-Francorchamps?",
+  "intent": "driver_circuit_record",
+  "entities": {
+   "season": "all seasons",
+   "driver": "Kimi Räikkönen",
+   "circuit": "Circuit de Spa-Francorchamps"
+  },
+  "context": "[driver_circuit_record] A driver's starts, wins, podiums, average and best finish at one circuit.\nScope: Counts races the driver started at this circuit (non-qualifiers and withdrawals excluded); the average finishing position uses the final classification order, so retirements count at the back.\nRows (1):\n{\"driver\": \"Kimi Räikkönen\", \"circuit\": \"Circuit de Spa-Francorchamps\", \"first_year\": 2001, \"last_year\": 2021, \"race_starts\": 17, \"wins\": 4, \"podiums\": 5, \"avg_finish_position\": 9.88, \"best_finish\": 1, \"points\": 87}",
+  "answer": "Kimi Räikkönen scored 5 podiums in his 17 starts at the Circuit de Spa-Francorchamps between 2001 and 2021, and 4 of them were wins. His average finishing position there is 9.88. Scope: races he started at this circuit; the average uses the final classification order, so retirements count at the back.",
+  "refusal": false
+ },
+ {
+  "question": "How many points did McLaren score in 2012?",
+  "intent": "constructor_season_stats",
+  "entities": {
+   "season": "2012",
+   "constructor": "McLaren"
+  },
+  "context": "[constructor_season_stats] Points, wins, podium finishes and races of one constructor (season, range or overall).\nScope: Sum of the race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings. A podium finish is counted per car.\nRows (1):\n{\"constructor\": \"McLaren\", \"first_season\": 2012, \"last_season\": 2012, \"races\": 20, \"car_entries\": 40, \"points\": 378, \"wins\": 7, \"podium_finishes\": 13}",
+  "answer": "McLaren scored 378 points in 2012 from 40 car entries across 20 races, with 7 wins and 13 podium finishes. Scope: race points from Grand Prix results; sprint points and championship penalties are not included.",
+  "refusal": false
+ },
+ {
+  "question": "How reliable was Toro Rosso between 2014 and 2016?",
+  "intent": "constructor_reliability",
+  "entities": {
+   "season": "2014–2016",
+   "constructor": "Toro Rosso"
+  },
+  "context": "[constructor_reliability] Entries, classified finishes, non-finishes and finish rate of a constructor.\nScope: A classified finish is a result with status 'Finished' or '+N Lap(s)'; every other status (accidents, mechanical failures, disqualifications) counts as not classified. Rates are per car entry.\nRows (1):\n{\"constructor\": \"Toro Rosso\", \"first_season\": 2014, \"last_season\": 2016, \"entries\": 118, \"classified_finishes\": 86, \"not_classified\": 32, \"finish_rate\": 0.729}\n[constructor_nonfinish_reasons] The most frequent non-finish statuses of a constructor.\nScope: Top five non-finish statuses recorded for the team's cars.\nRows (5):\n{\"non_finish_reason\": \"Power Unit\", \"times\": 4}\n{\"non_finish_reason\": \"Retired\", \"times\": 4}\n{\"non_finish_reason\": \"Electrical\", \"times\": 3}\n{\"non_finish_reason\": \"Engine\", \"times\": 3}\n{\"non_finish_reason\": \"Suspension\", \"times\": 3}",
+  "answer": "From 2014 to 2016 Toro Rosso cars were classified as finishers 86 times out of 118 entries, a finish rate of 0.729, and 32 entries ended without a classification. The most frequent non-finish reasons were Power Unit (4), Retired (4), Electrical (3), Engine (3) and Suspension (3). Scope: a classified finish means status 'Finished' or '+N Lap(s)', counted per car entry.",
+  "refusal": false
+ },
+ {
+  "question": "Who finished ahead more often, Button or Hamilton at McLaren?",
+  "intent": "head_to_head",
+  "entities": {
+   "season": "all seasons",
+   "driver": "Jenson Button",
+   "driver2": "Lewis Hamilton",
+   "constructor": "McLaren"
+  },
+  "context": "[h2h_teammates] Two drivers in the races where they drove for the same constructor.\nScope: Team-mate comparison: only races where both drivers drove for the same constructor; 'finished ahead' means a smaller final classification order (a retirement counts as finishing behind).\nRows (1):\n{\"driver_1\": \"Jenson Button\", \"driver_2\": \"Lewis Hamilton\", \"constructor\": \"McLaren\", \"first_season\": 2010, \"last_season\": 2012, \"shared_races\": 58, \"driver_1_finished_ahead\": 26, \"driver_2_finished_ahead\": 32}",
+  "answer": "As McLaren team-mates from 2010 to 2012, Lewis Hamilton finished ahead of Jenson Button 32 times and Button finished ahead 26 times in their 58 shared races. Scope: only races where both drove for McLaren; a retirement counts as finishing behind.",
+  "refusal": false
+ },
+ {
+  "question": "Who was on the podium at the 2012 Monaco Grand Prix?",
+  "intent": "race_result",
+  "entities": {
+   "race": "2012 Monaco Grand Prix"
+  },
+  "context": "[race_result] Winner and podium of one race with team, grid slot and points.\nScope: Official finishing positions of this Grand Prix (top three unless more were asked for).\nRows (3):\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 1, \"driver\": \"Mark Webber\", \"constructor\": \"Red Bull\", \"grid\": 1, \"points\": 25}\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 2, \"driver\": \"Nico Rosberg\", \"constructor\": \"Mercedes\", \"grid\": 2, \"points\": 18}\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 3, \"driver\": \"Fernando Alonso\", \"constructor\": \"Ferrari\", \"grid\": 5, \"points\": 15}",
+  "answer": "Mark Webber won the 2012 Monaco Grand Prix for Red Bull from grid slot 1. Nico Rosberg (Mercedes) finished second and Fernando Alonso (Ferrari) third after starting fifth. Scope: official finishing positions of that race.",
+  "refusal": false
+ },
+ {
+  "question": "How many Grands Prix has Spa-Francorchamps hosted?",
+  "intent": "circuit_info",
+  "entities": {
+   "circuit": "Circuit de Spa-Francorchamps"
+  },
+  "context": "[circuit_info] Location of a circuit and the championship races it has held.\nScope: World Championship races held at the circuit in the dataset.\nRows (1):\n{\"circuit\": \"Circuit de Spa-Francorchamps\", \"location\": \"Spa\", \"country\": \"Belgium\", \"latitude\": 50.437, \"longitude\": 5.971, \"races_held\": 57, \"first_year\": 1950, \"last_year\": 2024, \"grand_prix_names\": [\"Belgian Grand Prix\"]}\n[circuit_top_winners] Drivers with the most wins at a circuit.\nScope: Race wins at this circuit (all Grands Prix held there).\nRows (5):\n{\"driver\": \"Michael Schumacher\", \"wins_at_circuit\": 6, \"last_win\": 2002}\n{\"driver\": \"Lewis Hamilton\", \"wins_at_circuit\": 5, \"last_win\": 2024}\n{\"driver\": \"Ayrton Senna\", \"wins_at_circuit\": 5, \"last_win\": 1991}\n{\"driver\": \"Kimi Räikkönen\", \"wins_at_circuit\": 4, \"last_win\": 2009}\n{\"driver\": \"Jim Clark\", \"wins_at_circuit\": 4, \"last_win\": 1965}",
+  "answer": "The Circuit de Spa-Francorchamps in Spa, Belgium, has hosted 57 championship races, from 1950 to 2024, all as the Belgian Grand Prix. Michael Schumacher won there most often (6 wins), followed by Lewis Hamilton and Ayrton Senna with 5 each. Scope: World Championship races held at the circuit in the dataset.",
+  "refusal": false
+ },
+ {
+  "question": "How many pole positions did Nico Rosberg get in 2014?",
+  "intent": "qualifying_stats",
+  "entities": {
+   "season": "2014",
+   "driver": "Nico Rosberg"
+  },
+  "context": "[qualifying_stats] Pole positions, Q3 appearances and average qualifying position of a driver.\nScope: Qualifying data starts in 1994 and the Q1/Q2/Q3 format in 2006; a pole is qualifying position 1 (grid penalties are not applied) and a Q3 appearance is a recorded Q3 lap time.\nRows (1):\n{\"driver\": \"Nico Rosberg\", \"first_season\": 2014, \"last_season\": 2014, \"qualifying_sessions\": 19, \"pole_positions\": 11, \"q3_appearances\": 19, \"avg_qualifying_position\": 1.68, \"best_qualifying_position\": 1}",
+  "answer": "Nico Rosberg took 11 pole positions in 2014. He reached Q3 in all 19 of his qualifying sessions, and his average qualifying position was 1.68. Scope: a pole is qualifying position 1 (grid penalties are not applied), and qualifying data starts in 1994.",
+  "refusal": false
+ },
+ {
+  "question": "Who gained the most places at the 2018 German Grand Prix?",
+  "intent": "grid_gains",
+  "entities": {
+   "race": "2018 German Grand Prix"
+  },
+  "context": "[grid_gains] Drivers who gained the most places between grid and finish in one race.\nScope: Places gained = grid slot minus finishing position (negative = places lost), for classified finishers who started from a grid slot; pit-lane starters and retirements are not included.\nRows (5):\n{\"race\": \"German Grand Prix\", \"season\": 2018, \"driver\": \"Lewis Hamilton\", \"grid\": 14, \"finish\": 1, \"places_gained\": 13}\n{\"race\": \"German Grand Prix\", \"season\": 2018, \"driver\": \"Esteban Ocon\", \"grid\": 15, \"finish\": 8, \"places_gained\": 7}\n{\"race\": \"German Grand Prix\", \"season\": 2018, \"driver\": \"Brendon Hartley\", \"grid\": 17, \"finish\": 10, \"places_gained\": 7}\n{\"race\": \"German Grand Prix\", \"season\": 2018, \"driver\": \"Stoffel Vandoorne\", \"grid\": 19, \"finish\": 13, \"places_gained\": 6}\n{\"race\": \"German Grand Prix\", \"season\": 2018, \"driver\": \"Marcus Ericsson\", \"grid\": 13, \"finish\": 9, \"places_gained\": 4}",
+  "answer": "Lewis Hamilton gained the most places at the 2018 German Grand Prix: he started 14th and won, a gain of 13 places. Esteban Ocon (15th to 8th) and Brendon Hartley (17th to 10th) each gained 7. Scope: grid slot minus finishing position, for classified finishers who started from a grid slot.",
+  "refusal": false
+ },
+ {
+  "question": "What was the fastest pit stop at the 2022 Hungarian Grand Prix?",
+  "intent": "pit_stops",
+  "entities": {
+   "race": "2022 Hungarian Grand Prix"
+  },
+  "context": "[pit_stops_fastest] The quickest pit stops of a race.\nScope: Pit-stop data starts in 2011; the duration is the time from pit-lane entry to exit, not the stationary time.\nRows (5):\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"driver\": \"Sergio Pérez\", \"stop_number\": 1, \"lap\": 18, \"duration_seconds\": \"21.118\", \"milliseconds\": 21118}\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"driver\": \"Sergio Pérez\", \"stop_number\": 2, \"lap\": 42, \"duration_seconds\": \"21.167\", \"milliseconds\": 21167}\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"driver\": \"Max Verstappen\", \"stop_number\": 2, \"lap\": 38, \"duration_seconds\": \"21.228\", \"milliseconds\": 21228}\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"driver\": \"Max Verstappen\", \"stop_number\": 1, \"lap\": 16, \"duration_seconds\": \"21.351\", \"milliseconds\": 21351}\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"driver\": \"Sebastian Vettel\", \"stop_number\": 1, \"lap\": 15, \"duration_seconds\": \"21.402\", \"milliseconds\": 21402}\n[pit_stops_summary] Total pit stops of a race, the number of drivers who stopped and the average per driver.\nScope: Pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).\nRows (1):\n{\"race\": \"Hungarian Grand Prix\", \"season\": 2022, \"drivers_who_stopped\": 20, \"total_stops\": 42, \"avg_stops_per_driver\": 2.1, \"most_stops_by_one_driver\": 3}",
+  "answer": "The fastest pit stop at the 2022 Hungarian Grand Prix was Sergio Pérez's first stop, on lap 18, at 21.118 seconds, and his second stop (21.167 s) was next. In total 20 drivers made 42 stops, 2.1 per driver on average. Scope: the duration is the time from pit-lane entry to exit, not the stationary time; pit-stop data starts in 2011.",
+  "refusal": false
+ },
+ {
+  "question": "Who scored the most race points in 2010?",
+  "intent": "season_summary",
+  "entities": {
+   "year": 2010
+  },
+  "context": "[season_summary] Races and drivers in a season and the five drivers with the most race points.\nScope: Ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.\nRows (5):\n{\"season\": 2010, \"races\": 19, \"drivers\": 27, \"driver\": \"Sebastian Vettel\", \"points\": 256, \"wins\": 5}\n{\"season\": 2010, \"races\": 19, \"drivers\": 27, \"driver\": \"Fernando Alonso\", \"points\": 252, \"wins\": 5}\n{\"season\": 2010, \"races\": 19, \"drivers\": 27, \"driver\": \"Mark Webber\", \"points\": 242, \"wins\": 4}\n{\"season\": 2010, \"races\": 19, \"drivers\": 27, \"driver\": \"Lewis Hamilton\", \"points\": 240, \"wins\": 3}\n{\"season\": 2010, \"races\": 19, \"drivers\": 27, \"driver\": \"Jenson Button\", \"points\": 214, \"wins\": 2}",
+  "answer": "Sebastian Vettel scored the most race points in 2010, 256, just ahead of Fernando Alonso (252) and Mark Webber (242); Vettel and Alonso both won 5 races. The season had 19 races and 27 drivers. Scope: ranking by the sum of race points in the results table, so it can differ from the official championship.",
+  "refusal": false
+ },
+ {
+  "question": "Which drivers changed teams between 2016 and 2017?",
+  "intent": "team_changes",
+  "entities": {
+   "year_pair": "2016 → 2017"
+  },
+  "context": "[team_changes] Drivers whose main constructor differs between two seasons.\nScope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.\nRows (5):\n{\"driver\": \"Esteban Ocon\", \"team_in_first_season\": \"Manor Marussia\", \"team_in_second_season\": \"Force India\"}\n{\"driver\": \"Kevin Magnussen\", \"team_in_first_season\": \"Renault\", \"team_in_second_season\": \"Haas F1 Team\"}\n{\"driver\": \"Nico Hülkenberg\", \"team_in_first_season\": \"Force India\", \"team_in_second_season\": \"Renault\"}\n{\"driver\": \"Pascal Wehrlein\", \"team_in_first_season\": \"Manor Marussia\", \"team_in_second_season\": \"Sauber\"}\n{\"driver\": \"Valtteri Bottas\", \"team_in_first_season\": \"Williams\", \"team_in_second_season\": \"Mercedes\"}",
+  "answer": "These drivers changed their main team from 2016 to 2017: Valtteri Bottas (Williams to Mercedes), Nico Hülkenberg (Force India to Renault), Kevin Magnussen (Renault to Haas F1 Team), Esteban Ocon (Manor Marussia to Force India) and Pascal Wehrlein (Manor Marussia to Sauber). Scope: a driver's team in a season is the constructor he drove for most often.",
+  "refusal": false
+ },
+ {
+  "question": "Which teams did Felipe Massa drive for?",
+  "intent": "driver_teams",
+  "entities": {
+   "season": "all seasons",
+   "driver": "Felipe Massa"
+  },
+  "context": "[driver_teams] Constructors a driver raced for, with first/last season and races.\nScope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team.\nRows (3):\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Sauber\", \"first_season\": 2002, \"last_season\": 2005, \"races\": 53}\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Ferrari\", \"first_season\": 2006, \"last_season\": 2013, \"races\": 140}\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Williams\", \"first_season\": 2014, \"last_season\": 2017, \"races\": 78}",
+  "answer": "Felipe Massa drove for Sauber (2002–2005, 53 races), Ferrari (2006–2013, 140 races) and Williams (2014–2017, 78 races). Scope: constructors from his Grand Prix entries; the seasons are the first and last years with an entry for each team.",
+  "refusal": false
+ },
+ {
+  "question": "Why did Felipe Massa leave Ferrari after 2013?",
+  "intent": "driver_teams",
+  "entities": {
+   "season": "all seasons",
+   "driver": "Felipe Massa"
+  },
+  "context": "[driver_teams] Constructors a driver raced for, with first/last season and races.\nScope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team.\nRows (3):\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Sauber\", \"first_season\": 2002, \"last_season\": 2005, \"races\": 53}\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Ferrari\", \"first_season\": 2006, \"last_season\": 2013, \"races\": 140}\n{\"driver\": \"Felipe Massa\", \"constructor\": \"Williams\", \"first_season\": 2014, \"last_season\": 2017, \"races\": 78}",
+  "answer": "The knowledge graph does not have that information. The rows only show that Felipe Massa drove for Ferrari from 2006 to 2013 (140 races) and for Williams from 2014 to 2017 (78 races), not why he changed teams.",
+  "refusal": true
+ }
+]

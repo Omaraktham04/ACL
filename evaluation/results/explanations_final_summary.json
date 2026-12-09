@@ -1,0 +1,42 @@
+{
+ "template (no LLM)": {
+  "cases": 7,
+  "explanation_fidelity": 0.809,
+  "precision_at_5": 0.619,
+  "recall_top3": 1.0,
+  "causal_language_rate": 0.0,
+  "mean_latency_s": 0.0,
+  "mean_input_tokens": 0.0,
+  "mean_output_tokens": 0.0
+ },
+ "local/qwen3-0.6b": {
+  "cases": 7,
+  "explanation_fidelity": 0.717,
+  "precision_at_5": 0.624,
+  "recall_top3": 0.81,
+  "causal_language_rate": 0.0,
+  "mean_latency_s": 16.47,
+  "mean_input_tokens": 1099.7,
+  "mean_output_tokens": 201.1
+ },
+ "local/smollm2-135m": {
+  "cases": 7,
+  "explanation_fidelity": 0.252,
+  "precision_at_5": 0.314,
+  "recall_top3": 0.19,
+  "causal_language_rate": 0.286,
+  "mean_latency_s": 3.61,
+  "mean_input_tokens": 1147.1,
+  "mean_output_tokens": 176.4
+ },
+ "local/tinyllama-1.1b": {
+  "cases": 7,
+  "explanation_fidelity": 0.459,
+  "precision_at_5": 0.395,
+  "recall_top3": 0.524,
+  "causal_language_rate": 0.429,
+  "mean_latency_s": 40.7,
+  "mean_input_tokens": 1201.0,
+  "mean_output_tokens": 338.7
+ }
+}

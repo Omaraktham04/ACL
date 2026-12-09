@@ -1,0 +1,206 @@
+{
+ "shap_top": [
+  [
+   "grid_pos",
+   0.0423
+  ],
+  [
+   "quali_pos",
+   0.0335
+  ],
+  [
+   "quali_gap_pct",
+   0.0261
+  ],
+  [
+   "con_pts_share",
+   0.015
+  ],
+  [
+   "drv_podium_rate_5",
+   0.0137
+  ],
+  [
+   "drv_pts_share",
+   0.0133
+  ],
+  [
+   "con_best_finish_5",
+   0.0127
+  ],
+  [
+   "drv_champ_pos",
+   0.012
+  ],
+  [
+   "drv_avg_grid_5",
+   0.0114
+  ],
+  [
+   "con_podium_rate_5",
+   0.0106
+  ]
+ ],
+ "perm_top": [
+  [
+   "grid_pos",
+   0.0528
+  ],
+  [
+   "quali_pos",
+   0.0246
+  ],
+  [
+   "quali_gap_pct",
+   0.0175
+  ],
+  [
+   "prev_season_con_pos",
+   0.0076
+  ],
+  [
+   "con_podium_rate_5",
+   0.0046
+  ],
+  [
+   "prev_season_drv_pos",
+   0.0045
+  ],
+  [
+   "con_pts_share",
+   0.003
+  ],
+  [
+   "drv_avg_grid_5",
+   0.0029
+  ],
+  [
+   "drv_pts_share",
+   0.0029
+  ],
+  [
+   "drv_career_podium_rate",
+   0.0029
+  ]
+ ],
+ "perm_groups": [
+  [
+   "qualifying",
+   0.0785,
+   0.0204
+  ],
+  [
+   "grid",
+   0.0512,
+   0.0141
+  ],
+  [
+   "standings",
+   0.0269,
+   0.0151
+  ],
+  [
+   "constructor_form",
+   0.0068,
+   0.0063
+  ],
+  [
+   "driver_form",
+   0.0016,
+   0.0105
+  ],
+  [
+   "context",
+   0.0001,
+   0.0002
+  ],
+  [
+   "experience",
+   -0.0003,
+   0.0063
+  ]
+ ],
+ "local_row": {
+  "race": "Belgian Grand Prix 2023",
+  "driver": "max_verstappen",
+  "constructor": "Red Bull",
+  "grid": 6,
+  "p": 0.6579147857607655,
+  "finish": 1
+ },
+ "lime": [
+  [
+   "grid_pos <= 6.00",
+   0.0829
+  ],
+  [
+   "quali_pos <= 6.00",
+   0.0761
+  ],
+  [
+   "quali_gap_pct <= 0.85",
+   0.0566
+  ],
+  [
+   "con_pts_share > 0.46",
+   0.039
+  ],
+  [
+   "con_best_finish_5 <= 4.80",
+   0.0298
+  ],
+  [
+   "drv_pts_share > 0.37",
+   0.029
+  ],
+  [
+   "drv_avg_grid_5 <= 7.00",
+   0.0285
+  ],
+  [
+   "drv_podium_rate_5 > 0.20",
+   0.0263
+  ],
+  [
+   "drv_champ_pos <= 6.00",
+   0.0234
+  ],
+  [
+   "con_podium_rate_5 > 0.20",
+   0.0175
+  ]
+ ],
+ "final_model": {
+  "name": "Random forest",
+  "config": "RF depth=None leaf=10",
+  "threshold": 0.4158245925767995
+ },
+ "split": [
+  {
+   "split": "train",
+   "seasons": "2003–2016",
+   "races": 259,
+   "rows": 5591,
+   "podium_rate": 0.139
+  },
+  {
+   "split": "val",
+   "seasons": "2017–2020",
+   "races": 79,
+   "rows": 1580,
+   "podium_rate": 0.15
+  },
+  {
+   "split": "test",
+   "seasons": "2021–2024",
+   "races": 90,
+   "rows": 1799,
+   "podium_rate": 0.1501
+  }
+ ],
+ "model_table": {
+  "rows": 8970,
+  "features": 28,
+  "podium_rate": 0.1431438127090301
+ }
+}

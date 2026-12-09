@@ -1,0 +1,71 @@
+Max Verstappen @ 2023 Belgian Grand Prix: p=0.6579 -> podium (actual 1) top=['quali_pos', 'quali_gap_pct', 'grid_pos']
+   local/qwen3-0.6b       fidelity=0.79 named=['drv_career_podium_rate', 'drv_dnf_rate_5', 'drv_podium_rate_5', 'grid_penalty', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=[] 18.4s
+   local/smollm2-135m     fidelity=0.00 named=['drv_prior_starts', 'prev_season_drv_pos'] causal=[] 3.0s
+llama_context: n_ctx_seq (4096) > n_ctx_train (2048) -- possible training context overflow
+   local/tinyllama-1.1b   fidelity=0.67 named=['grid_pos', 'prev_season_drv_pos', 'quali_pos'] causal=['because '] 41.3s
+Charles Leclerc @ 2024 Abu Dhabi Grand Prix: p=0.2008 -> no podium (actual 3) top=['grid_pos', 'quali_pos', 'con_pts_share']
+   local/qwen3-0.6b       fidelity=0.83 named=['con_pts_share', 'drv_avg_finish_5', 'drv_prior_starts', 'drv_pts_share', 'grid_pos', 'quali_pos'] causal=[] 15.1s
+   local/smollm2-135m     fidelity=0.75 named=['con_pts_share', 'drv_avg_grid_5', 'drv_podium_rate_5', 'drv_prior_starts', 'grid_pos', 'quali_pos'] causal=[] 2.8s
+   local/tinyllama-1.1b   fidelity=0.83 named=['con_pts_share', 'drv_podium_rate_5', 'drv_pts_share', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=['because '] 46.0s
+Lando Norris @ 2024 Miami Grand Prix: p=0.2574 -> no podium (actual 1) top=['quali_gap_pct', 'drv_podium_rate_5', 'drv_avg_grid_5']
+   local/qwen3-0.6b       fidelity=0.62 named=['con_pts_share', 'drv_career_podium_rate', 'drv_podium_rate_5', 'drv_season_wins', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=[] 17.8s
+   local/smollm2-135m     fidelity=0.47 named=['con_pts_share', 'drv_pts_share', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=[] 4.3s
+   local/tinyllama-1.1b   fidelity=0.67 named=['con_pts_share', 'drv_podium_rate_5', 'drv_prior_starts', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=['caused'] 42.4s
+Lewis Hamilton @ 2024 British Grand Prix: p=0.5155 -> podium (actual 1) top=['grid_pos', 'quali_pos', 'quali_gap_pct']
+   local/qwen3-0.6b       fidelity=0.58 named=['drv_podium_rate_5', 'drv_pts_share', 'grid_pos', 'quali_pos'] causal=[] 16.5s
+   local/smollm2-135m     fidelity=0.00 named=['drv_prior_starts'] causal=[] 5.0s
+   local/tinyllama-1.1b   fidelity=0.71 named=['con_mech_dnf_rate_10', 'con_pts_share', 'drv_podium_rate_5', 'drv_pts_share', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=[] 34.0s
+Fernando Alonso @ 2023 Bahrain Grand Prix: p=0.0789 -> no podium (actual 3) top=['quali_pos', 'con_pts_share', 'drv_podium_rate_5']
+   local/qwen3-0.6b       fidelity=0.83 named=['con_best_finish_5', 'con_pts_share', 'drv_podium_rate_5', 'first_round', 'grid_pos', 'quali_pos'] causal=[] 15.4s
+   local/smollm2-135m     fidelity=0.00 named=['drv_prior_starts'] causal=['due to'] 2.7s
+   local/tinyllama-1.1b   fidelity=0.29 named=['con_mech_dnf_rate_10', 'drv_prior_starts', 'grid_pos', 'quali_pos'] causal=[] 40.9s
+Sergio Pérez @ 2023 Saudi Arabian Grand Prix: p=0.7687 -> podium (actual 1) top=['grid_pos', 'quali_pos', 'quali_gap_pct']
+   local/qwen3-0.6b       fidelity=0.55 named=['con_pts_share', 'driver_age', 'drv_career_podium_rate', 'drv_podium_rate_5', 'drv_season_wins', 'grid_pos', 'quali_pos'] causal=[] 16.3s
+   local/smollm2-135m     fidelity=0.00 named=[] causal=['caused', 'due to'] 5.0s
+   local/tinyllama-1.1b   fidelity=0.00 named=['drv_prior_starts'] causal=[] 40.7s
+Valtteri Bottas @ 2024 Monaco Grand Prix: p=0.0034 -> no podium (actual 13) top=['grid_pos', 'quali_pos', 'quali_gap_pct']
+   local/qwen3-0.6b       fidelity=0.69 named=['drv_career_podium_rate', 'drv_circuit_starts', 'drv_podium_rate_5', 'drv_prior_starts', 'field_size', 'grid_pos', 'quali_gap_pct', 'quali_pos'] causal=[] 15.8s
+   local/smollm2-135m     fidelity=0.25 named=['con_best_finish_5', 'prev_season_drv_pos'] causal=[] 2.5s
+   local/tinyllama-1.1b   fidelity=0.00 named=['drv_prior_starts'] causal=[] 39.6s
+{
+ "template (no LLM)": {
+  "cases": 7,
+  "explanation_fidelity": 0.753,
+  "precision_at_5": 0.505,
+  "recall_top3": 1.0,
+  "causal_language_rate": 1.0,
+  "mean_latency_s": 0.0,
+  "mean_input_tokens": 0.0,
+  "mean_output_tokens": 0.0
+ },
+ "local/qwen3-0.6b": {
+  "cases": 7,
+  "explanation_fidelity": 0.699,
+  "precision_at_5": 0.54,
+  "recall_top3": 0.857,
+  "causal_language_rate": 0.0,
+  "mean_latency_s": 16.47,
+  "mean_input_tokens": 1099.7,
+  "mean_output_tokens": 201.1
+ },
+ "local/smollm2-135m": {
+  "cases": 7,
+  "explanation_fidelity": 0.21,
+  "precision_at_5": 0.229,
+  "recall_top3": 0.19,
+  "causal_language_rate": 0.286,
+  "mean_latency_s": 3.61,
+  "mean_input_tokens": 1147.1,
+  "mean_output_tokens": 176.4
+ },
+ "local/tinyllama-1.1b": {
+  "cases": 7,
+  "explanation_fidelity": 0.453,
+  "precision_at_5": 0.383,
+  "recall_top3": 0.524,
+  "causal_language_rate": 0.429,
+  "mean_latency_s": 40.7,
+  "mean_input_tokens": 1201.0,
+  "mean_output_tokens": 338.7
+ }
+}

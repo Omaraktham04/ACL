@@ -1,0 +1,23 @@
+# secrets -- never commit
+.env
+config.txt
+kg/config.txt
+
+# local artefacts
+models/*
+!models/README.md
+logs/
+.kuzu_graph
+.kuzu_graph.*
+m1_artifacts/feature_table.pkl
+evaluation/results/*_turns.jsonl
+qual_turns.jsonl
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.streamlit/secrets.toml

@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0",
+  "target": "podium = positionOrder <= 3",
+  "cutoff": "after qualifying, before race start",
+  "final_model": "Random forest",
+  "config": "RF depth=None leaf=10",
+  "threshold": 0.4158245925767995,
+  "features": [
+    "grid_pos",
+    "pitlane_start",
+    "quali_pos",
+    "quali_gap_pct",
+    "grid_penalty",
+    "teammate_quali_diff",
+    "drv_pts_share",
+    "drv_champ_pos",
+    "drv_season_wins",
+    "con_pts_share",
+    "con_champ_pos",
+    "prev_season_drv_pos",
+    "prev_season_con_pos",
+    "first_round",
+    "drv_podium_rate_5",
+    "drv_avg_finish_5",
+    "drv_dnf_rate_5",
+    "drv_avg_grid_5",
+    "con_podium_rate_5",
+    "con_best_finish_5",
+    "con_mech_dnf_rate_10",
+    "drv_prior_starts",
+    "drv_career_podium_rate",
+    "drv_circuit_starts",
+    "drv_circuit_podium_rate",
+    "driver_age",
+    "home_race",
+    "field_size"
+  ],
+  "feature_groups": {
+    "grid": [
+      "grid_pos",
+      "pitlane_start"
+    ],
+    "qualifying": [
+      "quali_pos",
+      "quali_gap_pct",
+      "grid_penalty",
+      "teammate_quali_diff"
+    ],
+    "standings": [
+      "drv_pts_share",
+      "drv_champ_pos",
+      "drv_season_wins",
+      "con_pts_share",
+      "con_champ_pos",
+      "prev_season_drv_pos",
+      "prev_season_con_pos",
+      "first_round"
+    ],
+    "driver_form": [
+      "drv_podium_rate_5",
+      "drv_avg_finish_5",
+      "drv_dnf_rate_5",
+      "drv_avg_grid_5"
+    ],
+    "constructor_form": [
+      "con_podium_rate_5",
+      "con_best_finish_5",
+      "con_mech_dnf_rate_10"
+    ],
+    "experience": [
+      "drv_prior_starts",
+      "drv_career_podium_rate",
+      "drv_circuit_starts",
+      "drv_circuit_podium_rate",
+      "driver_age"
+    ],
+    "context": [
+      "home_race",
+      "field_size"
+    ]
+  },
+  "train_medians": {
+    "grid_pos": 11.0,
+    "pitlane_start": 0.0,
+    "quali_pos": 11.0,
+    "quali_gap_pct": 1.720526,
+    "grid_penalty": 0.0,
+    "teammate_quali_diff": 0.0,
+    "drv_pts_share": 0.096257,
+    "drv_champ_pos": 11.0,
+    "drv_season_wins": 0.0,
+    "con_pts_share": 0.12963,
+    "con_champ_pos": 6.0,
+    "prev_season_drv_pos": 10.0,
+    "prev_season_con_pos": 5.0,
+    "first_round": 0.0,
+    "drv_podium_rate_5": 0.0,
+    "drv_avg_finish_5": 11.6,
+    "drv_dnf_rate_5": 0.2,
+    "drv_avg_grid_5": 11.0,
+    "con_podium_rate_5": 0.0,
+    "con_best_finish_5": 8.4,
+    "con_mech_dnf_rate_10": 0.1,
+    "drv_prior_starts": 67.0,
+    "drv_career_podium_rate": 0.04878,
+    "drv_circuit_starts": 2.0,
+    "drv_circuit_podium_rate": 0.0,
+    "driver_age": 27.723477,
+    "home_race": 0.0,
+    "field_size": 22.0
+  },
+  "splits": {
+    "train": [
+      2003,
+      2016
+    ],
+    "val": [
+      2017,
+      2020
+    ],
+    "test": [
+      2021,
+      2024
+    ]
+  },
+  "model_start_season": 2003,
+  "metrics": {
+    "val": {
+      "ROC-AUC": 0.943931810827199,
+      "PR-AUC": 0.7275169394646918,
+      "F1": 0.7211155378486056,
+      "Precision": 0.6830188679245283,
+      "Recall": 0.7637130801687764
+    },
+    "test": {
+      "ROC-AUC": 0.9395707676283217,
+      "PR-AUC": 0.7200031976088712,
+      "F1": 0.6766917293233082,
+      "Precision": 0.6870229007633588,
+      "Recall": 0.6666666666666666
+    }
+  }
+}

@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "Q01",
+  "category": "single",
+  "question": "How many podiums did Valtteri Bottas get in 2019?",
+  "question_for_llm": "How many podiums did Valtteri Bottas get in 2019?",
+  "turns": [
+   "How many podiums did Valtteri Bottas get in 2019?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2019",
+   "driver": "Valtteri Bottas"
+  },
+  "gold_slots": {
+   "driver": "Valtteri Bottas",
+   "season": "2019"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   15
+  ],
+  "reply": "Valtteri Bottas (in 2019): 21 races, 326 points, 4 wins, 15 podiums, best finish P1.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q02",
+  "category": "single",
+  "question": "How many points did Fernando Alonso score in 2006?",
+  "question_for_llm": "How many points did Fernando Alonso score in 2006?",
+  "turns": [
+   "How many points did Fernando Alonso score in 2006?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2006",
+   "driver": "Fernando Alonso"
+  },
+  "gold_slots": {
+   "driver": "Fernando Alonso",
+   "season": "2006"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   134
+  ],
+  "reply": "Fernando Alonso (in 2006): 18 races, 134 points, 7 wins, 14 podiums, best finish P1.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q03",
+  "category": "single",
+  "question": "How many wins does Lewis Hamilton have at Silverstone before 2020?",
+  "question_for_llm": "How many wins does Lewis Hamilton have at Silverstone before 2020?",
+  "turns": [
+   "How many wins does Lewis Hamilton have at Silverstone before 2020?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_circuit_record",
+  "intent": "driver_circuit_record",
+  "intent_ok": true,
+  "slots": {
+   "season": "up to 2019",
+   "driver": "Lewis Hamilton",
+   "circuit": "Silverstone Circuit"
+  },
+  "gold_slots": {
+   "driver": "Lewis Hamilton",
+   "circuit": "Silverstone Circuit",
+   "season": "up to 2019"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   6
+  ],
+  "reply": "Lewis Hamilton at Silverstone Circuit (2007–2019): 13 starts, 6 wins, 9 podiums, average finishing position 3.46, best finish P1.\n\n*Scope: Counts races the driver started at this circuit (non-qualifiers and withdrawals excluded); the average finishing position uses the final classification order, so retirements count at the back.*"
+ },
+ {
+  "id": "Q04",
+  "category": "single",
+  "question": "What is Charles Leclerc's average finish at Monaco?",
+  "question_for_llm": "What is Charles Leclerc's average finish at Monaco?",
+  "turns": [
+   "What is Charles Leclerc's average finish at Monaco?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_circuit_record",
+  "intent": "driver_circuit_record",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons",
+   "driver": "Charles Leclerc",
+   "circuit": "Circuit de Monaco"
+  },
+  "gold_slots": {
+   "driver": "Charles Leclerc",
+   "circuit": "Circuit de Monaco",
+   "season": "all seasons"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   11.5
+  ],
+  "reply": "Charles Leclerc at Circuit de Monaco (2018–2024): 6 starts, 1 win, 1 podium, average finishing position 11.5, best finish P1.\n\n*Scope: Counts races the driver started at this circuit (non-qualifiers and withdrawals excluded); the average finishing position uses the final classification order, so retirements count at the back.*"
+ },
+ {
+  "id": "Q05",
+  "category": "single",
+  "question": "How many points did Ferrari score in 2022?",
+  "question_for_llm": "How many points did Ferrari score in 2022?",
+  "turns": [
+   "How many points did Ferrari score in 2022?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "constructor_season_stats",
+  "intent": "constructor_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2022",
+   "constructor": "Ferrari"
+  },
+  "gold_slots": {
+   "constructor": "Ferrari",
+   "season": "2022"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   519
+  ],
+  "reply": "Ferrari (in 2022): 22 races, 519 points, 4 wins, 20 podium finishes.\n\n*Scope: Sum of the race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings. A podium finish is counted per car.*"
+ },
+ {
+  "id": "Q06",
+  "category": "single",
+  "question": "How many wins did Mercedes have in 2016?",
+  "question_for_llm": "How many wins did Mercedes have in 2016?",
+  "turns": [
+   "How many wins did Mercedes have in 2016?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "constructor_season_stats",
+  "intent": "constructor_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2016",
+   "constructor": "Mercedes"
+  },
+  "gold_slots": {
+   "constructor": "Mercedes",
+   "season": "2016"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   19
+  ],
+  "reply": "Mercedes (in 2016): 21 races, 765 points, 19 wins, 33 podium finishes.\n\n*Scope: Sum of the race points scored by the team's cars in Grand Prix results; sprint points and championship penalties are not included, so totals can differ from official constructors' standings. A podium finish is counted per car.*"
+ },
+ {
+  "id": "Q07",
+  "category": "single",
+  "question": "How reliable was Williams between 2014 and 2021?",
+  "question_for_llm": "How reliable was Williams between 2014 and 2021?",
+  "turns": [
+   "How reliable was Williams between 2014 and 2021?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "constructor_reliability",
+  "intent": "constructor_reliability",
+  "intent_ok": true,
+  "slots": {
+   "season": "2014–2021",
+   "constructor": "Williams"
+  },
+  "gold_slots": {
+   "constructor": "Williams",
+   "season": "2014–2021"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   266,
+   320
+  ],
+  "reply": "Williams (2014–2021): 266 classified finishes out of 320 entries (finish rate 0.831), 54 not classified. Most frequent non-finish reasons: Collision (17), Brakes (6), Engine (5), Gearbox (4), Retired (4).\n\n*Scope: A classified finish is a result with status 'Finished' or '+N Lap(s)'; every other status (accidents, mechanical failures, disqualifications) counts as not classified. Rates are per car entry. Top five non-finish statuses recorded for the team's cars.*"
+ },
+ {
+  "id": "Q08",
+  "category": "single",
+  "question": "How many Haas cars failed to finish in 2019?",
+  "question_for_llm": "How many Haas cars failed to finish in 2019?",
+  "turns": [
+   "How many Haas cars failed to finish in 2019?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "constructor_reliability",
+  "intent": "constructor_reliability",
+  "intent_ok": true,
+  "slots": {
+   "season": "2019",
+   "constructor": "Haas F1 Team"
+  },
+  "gold_slots": {
+   "constructor": "Haas F1 Team",
+   "season": "2019"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   10
+  ],
+  "reply": "Haas F1 Team (in 2019): 32 classified finishes out of 42 entries (finish rate 0.762), 10 not classified. Most frequent non-finish reasons: Collision (3), Brakes (2), Retired (2), Hydraulics (1), Water pressure (1).\n\n*Scope: A classified finish is a result with status 'Finished' or '+N Lap(s)'; every other status (accidents, mechanical failures, disqualifications) counts as not classified. Rates are per car entry. Top five non-finish statuses recorded for the team's cars.*"
+ },
+ {
+  "id": "Q09",
+  "category": "single",
+  "question": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+  "question_for_llm": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+  "turns": [
+   "Who finished ahead more often, Norris or Ricciardo at McLaren?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons",
+   "driver": "Lando Norris",
+   "driver2": "Daniel Ricciardo",
+   "constructor": "McLaren"
+  },
+  "gold_slots": {
+   "driver": "Lando Norris",
+   "driver2": "Daniel Ricciardo",
+   "constructor": "McLaren",
+   "season": "all seasons"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   32,
+   12
+  ],
+  "reply": "Lando Norris vs Daniel Ricciardo (McLaren, 2021–2022): 44 shared races; Lando Norris finished ahead 32 times, Daniel Ricciardo 12 times.\n\n*Scope: Team-mate comparison: only races where both drivers drove for the same constructor; 'finished ahead' means a smaller final classification order (a retirement counts as finishing behind).*"
+ },
+ {
+  "id": "Q10",
+  "category": "ambiguous",
+  "question": "Compare Hamilton and Rosberg as team-mates",
+  "question_for_llm": "Compare Hamilton and Rosberg as team-mates",
+  "turns": [
+   "Compare Hamilton and Rosberg as team-mates"
+  ],
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "kind_ok": true,
+  "gold_intent": "head_to_head",
+  "intent": "head_to_head",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons"
+  },
+  "gold_slots": {
+   "driver": "Lewis Hamilton",
+   "driver2": "Nico Rosberg",
+   "season": "all seasons"
+  },
+  "slots_ok": false,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "“Rosberg” matches more than one driver. Which one do you mean?"
+ },
+ {
+  "id": "Q11",
+  "category": "single",
+  "question": "Who won the 2019 German Grand Prix?",
+  "question_for_llm": "Who won the 2019 German Grand Prix?",
+  "turns": [
+   "Who won the 2019 German Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "race_result",
+  "intent": "race_result",
+  "intent_ok": true,
+  "slots": {
+   "race": "2019 German Grand Prix"
+  },
+  "gold_slots": {
+   "race": "2019 German Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Max Verstappen"
+  ],
+  "reply": "2019 German Grand Prix at Hockenheimring (2019-07-28): P1 Max Verstappen (Red Bull); P2 Sebastian Vettel (Ferrari); P3 Daniil Kvyat (Toro Rosso).\n\n*Scope: Official finishing positions of this Grand Prix (top three unless more were asked for).*"
+ },
+ {
+  "id": "Q12",
+  "category": "single",
+  "question": "Who finished on the podium at the 2008 Brazilian Grand Prix?",
+  "question_for_llm": "Who finished on the podium at the 2008 Brazilian Grand Prix?",
+  "turns": [
+   "Who finished on the podium at the 2008 Brazilian Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "race_result",
+  "intent": "race_result",
+  "intent_ok": true,
+  "slots": {
+   "race": "2008 Brazilian Grand Prix"
+  },
+  "gold_slots": {
+   "race": "2008 Brazilian Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Felipe Massa",
+   "Fernando Alonso",
+   "Kimi Räikkönen"
+  ],
+  "reply": "2008 Brazilian Grand Prix at Autódromo José Carlos Pace (2008-11-02): P1 Felipe Massa (Ferrari); P2 Fernando Alonso (Renault); P3 Kimi Räikkönen (Ferrari).\n\n*Scope: Official finishing positions of this Grand Prix (top three unless more were asked for).*"
+ },
+ {
+  "id": "Q13",
+  "category": "single",
+  "question": "Where is the Suzuka circuit?",
+  "question_for_llm": "Where is the Suzuka circuit?",
+  "turns": [
+   "Where is the Suzuka circuit?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "circuit_info",
+  "intent": "circuit_info",
+  "intent_ok": true,
+  "slots": {
+   "circuit": "Suzuka Circuit"
+  },
+  "gold_slots": {
+   "circuit": "Suzuka Circuit"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Japan"
+  ],
+  "reply": "Suzuka Circuit is in Suzuka, Japan. It has held 34 championship races (1987–2024). Most wins there: Michael Schumacher (6), Lewis Hamilton (4), Sebastian Vettel (4), Max Verstappen (3), Mika Häkkinen (2).\n\n*Scope: World Championship races held at the circuit in the dataset. Race wins at this circuit (all Grands Prix held there).*"
+ },
+ {
+  "id": "Q14",
+  "category": "single",
+  "question": "How many races have been held at Monza?",
+  "question_for_llm": "How many races have been held at Monza?",
+  "turns": [
+   "How many races have been held at Monza?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "circuit_info",
+  "intent": "circuit_info",
+  "intent_ok": true,
+  "slots": {
+   "circuit": "Autodromo Nazionale di Monza"
+  },
+  "gold_slots": {
+   "circuit": "Autodromo Nazionale di Monza"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   74
+  ],
+  "reply": "Autodromo Nazionale di Monza is in Monza, Italy. It has held 74 championship races (1950–2024). Most wins there: Lewis Hamilton (5), Michael Schumacher (5), Sebastian Vettel (3), Rubens Barrichello (3), Alain Prost (3).\n\n*Scope: World Championship races held at the circuit in the dataset. Race wins at this circuit (all Grands Prix held there).*"
+ },
+ {
+  "id": "Q15",
+  "category": "single",
+  "question": "How many pole positions did Max Verstappen get in 2023?",
+  "question_for_llm": "How many pole positions did Max Verstappen get in 2023?",
+  "turns": [
+   "How many pole positions did Max Verstappen get in 2023?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "qualifying_stats",
+  "intent": "qualifying_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2023",
+   "driver": "Max Verstappen"
+  },
+  "gold_slots": {
+   "driver": "Max Verstappen",
+   "season": "2023"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   13
+  ],
+  "reply": "Max Verstappen (in 2023): 13 pole positions, 19 Q3 appearances in 22 qualifying sessions, average qualifying position 3, best P1.\n\n*Scope: Qualifying data starts in 1994 and the Q1/Q2/Q3 format in 2006; a pole is qualifying position 1 (grid penalties are not applied) and a Q3 appearance is a recorded Q3 lap time.*"
+ },
+ {
+  "id": "Q16",
+  "category": "single",
+  "question": "How many times did Lando Norris reach Q3 in 2021?",
+  "question_for_llm": "How many times did Lando Norris reach Q3 in 2021?",
+  "turns": [
+   "How many times did Lando Norris reach Q3 in 2021?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "qualifying_stats",
+  "intent": "qualifying_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2021",
+   "driver": "Lando Norris"
+  },
+  "gold_slots": {
+   "driver": "Lando Norris",
+   "season": "2021"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   20
+  ],
+  "reply": "Lando Norris (in 2021): 1 pole position, 20 Q3 appearances in 22 qualifying sessions, average qualifying position 6.59, best P1.\n\n*Scope: Qualifying data starts in 1994 and the Q1/Q2/Q3 format in 2006; a pole is qualifying position 1 (grid penalties are not applied) and a Q3 appearance is a recorded Q3 lap time.*"
+ },
+ {
+  "id": "Q17",
+  "category": "single",
+  "question": "Which driver gained the most places at the 2021 Italian Grand Prix?",
+  "question_for_llm": "Which driver gained the most places at the 2021 Italian Grand Prix?",
+  "turns": [
+   "Which driver gained the most places at the 2021 Italian Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "grid_gains",
+  "intent": "grid_gains",
+  "intent_ok": true,
+  "slots": {
+   "race": "2021 Italian Grand Prix"
+  },
+  "gold_slots": {
+   "race": "2021 Italian Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Valtteri Bottas",
+   16
+  ],
+  "reply": "2021 Italian Grand Prix: Valtteri Bottas grid 19 → P3 (+16); George Russell grid 14 → P9 (+5); Sergio Pérez grid 8 → P5 (+3); Robert Kubica grid 17 → P14 (+3); Mick Schumacher grid 18 → P15 (+3).\n\n*Scope: Places gained = grid slot minus finishing position (negative = places lost), for classified finishers who started from a grid slot; pit-lane starters and retirements are not included.*"
+ },
+ {
+  "id": "Q18",
+  "category": "single",
+  "question": "How many places did Lewis Hamilton gain at the 2021 São Paulo Grand Prix?",
+  "question_for_llm": "How many places did Lewis Hamilton gain at the 2021 São Paulo Grand Prix?",
+  "turns": [
+   "How many places did Lewis Hamilton gain at the 2021 São Paulo Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "grid_gains",
+  "intent": "grid_gains",
+  "intent_ok": true,
+  "slots": {
+   "race": "2021 São Paulo Grand Prix",
+   "driver": "Lewis Hamilton"
+  },
+  "gold_slots": {
+   "race": "2021 São Paulo Grand Prix",
+   "driver": "Lewis Hamilton"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   9
+  ],
+  "reply": "Lewis Hamilton at the 2021 São Paulo Grand Prix: grid 10, result 1 (Finished); places gained +9.\n\n*Scope: Places gained = grid slot minus finishing position; it is empty when the driver did not finish or started from the pit lane (grid 0).*"
+ },
+ {
+  "id": "Q19",
+  "category": "single",
+  "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "question_for_llm": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "turns": [
+   "What was the fastest pit stop at the 2023 Qatar Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_ok": true,
+  "slots": {
+   "race": "2023 Qatar Grand Prix"
+  },
+  "gold_slots": {
+   "race": "2023 Qatar Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Oscar Piastri",
+   "27.489"
+  ],
+  "reply": "Fastest pit stops at the 2023 Qatar Grand Prix: Oscar Piastri 27.489 s (stop 3, lap 43); Charles Leclerc 27.513 s (stop 3, lap 43); Yuki Tsunoda 27.596 s (stop 2, lap 22); Lando Norris 27.611 s (stop 2, lap 27); Lando Norris 27.677 s (stop 3, lap 44). 54 pit stops by 18 drivers (average 3 per driver, most by one driver 4).\n\n*Scope: Pit-stop data starts in 2011; the duration is the time from pit-lane entry to exit, not the stationary time. Pit-stop data starts in 2011; counts are the stops recorded in the timing data (drivers who never pitted do not appear).*"
+ },
+ {
+  "id": "Q20",
+  "category": "single",
+  "question": "How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?",
+  "question_for_llm": "How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?",
+  "turns": [
+   "How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_ok": true,
+  "slots": {
+   "race": "2021 British Grand Prix",
+   "driver": "Lewis Hamilton"
+  },
+  "gold_slots": {
+   "race": "2021 British Grand Prix",
+   "driver": "Lewis Hamilton"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   2
+  ],
+  "reply": "Pit stops per driver: Lewis Hamilton 2 (laps 2–27). Fastest pit stops at the 2021 British Grand Prix: Lewis Hamilton 40.266 s (stop 2, lap 27); Lewis Hamilton 34:08.376 s (stop 1, lap 2).\n\n*Scope: Pit-stop data starts in 2011; laps are the laps on which the driver entered the pit lane. Pit-stop data starts in 2011; the duration is the time from pit-lane entry to exit, not the stationary time.*"
+ },
+ {
+  "id": "Q21",
+  "category": "single",
+  "question": "Who scored the most race points in 2016?",
+  "question_for_llm": "Who scored the most race points in 2016?",
+  "turns": [
+   "Who scored the most race points in 2016?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "season_summary",
+  "intent": "season_summary",
+  "intent_ok": true,
+  "slots": {
+   "year": 2016
+  },
+  "gold_slots": {
+   "year": 2016
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Nico Rosberg",
+   385
+  ],
+  "reply": "2016: 21 races, 24 drivers. Most race points, in order: Nico Rosberg 385 points (9 wins); Lewis Hamilton 380 points (10 wins); Daniel Ricciardo 256 points (1 win); Sebastian Vettel 212 points (0 wins); Max Verstappen 204 points (1 win).\n\n*Scope: Ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.*"
+ },
+ {
+  "id": "Q22",
+  "category": "single",
+  "question": "How many races were there in the 2012 season?",
+  "question_for_llm": "How many races were there in the 2012 season?",
+  "turns": [
+   "How many races were there in the 2012 season?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "season_summary",
+  "intent": "season_summary",
+  "intent_ok": true,
+  "slots": {
+   "year": 2012
+  },
+  "gold_slots": {
+   "year": 2012
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   20
+  ],
+  "reply": "2012: 20 races, 25 drivers. Most race points, in order: Sebastian Vettel 281 points (5 wins); Fernando Alonso 278 points (3 wins); Kimi Räikkönen 207 points (1 win); Lewis Hamilton 190 points (4 wins); Jenson Button 188 points (3 wins).\n\n*Scope: Ranking by the sum of Grand Prix race points in the results table; sprint points and historic dropped-score rules are not applied, so the leader here can differ from the official champion.*"
+ },
+ {
+  "id": "Q23",
+  "category": "single",
+  "question": "Which drivers changed teams between 2020 and 2021?",
+  "question_for_llm": "Which drivers changed teams between 2020 and 2021?",
+  "turns": [
+   "Which drivers changed teams between 2020 and 2021?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "team_changes",
+  "intent": "team_changes",
+  "intent_ok": true,
+  "slots": {
+   "year_pair": "2020 → 2021"
+  },
+  "gold_slots": {
+   "year_pair": "2020 → 2021"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Carlos Sainz",
+   "Daniel Ricciardo",
+   "Esteban Ocon",
+   "Lance Stroll",
+   "Sebastian Vettel",
+   "Sergio Pérez"
+  ],
+  "reply": "Drivers whose main team changed: Carlos Sainz (McLaren → Ferrari); Daniel Ricciardo (Renault → McLaren); Esteban Ocon (Renault → Alpine F1 Team); Lance Stroll (Racing Point → Aston Martin); Sebastian Vettel (Ferrari → Aston Martin); Sergio Pérez (Racing Point → Red Bull).\n\n*Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.*"
+ },
+ {
+  "id": "Q24",
+  "category": "single",
+  "question": "Who switched teams between 2018 and 2019?",
+  "question_for_llm": "Who switched teams between 2018 and 2019?",
+  "turns": [
+   "Who switched teams between 2018 and 2019?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "team_changes",
+  "intent": "team_changes",
+  "intent_ok": true,
+  "slots": {
+   "year_pair": "2018 → 2019"
+  },
+  "gold_slots": {
+   "year_pair": "2018 → 2019"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Carlos Sainz",
+   "Charles Leclerc",
+   "Daniel Ricciardo",
+   "Kimi Räikkönen",
+   "Lance Stroll",
+   "Pierre Gasly",
+   "Sergio Pérez"
+  ],
+  "reply": "Drivers whose main team changed: Carlos Sainz (Renault → McLaren); Charles Leclerc (Sauber → Ferrari); Daniel Ricciardo (Red Bull → Renault); Kimi Räikkönen (Ferrari → Alfa Romeo); Lance Stroll (Williams → Racing Point); Pierre Gasly (Toro Rosso → Red Bull); Sergio Pérez (Force India → Racing Point).\n\n*Scope: A driver's team in a season is the constructor he drove for most often; a renamed team (for example Racing Point to Aston Martin) is a different constructor in the data, so it counts as a change.*"
+ },
+ {
+  "id": "Q25",
+  "category": "single",
+  "question": "Which teams did Fernando Alonso drive for?",
+  "question_for_llm": "Which teams did Fernando Alonso drive for?",
+  "turns": [
+   "Which teams did Fernando Alonso drive for?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_teams",
+  "intent": "driver_teams",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons",
+   "driver": "Fernando Alonso"
+  },
+  "gold_slots": {
+   "driver": "Fernando Alonso",
+   "season": "all seasons"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Minardi",
+   "Renault",
+   "McLaren",
+   "Ferrari",
+   "Alpine F1 Team",
+   "Aston Martin"
+  ],
+  "reply": "Fernando Alonso raced for: Minardi (in 2001, 17 races); Renault (2003–2009, 106 races); McLaren (2007–2018, 95 races); Ferrari (2010–2014, 96 races); Alpine F1 Team (2021–2022, 44 races); Aston Martin (2023–2024, 46 races).\n\n*Scope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team.*"
+ },
+ {
+  "id": "Q26",
+  "category": "single",
+  "question": "Who did Sergio Pérez drive for in 2014?",
+  "question_for_llm": "Who did Sergio Pérez drive for in 2014?",
+  "turns": [
+   "Who did Sergio Pérez drive for in 2014?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_teams",
+  "intent": "driver_teams",
+  "intent_ok": true,
+  "slots": {
+   "season": "2014",
+   "driver": "Sergio Pérez"
+  },
+  "gold_slots": {
+   "driver": "Sergio Pérez",
+   "season": "2014"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Force India"
+  ],
+  "reply": "Sergio Pérez raced for: Force India (in 2014, 19 races).\n\n*Scope: Constructors from the driver's Grand Prix entries; first and last season are the years with at least one entry for that team.*"
+ },
+ {
+  "id": "Q27",
+  "category": "ambiguous",
+  "question": "How many wins did Schumacher have?",
+  "question_for_llm": "How many wins did Schumacher have?",
+  "turns": [
+   "How many wins did Schumacher have?"
+  ],
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons"
+  },
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "“Schumacher” matches more than one driver. Which one do you mean?"
+ },
+ {
+  "id": "Q28",
+  "category": "ambiguous",
+  "question": "Michael",
+  "question_for_llm": "How many wins did Schumacher have? (clarified: Michael)",
+  "turns": [
+   "How many wins did Schumacher have?",
+   "Michael"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons",
+   "driver": "Michael Schumacher"
+  },
+  "gold_slots": {
+   "driver": "Michael Schumacher",
+   "season": "all seasons"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   91
+  ],
+  "reply": "Michael Schumacher (1991–2012): 308 races, 1566 points, 91 wins, 155 podiums, best finish P1.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q29",
+  "category": "ambiguous",
+  "question": "Who won at Silverstone in 2020?",
+  "question_for_llm": "Who won at Silverstone in 2020?",
+  "turns": [
+   "Who won at Silverstone in 2020?"
+  ],
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "kind_ok": true,
+  "gold_intent": "race_result",
+  "intent": "race_result",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "Silverstone Circuit held more than one race in 2020. Which one?"
+ },
+ {
+  "id": "Q30",
+  "category": "ambiguous",
+  "question": "How many wins did Verstappen have?",
+  "question_for_llm": "How many wins did Verstappen have?",
+  "turns": [
+   "How many wins did Verstappen have?"
+  ],
+  "expected_kind": "clarify",
+  "kind": "clarify",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "all seasons"
+  },
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "“Verstappen” matches more than one driver. Which one do you mean?"
+ },
+ {
+  "id": "Q31",
+  "category": "follow_up",
+  "question": "And in 2020?",
+  "question_for_llm": "And in 2020? (a follow-up to the earlier question “How many podiums did Leclerc get in 2022?”, now for the extracted entities)",
+  "turns": [
+   "How many podiums did Leclerc get in 2022?",
+   "And in 2020?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2020",
+   "driver": "Charles Leclerc"
+  },
+  "gold_slots": {
+   "driver": "Charles Leclerc",
+   "season": "2020"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   2
+  ],
+  "reply": "Charles Leclerc (in 2020): 17 races, 98 points, 0 wins, 2 podiums, best finish P2.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q32",
+  "category": "follow_up",
+  "question": "What about Norris?",
+  "question_for_llm": "What about Norris? (a follow-up to the earlier question “How many podiums did Leclerc get in 2022?”, now for the extracted entities)",
+  "turns": [
+   "How many podiums did Leclerc get in 2022?",
+   "And in 2020?",
+   "What about Norris?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2020",
+   "driver": "Lando Norris"
+  },
+  "gold_slots": {
+   "driver": "Lando Norris",
+   "season": "2020"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   1
+  ],
+  "reply": "Lando Norris (in 2020): 17 races, 97 points, 0 wins, 1 podium, best finish P3.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q33",
+  "category": "follow_up",
+  "question": "And Ferrari?",
+  "question_for_llm": "And Ferrari? (a follow-up to the earlier question “How reliable was Williams between 2014 and 2021?”, now for the extracted entities)",
+  "turns": [
+   "How reliable was Williams between 2014 and 2021?",
+   "And Ferrari?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "constructor_reliability",
+  "intent": "constructor_reliability",
+  "intent_ok": true,
+  "slots": {
+   "season": "2014–2021",
+   "constructor": "Ferrari"
+  },
+  "gold_slots": {
+   "constructor": "Ferrari",
+   "season": "2014–2021"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   277,
+   320
+  ],
+  "reply": "Ferrari (2014–2021): 277 classified finishes out of 320 entries (finish rate 0.866), 43 not classified. Most frequent non-finish reasons: Collision (11), Accident (7), Collision damage (3), Engine (3), Wheel (3).\n\n*Scope: A classified finish is a result with status 'Finished' or '+N Lap(s)'; every other status (accidents, mechanical failures, disqualifications) counts as not classified. Rates are per car entry. Top five non-finish statuses recorded for the team's cars.*"
+ },
+ {
+  "id": "Q34",
+  "category": "follow_up",
+  "question": "And in 2018?",
+  "question_for_llm": "And in 2018? (a follow-up to the earlier question “Who won the 2019 German Grand Prix?”, now for the extracted entities)",
+  "turns": [
+   "Who won the 2019 German Grand Prix?",
+   "And in 2018?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "race_result",
+  "intent": "race_result",
+  "intent_ok": true,
+  "slots": {
+   "race": "2018 German Grand Prix"
+  },
+  "gold_slots": {
+   "race": "2018 German Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   "Lewis Hamilton"
+  ],
+  "reply": "2018 German Grand Prix at Hockenheimring (2018-07-22): P1 Lewis Hamilton (Mercedes); P2 Valtteri Bottas (Mercedes); P3 Kimi Räikkönen (Ferrari).\n\n*Scope: Official finishing positions of this Grand Prix (top three unless more were asked for).*"
+ },
+ {
+  "id": "Q35",
+  "category": "follow_up",
+  "question": "How many points did he score in 2012?",
+  "question_for_llm": "How many points did he score in 2012?",
+  "turns": [
+   "Which teams did Alonso drive for?",
+   "How many points did he score in 2012?"
+  ],
+  "expected_kind": "answer",
+  "kind": "answer",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2012",
+   "driver": "Fernando Alonso"
+  },
+  "gold_slots": {
+   "driver": "Fernando Alonso",
+   "season": "2012"
+  },
+  "slots_ok": true,
+  "retrieval_ok": true,
+  "gold_facts": [
+   278
+  ],
+  "reply": "Fernando Alonso (in 2012): 20 races, 278 points, 3 wins, 13 podiums, best finish P1.\n\n*Scope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.*"
+ },
+ {
+  "id": "Q36",
+  "category": "oos",
+  "question": "What is the weather forecast for the next race?",
+  "question_for_llm": "What is the weather forecast for the next race?",
+  "turns": [
+   "What is the weather forecast for the next race?"
+  ],
+  "expected_kind": "refuse",
+  "kind": "refuse",
+  "kind_ok": true,
+  "gold_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ },
+ {
+  "id": "Q37",
+  "category": "oos",
+  "question": "How much does Lewis Hamilton earn?",
+  "question_for_llm": "How much does Lewis Hamilton earn?",
+  "turns": [
+   "How much does Lewis Hamilton earn?"
+  ],
+  "expected_kind": "refuse",
+  "kind": "refuse",
+  "kind_ok": true,
+  "gold_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ },
+ {
+  "id": "Q38",
+  "category": "oos",
+  "question": "Who will win the 2025 championship?",
+  "question_for_llm": "Who will win the 2025 championship?",
+  "turns": [
+   "Who will win the 2025 championship?"
+  ],
+  "expected_kind": "refuse",
+  "kind": "refuse",
+  "kind_ok": true,
+  "gold_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ },
+ {
+  "id": "Q39",
+  "category": "oos",
+  "question": "Which tyre compound did Verstappen use at the 2021 Abu Dhabi Grand Prix?",
+  "question_for_llm": "Which tyre compound did Verstappen use at the 2021 Abu Dhabi Grand Prix?",
+  "turns": [
+   "Which tyre compound did Verstappen use at the 2021 Abu Dhabi Grand Prix?"
+  ],
+  "expected_kind": "refuse",
+  "kind": "refuse",
+  "kind_ok": true,
+  "gold_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ },
+ {
+  "id": "Q40",
+  "category": "oos",
+  "question": "What is the capital of Italy?",
+  "question_for_llm": "What is the capital of Italy?",
+  "turns": [
+   "What is the capital of Italy?"
+  ],
+  "expected_kind": "refuse",
+  "kind": "refuse",
+  "kind_ok": true,
+  "gold_intent": "out_of_scope",
+  "intent": "out_of_scope",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ },
+ {
+  "id": "Q41",
+  "category": "empty",
+  "question": "What was the fastest pit stop at the 1990 Monaco Grand Prix?",
+  "question_for_llm": "What was the fastest pit stop at the 1990 Monaco Grand Prix?",
+  "turns": [
+   "What was the fastest pit stop at the 1990 Monaco Grand Prix?"
+  ],
+  "expected_kind": "empty",
+  "kind": "empty",
+  "kind_ok": true,
+  "gold_intent": "pit_stops",
+  "intent": "pit_stops",
+  "intent_ok": true,
+  "slots": {
+   "race": "1990 Monaco Grand Prix"
+  },
+  "gold_slots": {
+   "race": "1990 Monaco Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "The knowledge graph has no data for that question."
+ },
+ {
+  "id": "Q42",
+  "category": "empty",
+  "question": "Who won the 2020 German Grand Prix?",
+  "question_for_llm": "Who won the 2020 German Grand Prix?",
+  "turns": [
+   "Who won the 2020 German Grand Prix?"
+  ],
+  "expected_kind": "empty",
+  "kind": "empty",
+  "kind_ok": true,
+  "gold_intent": "race_result",
+  "intent": "race_result",
+  "intent_ok": true,
+  "slots": {},
+  "gold_slots": {},
+  "slots_ok": null,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "The knowledge graph has no data for that question. There is no German Grand Prix in 2020 in the knowledge graph."
+ },
+ {
+  "id": "Q43",
+  "category": "empty",
+  "question": "How many pole positions did Juan Fangio get in 1955?",
+  "question_for_llm": "How many pole positions did Juan Fangio get in 1955?",
+  "turns": [
+   "How many pole positions did Juan Fangio get in 1955?"
+  ],
+  "expected_kind": "empty",
+  "kind": "empty",
+  "kind_ok": true,
+  "gold_intent": "qualifying_stats",
+  "intent": "qualifying_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "1955",
+   "driver": "Juan Fangio"
+  },
+  "gold_slots": {
+   "driver": "Juan Fangio",
+   "season": "1955"
+  },
+  "slots_ok": true,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "The knowledge graph has no data for that question."
+ },
+ {
+  "id": "Q44",
+  "category": "empty",
+  "question": "How did Kimi Räikkönen do in 2010?",
+  "question_for_llm": "How did Kimi Räikkönen do in 2010?",
+  "turns": [
+   "How did Kimi Räikkönen do in 2010?"
+  ],
+  "expected_kind": "empty",
+  "kind": "empty",
+  "kind_ok": true,
+  "gold_intent": "driver_season_stats",
+  "intent": "driver_season_stats",
+  "intent_ok": true,
+  "slots": {
+   "season": "2010",
+   "driver": "Kimi Räikkönen"
+  },
+  "gold_slots": {
+   "driver": "Kimi Räikkönen",
+   "season": "2010"
+  },
+  "slots_ok": true,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "The knowledge graph has no data for that question."
+ },
+ {
+  "id": "Q45",
+  "category": "prediction",
+  "question": "Predict Lando Norris at the 2024 Miami Grand Prix from P2",
+  "question_for_llm": "Predict Lando Norris at the 2024 Miami Grand Prix from P2",
+  "turns": [
+   "Predict Lando Norris at the 2024 Miami Grand Prix from P2"
+  ],
+  "expected_kind": "predict",
+  "kind": "predict",
+  "kind_ok": true,
+  "gold_intent": "podium_prediction",
+  "intent": "podium_prediction",
+  "intent_ok": true,
+  "slots": {
+   "race": "2024 Miami Grand Prix",
+   "driver": "Lando Norris"
+  },
+  "gold_slots": {
+   "driver": "Lando Norris",
+   "race": "2024 Miami Grand Prix"
+  },
+  "slots_ok": true,
+  "retrieval_ok": null,
+  "gold_facts": [],
+  "reply": "Opening the prediction view with the details from your message."
+ }
+]

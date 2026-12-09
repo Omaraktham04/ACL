@@ -1,0 +1,31 @@
+[
+ {
+  "question": "How many wins did Sebastian Vettel get in 2011?",
+  "intent": "driver_season_stats",
+  "entities": {
+   "season": "2011",
+   "driver": "Sebastian Vettel"
+  },
+  "context": "[driver_season_stats] Points, wins, podiums, races and best finish of one driver (season, range or career).\nScope: Grand Prix results only: points are the race points in the results table, so sprint-race points and historic dropped-score rules are not included and totals can differ from official championship standings.\nRows (1):\n{\"driver\": \"Sebastian Vettel\", \"first_season\": 2011, \"last_season\": 2011, \"races\": 19, \"points\": 392, \"wins\": 11, \"podiums\": 17, \"best_finish\": 1}",
+  "answer": "Sebastian Vettel won 11 of his 19 races in 2011, with 17 podiums and 392 points. Scope: Grand Prix results only, so sprint points and historic dropped-score rules are not included."
+ },
+ {
+  "question": "Who was on the podium at the 2012 Monaco Grand Prix?",
+  "intent": "race_result",
+  "entities": {
+   "race": "2012 Monaco Grand Prix"
+  },
+  "context": "[race_result] Winner and podium of one race with team, grid slot and points.\nScope: Official finishing positions of this Grand Prix (top three unless more were asked for).\nRows (3):\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 1, \"driver\": \"Mark Webber\", \"constructor\": \"Red Bull\", \"grid\": 1, \"points\": 25}\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 2, \"driver\": \"Nico Rosberg\", \"constructor\": \"Mercedes\", \"grid\": 2, \"points\": 18}\n{\"season\": 2012, \"race\": \"Monaco Grand Prix\", \"date\": \"2012-05-27\", \"circuit\": \"Circuit de Monaco\", \"position\": 3, \"driver\": \"Fernando Alonso\", \"constructor\": \"Ferrari\", \"grid\": 5, \"points\": 15}",
+  "answer": "Mark Webber won the 2012 Monaco Grand Prix for Red Bull from grid slot 1. Nico Rosberg (Mercedes) finished second and Fernando Alonso (Ferrari) third after starting fifth. Scope: official finishing positions of that race."
+ },
+ {
+  "question": "How reliable was Toro Rosso between 2014 and 2016?",
+  "intent": "constructor_reliability",
+  "entities": {
+   "season": "2014–2016",
+   "constructor": "Toro Rosso"
+  },
+  "context": "[constructor_reliability] Entries, classified finishes, non-finishes and finish rate of a constructor.\nScope: A classified finish is a result with status 'Finished' or '+N Lap(s)'; every other status (accidents, mechanical failures, disqualifications) counts as not classified. Rates are per car entry.\nRows (1):\n{\"constructor\": \"Toro Rosso\", \"first_season\": 2014, \"last_season\": 2016, \"entries\": 118, \"classified_finishes\": 86, \"not_classified\": 32, \"finish_rate\": 0.729}\n[constructor_nonfinish_reasons] The most frequent non-finish statuses of a constructor.\nScope: Top five non-finish statuses recorded for the team's cars.\nRows (5):\n{\"non_finish_reason\": \"Power Unit\", \"times\": 4}\n{\"non_finish_reason\": \"Retired\", \"times\": 4}\n{\"non_finish_reason\": \"Electrical\", \"times\": 3}\n{\"non_finish_reason\": \"Engine\", \"times\": 3}\n{\"non_finish_reason\": \"Suspension\", \"times\": 3}",
+  "answer": "From 2014 to 2016 Toro Rosso cars were classified as finishers 86 times out of 118 entries, a finish rate of 0.729, and 32 entries ended without a classification. The most frequent non-finish reasons were Power Unit (4), Retired (4), Electrical (3), Engine (3) and Suspension (3). Scope: a classified finish means status 'Finished' or '+N Lap(s)', counted per car entry."
+ }
+]

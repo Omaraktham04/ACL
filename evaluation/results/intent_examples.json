@@ -1,0 +1,137 @@
+[
+ {
+  "intent": "driver_season_stats",
+  "table row": "Driver performance",
+  "entities": "driver (required); season or year range (optional, default = career)",
+  "example": "How many podiums did Leclerc get in 2022?",
+  "detected": "driver_season_stats",
+  "template(s)": "driver_season_stats",
+  "result": "Charles Leclerc (in 2022): 22 races, 291 points, 3 wins, 11 podiums, best finish P1."
+ },
+ {
+  "intent": "driver_circuit_record",
+  "table row": "Driver performance",
+  "entities": "driver + circuit (required); year bound (optional)",
+  "example": "How many wins did Hamilton have at Silverstone before 2020?",
+  "detected": "driver_circuit_record",
+  "template(s)": "driver_circuit_record",
+  "result": "Lewis Hamilton at Silverstone Circuit (2007–2019): 13 starts, 6 wins, 9 podiums, average finishing position 3.46, best finish P1."
+ },
+ {
+  "intent": "constructor_season_stats",
+  "table row": "Constructor performance",
+  "entities": "constructor (required); season or range (optional)",
+  "example": "How many points did Ferrari score in 2022?",
+  "detected": "constructor_season_stats",
+  "template(s)": "constructor_season_stats",
+  "result": "Ferrari (in 2022): 22 races, 519 points, 4 wins, 20 podium finishes."
+ },
+ {
+  "intent": "constructor_reliability",
+  "table row": "Constructor performance",
+  "entities": "constructor (required); year range (optional)",
+  "example": "How reliable was Williams between 2014 and 2021?",
+  "detected": "constructor_reliability",
+  "template(s)": "constructor_reliability, constructor_nonfinish_reasons",
+  "result": "Williams (2014–2021): 266 classified finishes out of 320 entries (finish rate 0.831), 54 not classified. Most frequent non-finish reasons: Collision (17), Brakes (6), Engine (5), Gearbox (4), Retired (4)."
+ },
+ {
+  "intent": "head_to_head",
+  "table row": "Head-to-head",
+  "entities": "two drivers (required); constructor, season (optional)",
+  "example": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+  "detected": "head_to_head",
+  "template(s)": "h2h_teammates",
+  "result": "Lando Norris vs Daniel Ricciardo (McLaren, 2021–2022): 44 shared races; Lando Norris finished ahead 32 times, Daniel Ricciardo 12 times."
+ },
+ {
+  "intent": "race_result",
+  "table row": "Race and circuit facts",
+  "entities": "race = Grand Prix name + year (required)",
+  "example": "Who won the 2019 German Grand Prix?",
+  "detected": "race_result",
+  "template(s)": "race_result",
+  "result": "2019 German Grand Prix at Hockenheimring (2019-07-28): P1 Max Verstappen (Red Bull); P2 Sebastian Vettel (Ferrari); P3 Daniil Kvyat (Toro Rosso)."
+ },
+ {
+  "intent": "circuit_info",
+  "table row": "Race and circuit facts",
+  "entities": "circuit (required)",
+  "example": "How many Grands Prix has Suzuka hosted?",
+  "detected": "circuit_info",
+  "template(s)": "circuit_info, circuit_top_winners",
+  "result": "Suzuka Circuit is in Suzuka, Japan. It has held 34 championship races (1987–2024). Most wins there: Michael Schumacher (6), Lewis Hamilton (4), Sebastian Vettel (4), Max Verstappen (3), Mika Häkkinen (2)."
+ },
+ {
+  "intent": "qualifying_stats",
+  "table row": "Qualifying and grid",
+  "entities": "driver (required); season (optional)",
+  "example": "How many pole positions did Max Verstappen get in 2023?",
+  "detected": "qualifying_stats",
+  "template(s)": "qualifying_stats",
+  "result": "Max Verstappen (in 2023): 13 pole positions, 19 Q3 appearances in 22 qualifying sessions, average qualifying position 3, best P1."
+ },
+ {
+  "intent": "grid_gains",
+  "table row": "Qualifying and grid",
+  "entities": "race (required); driver (optional)",
+  "example": "Which driver gained the most places from the grid at Monza in 2021?",
+  "detected": "grid_gains",
+  "template(s)": "grid_gains",
+  "result": "2021 Italian Grand Prix: Valtteri Bottas grid 19 → P3 (+16); George Russell grid 14 → P9 (+5); Sergio Pérez grid 8 → P5 (+3); Robert Kubica grid 17 → P14 (+3); Mick Schumacher grid 18 → P15 (+3)."
+ },
+ {
+  "intent": "pit_stops",
+  "table row": "Pit stops and strategy",
+  "entities": "race (required); driver (optional)",
+  "example": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+  "detected": "pit_stops",
+  "template(s)": "pit_stops_fastest, pit_stops_summary",
+  "result": "Fastest pit stops at the 2023 Qatar Grand Prix: Oscar Piastri 27.489 s (stop 3, lap 43); Charles Leclerc 27.513 s (stop 3, lap 43); Yuki Tsunoda 27.596 s (stop 2, lap 22); Lando Norris 27.611 s (stop 2, lap 27); Lando Norris 27.677 s (stop 3, lap 44). 54 pit …"
+ },
+ {
+  "intent": "season_summary",
+  "table row": "Season and history",
+  "entities": "season (required)",
+  "example": "Who scored the most race points in 2016?",
+  "detected": "season_summary",
+  "template(s)": "season_summary",
+  "result": "2016: 21 races, 24 drivers. Most race points, in order: Nico Rosberg 385 points (9 wins); Lewis Hamilton 380 points (10 wins); Daniel Ricciardo 256 points (1 win); Sebastian Vettel 212 points (0 wins); Max Verstappen 204 points (1 win)."
+ },
+ {
+  "intent": "team_changes",
+  "table row": "Season and history",
+  "entities": "two seasons (required; one season = compared with the year before)",
+  "example": "Which drivers changed teams between 2020 and 2021?",
+  "detected": "team_changes",
+  "template(s)": "team_changes",
+  "result": "Drivers whose main team changed: Carlos Sainz (McLaren → Ferrari); Daniel Ricciardo (Renault → McLaren); Esteban Ocon (Renault → Alpine F1 Team); Lance Stroll (Racing Point → Aston Martin); Sebastian Vettel (Ferrari → Aston Martin); Sergio Pérez (Racing …"
+ },
+ {
+  "intent": "driver_teams",
+  "table row": "Extra intent: career history",
+  "entities": "driver (required); season (optional)",
+  "example": "Which teams did Fernando Alonso drive for?",
+  "detected": "driver_teams",
+  "template(s)": "driver_teams",
+  "result": "Fernando Alonso raced for: Minardi (in 2001, 17 races); Renault (2003–2009, 106 races); McLaren (2007–2018, 95 races); Ferrari (2010–2014, 96 races); Alpine F1 Team (2021–2022, 44 races); Aston Martin (2023–2024, 46 races)."
+ },
+ {
+  "intent": "podium_prediction",
+  "table row": "Prediction path",
+  "entities": "driver + race (pre-filled); grid / qualifying position if given",
+  "example": "Predict Norris at the 2024 Miami Grand Prix",
+  "detected": "podium_prediction",
+  "template(s)": "-",
+  "result": "opens the prediction view pre-filled with race = 2024 Miami Grand Prix, driver = Lando Norris"
+ },
+ {
+  "intent": "out_of_scope",
+  "table row": "Refusal",
+  "entities": "-",
+  "example": "Which tyres did Hamilton use at Monaco in 2019?",
+  "detected": "out_of_scope",
+  "template(s)": "-",
+  "result": "I don't have the knowledge to answer that. I can only answer questions that the Formula 1 knowledge graph covers: race results, points, wins and podiums, qualifying and grid positions, pit stops, circuits, constructors and seasons."
+ }
+]
