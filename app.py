@@ -8,7 +8,6 @@ import base64
 import json
 import os
 from datetime import datetime, timezone
-from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -51,6 +50,20 @@ st.markdown(f"""
 }}
 [data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
     max-width: 100%;
+}}
+.pitwall-logo {{
+    width: 100%;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    margin: 0 0 0.15rem;
+    padding: 8px 10px 8px 0;
+}}
+.pitwall-logo img {{
+    width: 100%;
+    max-height: 66px;
+    object-fit: contain;
+    object-position: left center;
 }}
 [data-testid="stMainBlockContainer"] {{
     background: rgba(6, 12, 20, 0.82);
@@ -159,7 +172,9 @@ spec_by_id = {s.id: s for s in specs}
 # sidebar
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.image(str(ROOT / "logo.webp"), width="stretch")
+    LOGO_URI = image_data_uri(ROOT / "logo.webp")
+    st.markdown(f'<div class="pitwall-logo"><img src="{LOGO_URI}" alt="F1 PitWall logo"></div>',
+                unsafe_allow_html=True)
     st.title("PitWall")
     st.caption("Formula 1 Graph-RAG assistant · Milestone 3")
     st.radio("View", ["Chat", "Podium prediction"], key="view", horizontal=True)
