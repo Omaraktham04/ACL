@@ -324,9 +324,6 @@ def show_turn(i: int, turn):
 
 def chat_view():
     st.header("Ask about Formula 1 (1950–2024)")
-    st.caption("Answers come only from the Milestone 2 knowledge graph. Try: “How many podiums did Leclerc get in "
-               "2022?” → “And in 2020?” → “What about Norris?”, or “Predict "
-               "Norris at the 2024 Miami Grand Prix from P2”.")
     for i, turn in enumerate(ss.turns):
         show_turn(i, turn)
     msg = st.chat_input("Ask a question about drivers, teams, races, circuits or seasons")
