@@ -4,9 +4,11 @@ Run:  streamlit run app.py
 """
 from __future__ import annotations
 
+import base64
 import json
 import os
 from datetime import datetime, timezone
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
@@ -22,7 +24,70 @@ from graphrag.templates import T
 
 DEPLOYED_CLASSIFIER = os.environ.get("F1_CLASSIFIER", "hybrid")   # chosen in evaluation (REPORT.md, section 4.1)
 
-st.set_page_config(page_title="PitWall – F1 Graph-RAG assistant", page_icon="\U0001F3CE", layout="wide")
+st.set_page_config(page_title="PitWall – F1 Graph-RAG assistant", page_icon="🏎", layout="wide")
+
+
+def image_data_uri(path: Path) -> str:
+    data = path.read_bytes()
+    mime = "image/webp" if path.suffix.lower() == ".webp" else "image/jpeg"
+    return f"data:{mime};base64,{base64.b64encode(data).decode('ascii')}"
+
+
+BACKGROUND_URI = image_data_uri(ROOT / "bg.jpg")
+
+st.markdown(f"""
+<style>
+[data-testid="stAppViewContainer"] {{
+    background:
+        linear-gradient(135deg, rgba(5, 12, 22, 0.94), rgba(11, 20, 32, 0.76)),
+        url("{BACKGROUND_URI}") center / cover fixed no-repeat;
+}}
+[data-testid="stHeader"] {{
+    background: transparent;
+}}
+[data-testid="stSidebar"] {{
+    background: rgba(8, 12, 18, 0.94);
+    border-right: 1px solid rgba(255, 255, 255, 0.10);
+}}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {{
+    max-width: 100%;
+}}
+[data-testid="stMainBlockContainer"] {{
+    background: rgba(6, 12, 20, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+    padding-top: 1.25rem;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(10px);
+}}
+[data-testid="stChatMessage"] {{
+    background: rgba(14, 24, 37, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+}}
+[data-testid="stChatInput"] {{
+    border-radius: 8px;
+}}
+[data-testid="stExpander"] {{
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+}}
+button[kind="primary"] {{
+    background: #e10600;
+    border: 1px solid #ff3b35;
+}}
+@media (max-width: 768px) {{
+    [data-testid="stMainBlockContainer"] {{
+        margin: 0;
+        border-radius: 0;
+        border-left: 0;
+        border-right: 0;
+    }}
+}}
+</style>
+""", unsafe_allow_html=True)
 
 
 # ---------------------------------------------------------------------------
@@ -94,7 +159,8 @@ spec_by_id = {s.id: s for s in specs}
 # sidebar
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.title("\U0001F3CE PitWall")
+    st.image(str(ROOT / "logo.webp"), width="stretch")
+    st.title("PitWall")
     st.caption("Formula 1 Graph-RAG assistant · Milestone 3")
     st.radio("View", ["Chat", "Podium prediction"], key="view", horizontal=True)
     st.divider()
